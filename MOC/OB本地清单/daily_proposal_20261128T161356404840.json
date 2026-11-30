@@ -711431,5 +711431,15 @@
         }
       ]
     }
+  },
+  "independent_review": {
+    "agent_id": "01a21597-e725-7650-9d14-b01d66589089",
+    "approved_for_metadata_merge": true,
+    "scope": "Returned metadata-only approval; no source verification or business admission",
+    "output_sha256": {
+      "项目入口队列.json": "aac5270ebfce6bbdfb0fd2776b79cfb841db3f46024627035db1cd517fac73b4",
+      "文件准入队列.json": "311cd0628c381b309c2b0635f1f747892fb4fdb4e68f7c49be7d5789fdd8bb4f",
+      "扫描覆盖.json": "f93b08bddfa25313a27163619d51307af273575b5ffe0e15ffb6e18d689d9676"
+    }
   }
 }
