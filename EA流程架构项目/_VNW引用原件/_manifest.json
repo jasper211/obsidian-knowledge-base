@@ -1,397 +1,397 @@
 {
   "files": {
+    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-ACTV_商考及活动执行_V1.1.md": {
+      "dest": "流程蓝图_L3-ACTV_商考及活动执行_V1.1.md",
+      "hash": "87d9cfe377abbc84561101e8e316b6193823f734d90fac1f815bbf53485c3e80",
+      "synced_at": "2026-12-08T21:00:08.705264"
+    },
     "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-ASD_经代机构售后服务流程_V1.0.md": {
       "dest": "流程蓝图_L3-ASD_经代机构售后服务流程_V1.0.md",
       "hash": "ed10b815d5c4990ece5004d1c6c1dae5d9748210c8e1dd421128fd064b941286",
-      "synced_at": "2026-07-28T23:59:34.079222"
+      "synced_at": "2026-12-08T21:00:08.706156"
     },
     "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-BAM_银行账户基础设施管理_V1.2.md": {
       "dest": "流程蓝图_L3-BAM_银行账户基础设施管理_V1.2.md",
       "hash": "39181cc018d77abdfbce10c5a059127ce98b7794892fb76dafd493a6aa592079",
-      "synced_at": "2026-07-28T23:59:34.079733"
-    },
-    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-BSRV_经代机构结算与日常运营评估_V1.0.md": {
-      "dest": "流程蓝图_L3-BSRV_经代机构结算与日常运营评估_V1.0.md",
-      "hash": "a15ba98e4f1bc20cdfdcd23f672c750b37323d1ccf0c05748661f9b98603d4e8",
-      "synced_at": "2026-07-28T23:59:34.080112"
-    },
-    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-CAS_竞争与获客策略制定流程_V1.1.md": {
-      "dest": "流程蓝图_L3-CAS_竞争与获客策略制定流程_V1.1.md",
-      "hash": "f8afb70c973b10037a0e38661b004b53e458bf0162ad40758066f4ba259a96da",
-      "synced_at": "2026-07-28T23:59:34.080490"
-    },
-    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-CDS_权益相关商务合同起草与签订_V1.0.md": {
-      "dest": "流程蓝图_L3-CDS_权益相关商务合同起草与签订_V1.0.md",
-      "hash": "2f1a137cca1811f8930975d0d957c7e46370856d088ae883356aab275cd6a981",
-      "synced_at": "2026-07-28T23:59:34.081183"
-    },
-    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-CFM_现金流规划与资金调度管理_V1.0.md": {
-      "dest": "流程蓝图_L3-CFM_现金流规划与资金调度管理_V1.0.md",
-      "hash": "cceeac8012619d27d1fc15e46ca13bcacc5ac5033802ccdb206a19b27c79bf39",
-      "synced_at": "2026-07-31T02:00:05.378607"
-    },
-    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-COB_客户入驻权益服务启动_V1.0.md": {
-      "dest": "流程蓝图_L3-COB_客户入驻权益服务启动_V1.0.md",
-      "hash": "954936cdc046cd5b9028d87b6b25fdba1280c2b66777d6f0cebe6138dd4b8d9a",
-      "synced_at": "2026-07-28T23:59:34.081831"
-    },
-    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-COM_佣金全链路管理_V1.0.md": {
-      "dest": "流程蓝图_L3-COM_佣金全链路管理_V1.0.md",
-      "hash": "bc926afb63bbf28e01182e24436fd9b8933f5ec92900ba1dc0d3af2a7f1fad25",
-      "synced_at": "2026-07-31T02:00:05.379915"
-    },
-    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-CPM_流程持续监控与优化闭环管理_V1.0.md": {
-      "dest": "流程蓝图_L3-CPM_流程持续监控与优化闭环管理_V1.0.md",
-      "hash": "74543059db29d968dbff1716bb033b2f3ec289600d1c0213bcef4f2ae68efedb",
-      "synced_at": "2026-07-31T02:00:05.380855"
-    },
-    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-CRR_合作伙伴续约管理_V1.2.md": {
-      "dest": "流程蓝图_L3-CRR_合作伙伴续约管理_V1.2.md",
-      "hash": "014908d88c43da2b12ad3fe79309cac4af6b05dff4a4a7463a0546e1c1f99d7b",
-      "synced_at": "2026-07-28T23:59:34.082937"
-    },
-    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-FBA_理财师业务分析_V1.0.md": {
-      "dest": "流程蓝图_L3-FBA_理财师业务分析_V1.0.md",
-      "hash": "fec8e7a14e98b4656369886bc5b3f42b4dddfe7594bf88288fa95bd176394e89",
-      "synced_at": "2026-07-28T23:59:34.083554"
-    },
-    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-FLM_理财师线索挖掘与招募_V1.0.md": {
-      "dest": "流程蓝图_L3-FLM_理财师线索挖掘与招募_V1.0.md",
-      "hash": "61fc60617b27e2b93a2a7690895dd547c150f2dadb8fb16f14014c4b26d561e6",
-      "synced_at": "2026-07-28T23:59:34.083873"
-    },
-    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-FOB_理财师入职与上岗_V1.0.md": {
-      "dest": "流程蓝图_L3-FOB_理财师入职与上岗_V1.0.md",
-      "hash": "987407397c58c5c59e45eb0c072405b953d87898b9586aff482e60ad90fa98d8",
-      "synced_at": "2026-07-28T23:59:34.084188"
-    },
-    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-FOR_理财师运营支持_V1.0.md": {
-      "dest": "流程蓝图_L3-FOR_理财师运营支持_V1.0.md",
-      "hash": "875e96fb03c965eb6e290f0215a4e2f418d265b27d0c238ddb0d85ea5965caa3",
-      "synced_at": "2026-07-28T23:59:34.084519"
-    },
-    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-FPG_理财师绩效与激励_V1.0.md": {
-      "dest": "流程蓝图_L3-FPG_理财师绩效与激励_V1.0.md",
-      "hash": "e3706e0a32e45d4c6932c4041df692cd650a1bb32af05925d6f37c75fcc1a0ae",
-      "synced_at": "2026-07-28T23:59:34.084847"
-    },
-    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-FTR_理财师培训与转介签约_V1.0.md": {
-      "dest": "流程蓝图_L3-FTR_理财师培训与转介签约_V1.0.md",
-      "hash": "52235e8962390d58886631ee28b7b260052623cb54d58de92ae48a68fa0d1089",
-      "synced_at": "2026-07-28T23:59:34.085168"
-    },
-    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-HRA_人力分析与决策支持_V1.0.md": {
-      "dest": "流程蓝图_L3-HRA_人力分析与决策支持_V1.0.md",
-      "hash": "4653960c8abcdb830a2718f88ae0ca4b6fc8f9dfbfa1eead4dbcad9d28603919",
-      "synced_at": "2026-07-28T23:59:34.085568"
-    },
-    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-HRM_人员全生命周期管理_V1.0.md": {
-      "dest": "流程蓝图_L3-HRM_人员全生命周期管理_V1.0.md",
-      "hash": "f2a8dcfae5e1f43487ad2bd9f53c3baaa6a85340b9787b30dd6b877e6391fe81",
-      "synced_at": "2026-07-28T23:59:34.085985"
-    },
-    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-IAC-AUTH_授权确认_V1.0.md": {
-      "dest": "流程蓝图_L3-IAC-AUTH_授权确认_V1.0.md",
-      "hash": "c57d240b2a8c8bc47b00d11fce5744f2a4acc0be5c07870328362b2ceab56905",
-      "synced_at": "2026-08-05T21:00:10.778984"
-    },
-    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-IAC-NEG_合同谈判_V1.0.md": {
-      "dest": "流程蓝图_L3-IAC-NEG_合同谈判_V1.0.md",
-      "hash": "f4a745922dc57b0b8010763071ea938bb2e6f4b42cab155ae9414a46031bf87c",
-      "synced_at": "2026-08-05T21:00:10.779536"
-    },
-    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-IAO_保司合作接洽与评估_V1.1.md": {
-      "dest": "流程蓝图_L3-IAO_保司合作接洽与评估_V1.1.md",
-      "hash": "c335964f6f097c5770e0c06fce90cc9bf03cbcec09e701d02992c1692827ec1d",
-      "synced_at": "2026-07-28T23:59:34.087591"
-    },
-    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-IBEC_合作伙伴接触与初步沟通_V1.3.md": {
-      "dest": "流程蓝图_L3-IBEC_合作伙伴接触与初步沟通_V1.3.md",
-      "hash": "9fcb130e027d7fcc7a347d0a68a5b9cfec8e313379e76f0958c727abe461d302",
-      "synced_at": "2026-07-28T23:59:34.087951"
-    },
-    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-IBE_保司业务运营赋能_V1.1.md": {
-      "dest": "流程蓝图_L3-IBE_保司业务运营赋能_V1.1.md",
-      "hash": "3d6c84cc998df6a9cf54469901bdb171ed0d514e3333fa236fe4d6eed75011df",
-      "synced_at": "2026-07-28T23:59:34.088329"
-    },
-    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-IBRD_合作伙伴需求分析与诊断_V1.4.md": {
-      "dest": "流程蓝图_L3-IBRD_合作伙伴需求分析与诊断_V1.4.md",
-      "hash": "757711a2e344f68cf02edbc5f7bd585d1aae65166aa7e1e87edef300721c1fe7",
-      "synced_at": "2026-07-28T23:59:34.088699"
-    },
-    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-IMF_保司市场反馈与数据回流_V1.1.md": {
-      "dest": "流程蓝图_L3-IMF_保司市场反馈与数据回流_V1.1.md",
-      "hash": "2b3fe5d47227c29a6f93febfecb24b94e3315708caf8644309807549762cff32",
-      "synced_at": "2026-07-28T23:59:34.089007"
-    },
-    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-IPI-ONB_产品上架_V1.0.md": {
-      "dest": "流程蓝图_L3-IPI-ONB_产品上架_V1.0.md",
-      "hash": "23cb07a73fe0643a93589648c4bcac1319696f64fbb4e4a4204fafd8121f329b",
-      "synced_at": "2026-07-28T23:59:34.089328"
-    },
-    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-IRI_保司资源整合与深度对接_V1.1.md": {
-      "dest": "流程蓝图_L3-IRI_保司资源整合与深度对接_V1.1.md",
-      "hash": "1845b0f119621e65883d24b035e2983563ef4831f40cc434a5c6e22822ac26d1",
-      "synced_at": "2026-07-28T23:59:34.090387"
-    },
-    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-IRR_保司绩效评估与续约决策_V1.1.md": {
-      "dest": "流程蓝图_L3-IRR_保司绩效评估与续约决策_V1.1.md",
-      "hash": "845554f6f8a16b35c9416a6341353014ee9e52557a60269264409e6114b5d44c",
-      "synced_at": "2026-07-28T23:59:34.090971"
-    },
-    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-JOPD_联合运营项目交付_V1.0.md": {
-      "dest": "流程蓝图_L3-JOPD_联合运营项目交付_V1.0.md",
-      "hash": "c3311404467ab04905b63bc055e968de52b27558024c12f130eda112ef852085",
-      "synced_at": "2026-07-28T23:59:34.091449"
-    },
-    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-KAEC_获取KA资源_V1.1.md": {
-      "dest": "流程蓝图_L3-KAEC_获取KA资源_V1.1.md",
-      "hash": "9e5e0fdb72c56767577e64e5fef169ec7f6e5b77dfdb1edd3186bb4e35e7fd7c",
-      "synced_at": "2026-07-28T23:59:34.091886"
-    },
-    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-KAEM_KA赋能_V1.1.md": {
-      "dest": "流程蓝图_L3-KAEM_KA赋能_V1.1.md",
-      "hash": "1c854c7313c8aefc6de6555bef84798a42c9fe814b067b4b4faf544a8965de11",
-      "synced_at": "2026-07-28T23:59:34.092216"
-    },
-    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-KAET_KA评估定级_V1.1.md": {
-      "dest": "流程蓝图_L3-KAET_KA评估定级_V1.1.md",
-      "hash": "1aa8f522e554afd5ea4e9a7617516edfdac7d2d41a096352378f18b9047b5821",
-      "synced_at": "2026-07-28T23:59:34.092571"
-    },
-    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-KAGA_KA业绩跟踪与运维_V1.1.md": {
-      "dest": "流程蓝图_L3-KAGA_KA业绩跟踪与运维_V1.1.md",
-      "hash": "07b55cde5c5df6453ac1938d5b73b4845bb698a617ebaf53182b96fe3bbf7331",
-      "synced_at": "2026-07-28T23:59:34.092989"
-    },
-    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-KAOE_陪跑与转化_V1.1.md": {
-      "dest": "流程蓝图_L3-KAOE_陪跑与转化_V1.1.md",
-      "hash": "0c9bedfd66dfbd96d008a648e965dbb50f40a72c42a14396d287f9514c68cee4",
-      "synced_at": "2026-07-28T23:59:34.093305"
-    },
-    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-KAOP_KA上架准备_V1.1.md": {
-      "dest": "流程蓝图_L3-KAOP_KA上架准备_V1.1.md",
-      "hash": "77513a2b4dd82e673e74c931a0e1e5b56b0d65533a7e1e35af72baf849ef6a31",
-      "synced_at": "2026-07-28T23:59:34.093622"
-    },
-    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-KASC_KA转介合同起草与签订_V1.1.md": {
-      "dest": "流程蓝图_L3-KASC_KA转介合同起草与签订_V1.1.md",
-      "hash": "2f0c72e1dc335a196c304e584513bb6da84ef4acd04423a6bb3b068ebe2fc677",
-      "synced_at": "2026-07-28T23:59:34.093925"
-    },
-    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-KPI_战略目标与绩效体系建立流程_V1.0.md": {
-      "dest": "流程蓝图_L3-KPI_战略目标与绩效体系建立流程_V1.0.md",
-      "hash": "bb432f1274365e073cfe66f4abe39c6364fcca4f76843c97ef577ff99351192d",
-      "synced_at": "2026-07-28T23:59:34.094258"
-    },
-    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-MED_市场进入模式设计流程_V1.1.md": {
-      "dest": "流程蓝图_L3-MED_市场进入模式设计流程_V1.1.md",
-      "hash": "393a495e068608a8c83efc14370c5b70eb1360d935ca7a6ddbe185ba73745eb8",
-      "synced_at": "2026-07-28T23:59:34.094562"
-    },
-    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-MEI_市场进入策略整合流程_V1.1.md": {
-      "dest": "流程蓝图_L3-MEI_市场进入策略整合流程_V1.1.md",
-      "hash": "371901fd1762a496d20ed98e4be66febefc51beec1870559d94ac0b9fc1c50fa",
-      "synced_at": "2026-07-28T23:59:34.094930"
-    },
-    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-MIO_市场洞察与机会识别流程_V1.1.md": {
-      "dest": "流程蓝图_L3-MIO_市场洞察与机会识别流程_V1.1.md",
-      "hash": "1d70410ede3d4d216e14bbd5107f960f81712a470ea3bc88178bfb75a51bb35c",
-      "synced_at": "2026-07-28T23:59:34.095304"
-    },
-    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-NG_商务谈判与合同制定流程_V1.0.md": {
-      "dest": "流程蓝图_L3-NG_商务谈判与合同制定流程_V1.0.md",
-      "hash": "4b1864639a643fa4b48355640e548d7672661ef2695813bccd25ba66142ec9be",
-      "synced_at": "2026-07-28T23:59:34.095645"
-    },
-    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-OBC_权益方案目标确认与共识达成_V1.0.md": {
-      "dest": "流程蓝图_L3-OBC_权益方案目标确认与共识达成_V1.0.md",
-      "hash": "1aec1dec2e183ca90e2c9c4898f6d2605a542fde28a6e081a78765142ea11865",
-      "synced_at": "2026-07-28T23:59:34.095976"
-    },
-    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-RCM_风险管理与合规监控_V1.0.md": {
-      "dest": "流程蓝图_L3-RCM_风险管理与合规监控_V1.0.md",
-      "hash": "0cd63d2c33e5ba5f7e4c1edf8a3fdf878dc995600e771dfa9b595d6a505f48bd",
-      "synced_at": "2026-07-28T23:59:34.096344"
-    },
-    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-RPD_权益包设计与发布_V1.0.md": {
-      "dest": "流程蓝图_L3-RPD_权益包设计与发布_V1.0.md",
-      "hash": "67dc036bb54493e8ee872e986bf4846b4a4fe58a6122ffcc3c1098ef46793145",
-      "synced_at": "2026-07-28T23:59:34.096668"
-    },
-    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-RSD_权益方案框架设计_V1.0.md": {
-      "dest": "流程蓝图_L3-RSD_权益方案框架设计_V1.0.md",
-      "hash": "57bc9c26cf1637f7bf16ee6e21ae07a03b78e65d6b82b701c63434928b334192",
-      "synced_at": "2026-07-28T23:59:34.097217"
-    },
-    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-RSJD_经代机构销售业务执行流程_V1.0.md": {
-      "dest": "流程蓝图_L3-RSJD_经代机构销售业务执行流程_V1.0.md",
-      "hash": "4d20b1ea05aeef6a7b1678446bf6b754976bc8aab4311c5f952747103e57d056",
-      "synced_at": "2026-07-28T23:59:34.097627"
-    },
-    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-SDS_服务相关商务合同起草与签订_V1.0.md": {
-      "dest": "流程蓝图_L3-SDS_服务相关商务合同起草与签订_V1.0.md",
-      "hash": "9a57eee3ad8355d8f1e5811f1c0191d9d16892701a826a69a8fbfff82a95ebad",
-      "synced_at": "2026-07-28T23:59:34.097957"
-    },
-    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-SLM_权益上市推广_V1.0.md": {
-      "dest": "流程蓝图_L3-SLM_权益上市推广_V1.0.md",
-      "hash": "8c76539ec1d3fa04cead406e03bdab2fa58c683f2d434ee97e97737c961944df",
-      "synced_at": "2026-08-05T21:00:10.782838"
-    },
-    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-SOB_服务项寻源与上架_V1.0.md": {
-      "dest": "流程蓝图_L3-SOB_服务项寻源与上架_V1.0.md",
-      "hash": "3d37101a971d20558f190e078b370cff6fb399a3e0dbe791c06a85f785715c1c",
-      "synced_at": "2026-07-28T23:59:34.099036"
-    },
-    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-SPD_服务流程配置与培训_V1.0.md": {
-      "dest": "流程蓝图_L3-SPD_服务流程配置与培训_V1.0.md",
-      "hash": "08ff946bb691958a5a3e50ee3b440f6511a7497ba97a20f5bca804b86c31ad51",
-      "synced_at": "2026-07-28T23:59:34.099404"
-    },
-    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-SPE_战略目标与绩效体系建立_V1.0.md": {
-      "dest": "流程蓝图_L3-SPE_战略目标与绩效体系建立_V1.0.md",
-      "hash": "8dc999aab46789c880e43f141030e63856fa2601a5824e5bd67998c631a72c19",
-      "synced_at": "2026-07-28T23:59:34.099803"
-    },
-    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-SPO_服务跟踪处理与优化_V1.0.md": {
-      "dest": "流程蓝图_L3-SPO_服务跟踪处理与优化_V1.0.md",
-      "hash": "282c680e11a8eb990add26f2249e82ff3620784597fa52b9667b998b790de991",
-      "synced_at": "2026-07-28T23:59:34.100142"
-    },
-    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-SRE_战略风险评价流程_V1.1.md": {
-      "dest": "流程蓝图_L3-SRE_战略风险评价流程_V1.1.md",
-      "hash": "793044bc8e24a37c0338f0f5073e488552ad4f99e13318338b2365854197c418",
-      "synced_at": "2026-07-28T23:59:34.100510"
-    },
-    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-SSD_同行经代服务方案设计_V1.0.md": {
-      "dest": "流程蓝图_L3-SSD_同行经代服务方案设计_V1.0.md",
-      "hash": "e80e039b960dd5e355230fa195365a7b8f77c1c59831ee3c42f20099d20358ac",
-      "synced_at": "2026-07-28T23:59:34.100937"
-    },
-    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-UCA_联合运营合约E2E_V1.0.md": {
-      "dest": "流程蓝图_L3-UCA_联合运营合约E2E_V1.0.md",
-      "hash": "91416bca9e10967797ceec70b3818ab5d6ba08ad95eb943e687904ccd10566fa",
-      "synced_at": "2026-07-31T02:00:05.391027"
-    },
-    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-URD_联合运营需求诊断_V1.3.md": {
-      "dest": "流程蓝图_L3-URD_联合运营需求诊断_V1.3.md",
-      "hash": "cb012be9fbe77c9c711c3c73f0910b244fd6a4eff16bfdfd68002a464d29e3f7",
-      "synced_at": "2026-07-28T23:59:34.102442"
-    },
-    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-URF_联合运营资源规整与框架方案设计_V1.0.md": {
-      "dest": "流程蓝图_L3-URF_联合运营资源规整与框架方案设计_V1.0.md",
-      "hash": "c9fc8861467b326de4af2078ca365b2faca465a00d0064040a767084c2b81d14",
-      "synced_at": "2026-07-28T23:59:34.102838"
-    },
-    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-USV_运营服务事项设计与内部验证_V1.1.md": {
-      "dest": "流程蓝图_L3-USV_运营服务事项设计与内部验证_V1.1.md",
-      "hash": "aab93d61eaee1edef4e2e0f7685a26795d33955f3ac748ca69f5dc09ee2ea474",
-      "synced_at": "2026-07-31T02:00:05.392028"
-    },
-    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-VPV_价值主张设计与验证流程_V1.1.md": {
-      "dest": "流程蓝图_L3-VPV_价值主张设计与验证流程_V1.1.md",
-      "hash": "213e351510964b6d2f351332705cd00ee6075f9c1a459321eec8586b26279e71",
-      "synced_at": "2026-07-28T23:59:34.103682"
-    },
-    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/规则分析（Jasper）/Agent与Skill体系/L4两阶段复核_全量368条_合并版_v1.0.csv": {
-      "dest": "L4两阶段复核_全量368条_合并版_v1.0.csv",
-      "hash": "de6de3eaf6b35a4bc456832b2a4e846024d413262a2f3e4b31281b255df78704",
-      "synced_at": "2026-08-03T04:36:43.419112"
-    },
-    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/规则分析（Jasper）/Agent与Skill体系/L4流程_Skill封装可行性评估_确认最终版_v2.xlsx": {
-      "dest": "L4流程_Skill封装可行性评估_确认最终版_v2.xlsx",
-      "hash": "83ac6fa9d08aa726456c6784bb460d652dacd27eea708ad73ed1031b4d6b4e26",
-      "synced_at": "2026-08-03T04:36:43.420346"
-    },
-    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/规则分析（Jasper）/Agent与Skill体系/L4流程_Skill封装可行性评估_确认最终版_v2.xlsx::md": {
-      "dest": "L4流程_Skill封装可行性评估_确认最终版_v2.md",
-      "source_hash": "83ac6fa9d08aa726456c6784bb460d652dacd27eea708ad73ed1031b4d6b4e26",
-      "synced_at": "2026-08-03T04:36:43.525024",
-      "note": "由 L4流程_Skill封装可行性评估_确认最终版_v2.xlsx 机械转换生成，非独立原件"
-    },
-    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-ACTV_商考及活动执行_V1.1.md": {
-      "dest": "流程蓝图_L3-ACTV_商考及活动执行_V1.1.md",
-      "hash": "87d9cfe377abbc84561101e8e316b6193823f734d90fac1f815bbf53485c3e80",
-      "synced_at": "2026-07-31T02:00:05.375517"
+      "synced_at": "2026-12-08T21:00:08.707283"
     },
     "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-BRND_品牌营销服务执行_V1.1.md": {
       "dest": "流程蓝图_L3-BRND_品牌营销服务执行_V1.1.md",
       "hash": "2d2a7074fa3d7aa174bd048c4d27f67790337dece81f8647c48f5039d4284f2a",
-      "synced_at": "2026-07-31T02:00:05.376699"
+      "synced_at": "2026-12-08T21:00:08.708020"
+    },
+    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-BSRV_经代机构结算与日常运营评估_V1.0.md": {
+      "dest": "流程蓝图_L3-BSRV_经代机构结算与日常运营评估_V1.0.md",
+      "hash": "a15ba98e4f1bc20cdfdcd23f672c750b37323d1ccf0c05748661f9b98603d4e8",
+      "synced_at": "2026-12-08T21:00:08.708759"
+    },
+    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-CAS_竞争与获客策略制定流程_V1.1.md": {
+      "dest": "流程蓝图_L3-CAS_竞争与获客策略制定流程_V1.1.md",
+      "hash": "f8afb70c973b10037a0e38661b004b53e458bf0162ad40758066f4ba259a96da",
+      "synced_at": "2026-12-08T21:00:08.709300"
     },
     "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-CDA-SRA_权益客户需求诊断与服务需求分析_V1.2.md": {
       "dest": "流程蓝图_L3-CDA-SRA_权益客户需求诊断与服务需求分析_V1.2.md",
       "hash": "500eb0d6baa61c341c2b2fc7bd0b3b2f314b2bbe407692a23444e04b288431f5",
-      "synced_at": "2026-07-31T02:00:05.377640"
+      "synced_at": "2026-12-08T21:00:08.709821"
+    },
+    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-CDS_权益相关商务合同起草与签订_V1.0.md": {
+      "dest": "流程蓝图_L3-CDS_权益相关商务合同起草与签订_V1.0.md",
+      "hash": "2f1a137cca1811f8930975d0d957c7e46370856d088ae883356aab275cd6a981",
+      "synced_at": "2026-12-08T21:00:08.710267"
+    },
+    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-CFM_现金流规划与资金调度管理_V1.0.md": {
+      "dest": "流程蓝图_L3-CFM_现金流规划与资金调度管理_V1.0.md",
+      "hash": "cceeac8012619d27d1fc15e46ca13bcacc5ac5033802ccdb206a19b27c79bf39",
+      "synced_at": "2026-12-08T21:00:08.711111"
+    },
+    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-COB_客户入驻权益服务启动_V1.0.md": {
+      "dest": "流程蓝图_L3-COB_客户入驻权益服务启动_V1.0.md",
+      "hash": "954936cdc046cd5b9028d87b6b25fdba1280c2b66777d6f0cebe6138dd4b8d9a",
+      "synced_at": "2026-12-08T21:00:08.711598"
     },
     "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-COCH_教练陪跑服务执行_V1.1.md": {
       "dest": "流程蓝图_L3-COCH_教练陪跑服务执行_V1.1.md",
       "hash": "f14f21c92f77d7b1b031f7acdc85f719a11cfdd6064ffd4d41931e1bd2a4a36f",
-      "synced_at": "2026-07-31T02:00:05.379218"
+      "synced_at": "2026-12-08T21:00:08.712229"
+    },
+    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-COM_佣金全链路管理_V1.0.md": {
+      "dest": "流程蓝图_L3-COM_佣金全链路管理_V1.0.md",
+      "hash": "bc926afb63bbf28e01182e24436fd9b8933f5ec92900ba1dc0d3af2a7f1fad25",
+      "synced_at": "2026-12-08T21:00:08.712941"
     },
     "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-CONS_咨询服务执行_V1.1.md": {
       "dest": "流程蓝图_L3-CONS_咨询服务执行_V1.1.md",
       "hash": "f34af7a452e1691cf66313df9aab244324cd89096203d42f5660996add942947",
-      "synced_at": "2026-07-31T02:00:05.380249"
+      "synced_at": "2026-12-08T21:00:08.713498"
+    },
+    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-CPM_流程持续监控与优化闭环管理_V1.0.md": {
+      "dest": "流程蓝图_L3-CPM_流程持续监控与优化闭环管理_V1.0.md",
+      "hash": "74543059db29d968dbff1716bb033b2f3ec289600d1c0213bcef4f2ae68efedb",
+      "synced_at": "2026-12-08T21:00:08.714035"
+    },
+    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-CRR_合作伙伴续约管理_V1.2.md": {
+      "dest": "流程蓝图_L3-CRR_合作伙伴续约管理_V1.2.md",
+      "hash": "014908d88c43da2b12ad3fe79309cac4af6b05dff4a4a7463a0546e1c1f99d7b",
+      "synced_at": "2026-12-08T21:00:08.714708"
     },
     "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-EO_理财师权益分级与绩效监控_V1.1.md": {
       "dest": "流程蓝图_L3-EO_理财师权益分级与绩效监控_V1.1.md",
       "hash": "ca07663322a3e97688d6835e3fde5be784187e613346ebc4088e269fcf59adc4",
-      "synced_at": "2026-07-31T02:00:05.381357"
+      "synced_at": "2026-12-08T21:00:08.715229"
+    },
+    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-FBA_理财师业务分析_V1.0.md": {
+      "dest": "流程蓝图_L3-FBA_理财师业务分析_V1.0.md",
+      "hash": "fec8e7a14e98b4656369886bc5b3f42b4dddfe7594bf88288fa95bd176394e89",
+      "synced_at": "2026-12-08T21:00:08.715865"
+    },
+    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-FLM_理财师线索挖掘与招募_V1.0.md": {
+      "dest": "流程蓝图_L3-FLM_理财师线索挖掘与招募_V1.0.md",
+      "hash": "61fc60617b27e2b93a2a7690895dd547c150f2dadb8fb16f14014c4b26d561e6",
+      "synced_at": "2026-12-08T21:00:08.716281"
+    },
+    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-FOB_理财师入职与上岗_V1.0.md": {
+      "dest": "流程蓝图_L3-FOB_理财师入职与上岗_V1.0.md",
+      "hash": "987407397c58c5c59e45eb0c072405b953d87898b9586aff482e60ad90fa98d8",
+      "synced_at": "2026-12-08T21:00:08.716683"
+    },
+    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-FOR_理财师运营支持_V1.0.md": {
+      "dest": "流程蓝图_L3-FOR_理财师运营支持_V1.0.md",
+      "hash": "875e96fb03c965eb6e290f0215a4e2f418d265b27d0c238ddb0d85ea5965caa3",
+      "synced_at": "2026-12-08T21:00:08.717143"
+    },
+    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-FPG_理财师绩效与激励_V1.0.md": {
+      "dest": "流程蓝图_L3-FPG_理财师绩效与激励_V1.0.md",
+      "hash": "e3706e0a32e45d4c6932c4041df692cd650a1bb32af05925d6f37c75fcc1a0ae",
+      "synced_at": "2026-12-08T21:00:08.717712"
+    },
+    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-FTR_理财师培训与转介签约_V1.0.md": {
+      "dest": "流程蓝图_L3-FTR_理财师培训与转介签约_V1.0.md",
+      "hash": "52235e8962390d58886631ee28b7b260052623cb54d58de92ae48a68fa0d1089",
+      "synced_at": "2026-12-08T21:00:08.718142"
+    },
+    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-HRA_人力分析与决策支持_V1.0.md": {
+      "dest": "流程蓝图_L3-HRA_人力分析与决策支持_V1.0.md",
+      "hash": "4653960c8abcdb830a2718f88ae0ca4b6fc8f9dfbfa1eead4dbcad9d28603919",
+      "synced_at": "2026-12-08T21:00:08.718594"
+    },
+    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-HRM_人员全生命周期管理_V1.0.md": {
+      "dest": "流程蓝图_L3-HRM_人员全生命周期管理_V1.0.md",
+      "hash": "f2a8dcfae5e1f43487ad2bd9f53c3baaa6a85340b9787b30dd6b877e6391fe81",
+      "synced_at": "2026-12-08T21:00:08.719241"
+    },
+    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-IAC-AUTH_授权确认_V1.0.md": {
+      "dest": "流程蓝图_L3-IAC-AUTH_授权确认_V1.0.md",
+      "hash": "c57d240b2a8c8bc47b00d11fce5744f2a4acc0be5c07870328362b2ceab56905",
+      "synced_at": "2026-12-08T21:00:08.719976"
+    },
+    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-IAC-NEG_合同谈判_V1.0.md": {
+      "dest": "流程蓝图_L3-IAC-NEG_合同谈判_V1.0.md",
+      "hash": "f4a745922dc57b0b8010763071ea938bb2e6f4b42cab155ae9414a46031bf87c",
+      "synced_at": "2026-12-08T21:00:08.720448"
+    },
+    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-IAO_保司合作接洽与评估_V1.1.md": {
+      "dest": "流程蓝图_L3-IAO_保司合作接洽与评估_V1.1.md",
+      "hash": "c335964f6f097c5770e0c06fce90cc9bf03cbcec09e701d02992c1692827ec1d",
+      "synced_at": "2026-12-08T21:00:08.720951"
+    },
+    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-IBEC_合作伙伴接触与初步沟通_V1.3.md": {
+      "dest": "流程蓝图_L3-IBEC_合作伙伴接触与初步沟通_V1.3.md",
+      "hash": "9fcb130e027d7fcc7a347d0a68a5b9cfec8e313379e76f0958c727abe461d302",
+      "synced_at": "2026-12-08T21:00:08.721494"
+    },
+    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-IBE_保司业务运营赋能_V1.1.md": {
+      "dest": "流程蓝图_L3-IBE_保司业务运营赋能_V1.1.md",
+      "hash": "3d6c84cc998df6a9cf54469901bdb171ed0d514e3333fa236fe4d6eed75011df",
+      "synced_at": "2026-12-08T21:00:08.722004"
+    },
+    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-IBRD_合作伙伴需求分析与诊断_V1.4.md": {
+      "dest": "流程蓝图_L3-IBRD_合作伙伴需求分析与诊断_V1.4.md",
+      "hash": "757711a2e344f68cf02edbc5f7bd585d1aae65166aa7e1e87edef300721c1fe7",
+      "synced_at": "2026-12-08T21:00:08.722732"
     },
     "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-IMED_移民教育服务执行_V1.1.md": {
       "dest": "流程蓝图_L3-IMED_移民教育服务执行_V1.1.md",
       "hash": "4f267ad95499a7f08299ad0284b7392dac7ef63cb057cf557e3d6de4c5e86cf6",
-      "synced_at": "2026-07-31T02:00:05.384461"
+      "synced_at": "2026-12-08T21:00:08.723307"
     },
-    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-SFC_策略可行性评估与沟通流程_V1.1.md": {
-      "dest": "流程蓝图_L3-SFC_策略可行性评估与沟通流程_V1.1.md",
-      "hash": "8bbbcb6bf0623a183588f6969b2a5c03e8e8090320f815ca6a1b959f62cfa043",
-      "synced_at": "2026-07-31T02:00:05.388162"
+    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-IMF_保司市场反馈与数据回流_V1.1.md": {
+      "dest": "流程蓝图_L3-IMF_保司市场反馈与数据回流_V1.1.md",
+      "hash": "2b3fe5d47227c29a6f93febfecb24b94e3315708caf8644309807549762cff32",
+      "synced_at": "2026-12-08T21:00:08.723819"
     },
-    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-STLM_结算服务执行_V1.1.md": {
-      "dest": "流程蓝图_L3-STLM_结算服务执行_V1.1.md",
-      "hash": "f740a2761784656057777e80b86237e708f335961ac9e739e28084f112f1ab64",
-      "synced_at": "2026-07-31T02:00:05.389409"
-    },
-    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-TRNG_课程培训服务执行_V1.1.md": {
-      "dest": "流程蓝图_L3-TRNG_课程培训服务执行_V1.1.md",
-      "hash": "2cbbeb9c6707e3d6775e1e53177422fdb163a90f2001d3dbdb93a8c4548953a2",
-      "synced_at": "2026-07-31T02:00:05.390005"
-    },
-    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-TRVL_机酒车服务执行_V1.2.md": {
-      "dest": "流程蓝图_L3-TRVL_机酒车服务执行_V1.2.md",
-      "hash": "07fd82624a12d3b430e906916cdf598699920968aae1d4da9411607459b4fa8a",
-      "synced_at": "2026-08-05T21:00:10.784173"
-    },
-    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-SSVA_服务结算与价值核算_V1.3.md": {
-      "dest": "流程蓝图_L3-SSVA_服务结算与价值核算_V1.3.md",
-      "hash": "3965787b7924507bc57b7309c4e114a397d2b559a30234aeb35e29392e846ad2",
-      "synced_at": "2026-08-03T02:00:06.229804"
+    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-IPI-ONB_产品上架_V1.0.md": {
+      "dest": "流程蓝图_L3-IPI-ONB_产品上架_V1.0.md",
+      "hash": "23cb07a73fe0643a93589648c4bcac1319696f64fbb4e4a4204fafd8121f329b",
+      "synced_at": "2026-12-08T21:00:08.724344"
     },
     "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-IPI-OPS_日常运营_V1.0.md": {
       "dest": "流程蓝图_L3-IPI-OPS_日常运营_V1.0.md",
       "hash": "0acc3a6633eced332e10d42a28553560fc5613851924fa75a46001233f160914",
-      "synced_at": "2026-08-06T20:56:18.174259"
+      "synced_at": "2026-12-08T21:00:08.724926"
     },
-    "/Users/a112233/Desktop/流程架构项目_jasper/03_发布成果-交付物/权威数据/D2_价值节点_L3映射表_V2.19.csv": {
-      "dest": "D2_价值节点_L3映射表_V2.19.csv",
-      "hash": "23c3a3768e01095077b7b7597e00747e7741a40cbabf248f688f2fd9590173b8",
-      "synced_at": "2026-08-05T21:00:10.982227"
+    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-IRI_保司资源整合与深度对接_V1.1.md": {
+      "dest": "流程蓝图_L3-IRI_保司资源整合与深度对接_V1.1.md",
+      "hash": "1845b0f119621e65883d24b035e2983563ef4831f40cc434a5c6e22822ac26d1",
+      "synced_at": "2026-12-08T21:00:08.725329"
+    },
+    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-IRR_保司绩效评估与续约决策_V1.1.md": {
+      "dest": "流程蓝图_L3-IRR_保司绩效评估与续约决策_V1.1.md",
+      "hash": "845554f6f8a16b35c9416a6341353014ee9e52557a60269264409e6114b5d44c",
+      "synced_at": "2026-12-08T21:00:08.725736"
+    },
+    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-JOPD_联合运营项目交付_V1.0.md": {
+      "dest": "流程蓝图_L3-JOPD_联合运营项目交付_V1.0.md",
+      "hash": "c3311404467ab04905b63bc055e968de52b27558024c12f130eda112ef852085",
+      "synced_at": "2026-12-08T21:00:08.726376"
+    },
+    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-KAEC_获取KA资源_V1.1.md": {
+      "dest": "流程蓝图_L3-KAEC_获取KA资源_V1.1.md",
+      "hash": "9e5e0fdb72c56767577e64e5fef169ec7f6e5b77dfdb1edd3186bb4e35e7fd7c",
+      "synced_at": "2026-12-08T21:00:08.726806"
+    },
+    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-KAEM_KA赋能_V1.1.md": {
+      "dest": "流程蓝图_L3-KAEM_KA赋能_V1.1.md",
+      "hash": "1c854c7313c8aefc6de6555bef84798a42c9fe814b067b4b4faf544a8965de11",
+      "synced_at": "2026-12-08T21:00:08.727211"
+    },
+    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-KAET_KA评估定级_V1.1.md": {
+      "dest": "流程蓝图_L3-KAET_KA评估定级_V1.1.md",
+      "hash": "1aa8f522e554afd5ea4e9a7617516edfdac7d2d41a096352378f18b9047b5821",
+      "synced_at": "2026-12-08T21:00:08.727645"
+    },
+    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-KAGA_KA业绩跟踪与运维_V1.1.md": {
+      "dest": "流程蓝图_L3-KAGA_KA业绩跟踪与运维_V1.1.md",
+      "hash": "07b55cde5c5df6453ac1938d5b73b4845bb698a617ebaf53182b96fe3bbf7331",
+      "synced_at": "2026-12-08T21:00:08.728086"
+    },
+    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-KAOE_陪跑与转化_V1.1.md": {
+      "dest": "流程蓝图_L3-KAOE_陪跑与转化_V1.1.md",
+      "hash": "0c9bedfd66dfbd96d008a648e965dbb50f40a72c42a14396d287f9514c68cee4",
+      "synced_at": "2026-12-08T21:00:08.728489"
+    },
+    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-KAOP_KA上架准备_V1.1.md": {
+      "dest": "流程蓝图_L3-KAOP_KA上架准备_V1.1.md",
+      "hash": "77513a2b4dd82e673e74c931a0e1e5b56b0d65533a7e1e35af72baf849ef6a31",
+      "synced_at": "2026-12-08T21:00:08.728900"
+    },
+    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-KASC_KA转介合同起草与签订_V1.1.md": {
+      "dest": "流程蓝图_L3-KASC_KA转介合同起草与签订_V1.1.md",
+      "hash": "2f0c72e1dc335a196c304e584513bb6da84ef4acd04423a6bb3b068ebe2fc677",
+      "synced_at": "2026-12-08T21:00:08.729474"
+    },
+    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-KPI_战略目标与绩效体系建立流程_V1.0.md": {
+      "dest": "流程蓝图_L3-KPI_战略目标与绩效体系建立流程_V1.0.md",
+      "hash": "bb432f1274365e073cfe66f4abe39c6364fcca4f76843c97ef577ff99351192d",
+      "synced_at": "2026-12-08T21:00:08.730037"
+    },
+    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-MED_市场进入模式设计流程_V1.1.md": {
+      "dest": "流程蓝图_L3-MED_市场进入模式设计流程_V1.1.md",
+      "hash": "393a495e068608a8c83efc14370c5b70eb1360d935ca7a6ddbe185ba73745eb8",
+      "synced_at": "2026-12-08T21:00:08.730621"
+    },
+    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-MEI_市场进入策略整合流程_V1.1.md": {
+      "dest": "流程蓝图_L3-MEI_市场进入策略整合流程_V1.1.md",
+      "hash": "371901fd1762a496d20ed98e4be66febefc51beec1870559d94ac0b9fc1c50fa",
+      "synced_at": "2026-12-08T21:00:08.731204"
+    },
+    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-MIO_市场洞察与机会识别流程_V1.1.md": {
+      "dest": "流程蓝图_L3-MIO_市场洞察与机会识别流程_V1.1.md",
+      "hash": "1d70410ede3d4d216e14bbd5107f960f81712a470ea3bc88178bfb75a51bb35c",
+      "synced_at": "2026-12-08T21:00:08.731688"
+    },
+    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-NG_商务谈判与合同制定流程_V1.0.md": {
+      "dest": "流程蓝图_L3-NG_商务谈判与合同制定流程_V1.0.md",
+      "hash": "4b1864639a643fa4b48355640e548d7672661ef2695813bccd25ba66142ec9be",
+      "synced_at": "2026-12-08T21:00:08.732229"
+    },
+    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-OBC_权益方案目标确认与共识达成_V1.0.md": {
+      "dest": "流程蓝图_L3-OBC_权益方案目标确认与共识达成_V1.0.md",
+      "hash": "1aec1dec2e183ca90e2c9c4898f6d2605a542fde28a6e081a78765142ea11865",
+      "synced_at": "2026-12-08T21:00:08.732646"
+    },
+    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-RCM_风险管理与合规监控_V1.0.md": {
+      "dest": "流程蓝图_L3-RCM_风险管理与合规监控_V1.0.md",
+      "hash": "0cd63d2c33e5ba5f7e4c1edf8a3fdf878dc995600e771dfa9b595d6a505f48bd",
+      "synced_at": "2026-12-08T21:00:08.733033"
+    },
+    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-RPD_权益包设计与发布_V1.0.md": {
+      "dest": "流程蓝图_L3-RPD_权益包设计与发布_V1.0.md",
+      "hash": "67dc036bb54493e8ee872e986bf4846b4a4fe58a6122ffcc3c1098ef46793145",
+      "synced_at": "2026-12-08T21:00:08.733440"
+    },
+    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-RSD_权益方案框架设计_V1.0.md": {
+      "dest": "流程蓝图_L3-RSD_权益方案框架设计_V1.0.md",
+      "hash": "57bc9c26cf1637f7bf16ee6e21ae07a03b78e65d6b82b701c63434928b334192",
+      "synced_at": "2026-12-08T21:00:08.733962"
+    },
+    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-RSJD_经代机构销售业务执行流程_V1.0.md": {
+      "dest": "流程蓝图_L3-RSJD_经代机构销售业务执行流程_V1.0.md",
+      "hash": "4d20b1ea05aeef6a7b1678446bf6b754976bc8aab4311c5f952747103e57d056",
+      "synced_at": "2026-12-08T21:00:08.734363"
+    },
+    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-SDS_服务相关商务合同起草与签订_V1.0.md": {
+      "dest": "流程蓝图_L3-SDS_服务相关商务合同起草与签订_V1.0.md",
+      "hash": "9a57eee3ad8355d8f1e5811f1c0191d9d16892701a826a69a8fbfff82a95ebad",
+      "synced_at": "2026-12-08T21:00:08.734933"
+    },
+    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-SFC_策略可行性评估与沟通流程_V1.1.md": {
+      "dest": "流程蓝图_L3-SFC_策略可行性评估与沟通流程_V1.1.md",
+      "hash": "8bbbcb6bf0623a183588f6969b2a5c03e8e8090320f815ca6a1b959f62cfa043",
+      "synced_at": "2026-12-08T21:00:08.735692"
+    },
+    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-SLM_权益上市推广_V1.0.md": {
+      "dest": "流程蓝图_L3-SLM_权益上市推广_V1.0.md",
+      "hash": "8c76539ec1d3fa04cead406e03bdab2fa58c683f2d434ee97e97737c961944df",
+      "synced_at": "2026-12-08T21:00:08.736515"
+    },
+    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-SOB_服务项寻源与上架_V1.0.md": {
+      "dest": "流程蓝图_L3-SOB_服务项寻源与上架_V1.0.md",
+      "hash": "3d37101a971d20558f190e078b370cff6fb399a3e0dbe791c06a85f785715c1c",
+      "synced_at": "2026-12-08T21:00:08.736999"
+    },
+    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-SPD_服务流程配置与培训_V1.0.md": {
+      "dest": "流程蓝图_L3-SPD_服务流程配置与培训_V1.0.md",
+      "hash": "08ff946bb691958a5a3e50ee3b440f6511a7497ba97a20f5bca804b86c31ad51",
+      "synced_at": "2026-12-08T21:00:08.737454"
+    },
+    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-SPE_战略目标与绩效体系建立_V1.0.md": {
+      "dest": "流程蓝图_L3-SPE_战略目标与绩效体系建立_V1.0.md",
+      "hash": "8dc999aab46789c880e43f141030e63856fa2601a5824e5bd67998c631a72c19",
+      "synced_at": "2026-12-08T21:00:08.737880"
+    },
+    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-SPO_服务跟踪处理与优化_V1.0.md": {
+      "dest": "流程蓝图_L3-SPO_服务跟踪处理与优化_V1.0.md",
+      "hash": "282c680e11a8eb990add26f2249e82ff3620784597fa52b9667b998b790de991",
+      "synced_at": "2026-12-08T21:00:08.738220"
+    },
+    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-SRE_战略风险评价流程_V1.1.md": {
+      "dest": "流程蓝图_L3-SRE_战略风险评价流程_V1.1.md",
+      "hash": "793044bc8e24a37c0338f0f5073e488552ad4f99e13318338b2365854197c418",
+      "synced_at": "2026-12-08T21:00:08.738647"
+    },
+    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-SSD_同行经代服务方案设计_V1.0.md": {
+      "dest": "流程蓝图_L3-SSD_同行经代服务方案设计_V1.0.md",
+      "hash": "e80e039b960dd5e355230fa195365a7b8f77c1c59831ee3c42f20099d20358ac",
+      "synced_at": "2026-12-08T21:00:08.739735"
+    },
+    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-SSVA_服务结算与价值核算_V1.3.md": {
+      "dest": "流程蓝图_L3-SSVA_服务结算与价值核算_V1.3.md",
+      "hash": "3965787b7924507bc57b7309c4e114a397d2b559a30234aeb35e29392e846ad2",
+      "synced_at": "2026-12-08T21:00:08.740654"
+    },
+    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-STLM_结算服务执行_V1.1.md": {
+      "dest": "流程蓝图_L3-STLM_结算服务执行_V1.1.md",
+      "hash": "f740a2761784656057777e80b86237e708f335961ac9e739e28084f112f1ab64",
+      "synced_at": "2026-12-08T21:00:08.741077"
+    },
+    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-TRNG_课程培训服务执行_V1.1.md": {
+      "dest": "流程蓝图_L3-TRNG_课程培训服务执行_V1.1.md",
+      "hash": "2cbbeb9c6707e3d6775e1e53177422fdb163a90f2001d3dbdb93a8c4548953a2",
+      "synced_at": "2026-12-08T21:00:08.741656"
+    },
+    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-TRVL_机酒车服务执行_V1.2.md": {
+      "dest": "流程蓝图_L3-TRVL_机酒车服务执行_V1.2.md",
+      "hash": "07fd82624a12d3b430e906916cdf598699920968aae1d4da9411607459b4fa8a",
+      "synced_at": "2026-12-08T21:00:08.742144"
+    },
+    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-UCA_联合运营合约E2E_V1.0.md": {
+      "dest": "流程蓝图_L3-UCA_联合运营合约E2E_V1.0.md",
+      "hash": "91416bca9e10967797ceec70b3818ab5d6ba08ad95eb943e687904ccd10566fa",
+      "synced_at": "2026-12-08T21:00:08.742719"
+    },
+    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-URD_联合运营需求诊断_V1.3.md": {
+      "dest": "流程蓝图_L3-URD_联合运营需求诊断_V1.3.md",
+      "hash": "cb012be9fbe77c9c711c3c73f0910b244fd6a4eff16bfdfd68002a464d29e3f7",
+      "synced_at": "2026-12-08T21:00:08.743124"
+    },
+    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-URF_联合运营资源规整与框架方案设计_V1.0.md": {
+      "dest": "流程蓝图_L3-URF_联合运营资源规整与框架方案设计_V1.0.md",
+      "hash": "c9fc8861467b326de4af2078ca365b2faca465a00d0064040a767084c2b81d14",
+      "synced_at": "2026-12-08T21:00:08.743604"
+    },
+    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-USV_运营服务事项设计与内部验证_V1.1.md": {
+      "dest": "流程蓝图_L3-USV_运营服务事项设计与内部验证_V1.1.md",
+      "hash": "aab93d61eaee1edef4e2e0f7685a26795d33955f3ac748ca69f5dc09ee2ea474",
+      "synced_at": "2026-12-08T21:00:08.744265"
+    },
+    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/L3流程库/流程蓝图_L3-VPV_价值主张设计与验证流程_V1.1.md": {
+      "dest": "流程蓝图_L3-VPV_价值主张设计与验证流程_V1.1.md",
+      "hash": "213e351510964b6d2f351332705cd00ee6075f9c1a459321eec8586b26279e71",
+      "synced_at": "2026-12-08T21:00:08.744754"
     },
     "/Users/a112233/Desktop/流程架构项目_jasper/03_发布成果-交付物/权威数据/D1_价值节点清单_V3.62.xlsx": {
       "dest": "D1_价值节点清单_V3.62.xlsx",
       "hash": "e0fc7ecba2973fd6a2d2882145a9631a1fe6d58e2eb6caeb39e25c6f6830968a",
-      "synced_at": "2026-08-09T21:00:05.606353"
+      "synced_at": "2026-12-08T21:00:08.747333"
     },
     "/Users/a112233/Desktop/流程架构项目_jasper/03_发布成果-交付物/权威数据/D1_价值节点清单_V3.62.xlsx::md": {
       "dest": "D1_价值节点清单_V3.62.md",
       "source_hash": "e0fc7ecba2973fd6a2d2882145a9631a1fe6d58e2eb6caeb39e25c6f6830968a",
-      "synced_at": "2026-08-09T21:00:05.798772",
+      "synced_at": "2026-12-08T21:00:08.947820",
       "note": "由 D1_价值节点清单_V3.62.xlsx 机械转换生成，非独立原件"
+    },
+    "/Users/a112233/Desktop/流程架构项目_jasper/03_发布成果-交付物/权威数据/D2_价值节点_L3映射表_V2.19.csv": {
+      "dest": "D2_价值节点_L3映射表_V2.19.csv",
+      "hash": "23c3a3768e01095077b7b7597e00747e7741a40cbabf248f688f2fd9590173b8",
+      "synced_at": "2026-12-08T21:00:08.949945"
+    },
+    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/规则分析（Jasper）/Agent与Skill体系/L4两阶段复核_全量368条_合并版_v1.0.csv": {
+      "dest": "L4两阶段复核_全量368条_合并版_v1.0.csv",
+      "hash": "de6de3eaf6b35a4bc456832b2a4e846024d413262a2f3e4b31281b255df78704",
+      "synced_at": "2026-12-08T21:00:08.951762"
+    },
+    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/规则分析（Jasper）/Agent与Skill体系/L4流程_Skill封装可行性评估_确认最终版_v2.xlsx": {
+      "dest": "L4流程_Skill封装可行性评估_确认最终版_v2.xlsx",
+      "hash": "83ac6fa9d08aa726456c6784bb460d652dacd27eea708ad73ed1031b4d6b4e26",
+      "synced_at": "2026-12-08T21:00:08.953012"
+    },
+    "/Users/a112233/Desktop/流程架构项目_jasper/02_过程成果-工作产出/规则分析（Jasper）/Agent与Skill体系/L4流程_Skill封装可行性评估_确认最终版_v2.xlsx::md": {
+      "dest": "L4流程_Skill封装可行性评估_确认最终版_v2.md",
+      "source_hash": "83ac6fa9d08aa726456c6784bb460d652dacd27eea708ad73ed1031b4d6b4e26",
+      "synced_at": "2026-12-08T21:00:09.056068",
+      "note": "由 L4流程_Skill封装可行性评估_确认最终版_v2.xlsx 机械转换生成，非独立原件"
     }
   },
-  "updated_at": "2026-12-07T21:00:07.830923"
+  "updated_at": "2026-12-08T21:00:09.056368"
 }
