@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-10",
   "storage_policy": "OBSIDIAN_SSOT_TO_SERVER_JSON（本地唯一真相源在 OB知识库_vault，通过 compile_vault_to_kb.py 校验编译后同步至服务器供 kb_loader.py 远程调用）",
   "source_vault": "OB知识库_vault",
-  "product_count": 50,
+  "product_count": 67,
   "products": {
     "BLUE_WWGXB3": {
       "product_id": "BLUE_WWGXB3",
@@ -2278,6 +2278,242 @@
         "财富增值调配与稳健户口利率均为非保证；保障期至受保人128岁。"
       ]
     },
+    "CTF_FZ128": {
+      "product_id": "CTF_FZ128",
+      "aliases": [
+        "富致128",
+        "富緻128",
+        "富致128保险计划",
+        "「富緻128」保險計劃",
+        "FZ128"
+      ],
+      "carrier": "周大福",
+      "carrier_full": "周大福人寿保险有限公司",
+      "product_name": "「富緻128」保险计划",
+      "sources": {
+        "policy_doc": {
+          "doc_code": "缺口：本批未见官方保单条款",
+          "title": "缺口：本批仅有产品小册子，未见官方保单条款",
+          "pages": 0
+        },
+        "brochure": {
+          "doc_code": "MKT/PM/0514/GTC/2608",
+          "title": "「富緻128」保险计划产品小册子（12页）",
+          "pages": 12
+        }
+      },
+      "basic_specs": {
+        "pay_terms": [
+          "2年",
+          "5年",
+          "10年",
+          "15年"
+        ],
+        "min_annual_premium": {
+          "说明": "原文有最低保费，本卡按规则不收录金额"
+        },
+        "issue_age": {
+          "2年": "初生15日至80岁",
+          "5年": "初生15日至70岁",
+          "10年": "初生15日至65岁",
+          "15年": "初生15日至55岁"
+        },
+        "currencies": [
+          "USD"
+        ],
+        "currency_count": 1,
+        "cooling_off_days": 21
+      },
+      "dividend_and_clauses": {
+        "structure_type": "保证现金价值 + 非保证周年红利 + 非保证终期红利（另派保证可支取现金）。缺条款原文。",
+        "rb_cv_guaranteed": false,
+        "loan_termination_includes_rb": false,
+        "rb_clause": {
+          "ref": "产品小册子（MKT/PM/0514/GTC/2608）计划特点页",
+          "quote": "於第6個保單週年日起每年派發非保證週年紅利。您可以即時提取已派發的非保證週年紅利，或將它保留於保單內累積生息或用作扣減保費。"
+        },
+        "tb_clause": {
+          "ref": "产品小册子（MKT/PM/0514/GTC/2608）计划一览表",
+          "quote": "於保單生效期內，將由第10個保單週年日起每年公佈，並非保證。終期紅利於退保/部份退保、期滿或受保人身故时支付（已行使保單延續選項除外）。"
+        },
+        "loan_termination_clause": {
+          "ref": "缺口：本批未见官方保单条款",
+          "quote": "缺口：贷款超额/自动终止条款须对照保单文件；小册子未逐字载明贷款超额自动终止专条。"
+        },
+        "loan_cap_rule": "缺口：本批未见官方保单条款",
+        "surrender_delay_right": "缺口：本批未见官方保单条款"
+      },
+      "investment_strategy": {
+        "ref": "产品小册子（MKT/PM/0514/GTC/2608）约第8页",
+        "range": {
+          "fixed_income": "65%–90%",
+          "equity_type": "10%–35%"
+        },
+        "long_term_target": {
+          "fixed_income": "65%–90%",
+          "equity_type": "10%–35%"
+        },
+        "summary": "长期目标：固定收入类别65%–90%、股权类型10%–35%；美国/欧洲/亚太为主。"
+      },
+      "features": {
+        "currency_conversion": {
+          "available": false,
+          "detail": "小册子计划一览列保单货币为美元；未见多币种转换专章。"
+        },
+        "policy_split": {
+          "available": false,
+          "detail": "小册子未见保单分拆专章（有保单延续选项）。"
+        },
+        "value_lock_in": {
+          "available": false,
+          "detail": "小册子未见红利锁定/解锁。"
+        },
+        "change_insured": {
+          "available": true,
+          "detail": "第1周年起无限次转换受保人；保障至新受保人128岁或第128周年（较早者）。"
+        },
+        "premium_holiday_waiver": {
+          "available": true,
+          "detail": "第3周年起可申请；5年缴上限2年、10/15年缴上限4年（2年缴不适用）。"
+        },
+        "incapacity_protection": {
+          "available": false,
+          "detail": "未见失能专章；有「额外守护您现金保障」（重疾后连续3周年派发）。"
+        },
+        "retirement_income": {
+          "available": true,
+          "detail": "保证可支取现金最长至第128周年/受保人128岁。"
+        },
+        "education_award": {
+          "available": false,
+          "detail": "未见学术优异奖。"
+        },
+        "legacy_continuation": {
+          "available": true,
+          "detail": "保单延续选项（至受益人）。"
+        }
+      },
+      "key_risks_and_limits": [
+        "本批仅有产品小册子，缺官方保单条款。",
+        "周年红利与终期红利均为非保证；保费假期内暂停部分派发。",
+        "未校准（本批单边入库，不标 verified）"
+      ]
+    },
+    "CTF_RYSD": {
+      "product_id": "CTF_RYSD",
+      "aliases": [
+        "荣耀世代",
+        "榮耀世代",
+        "荣耀世代储蓄保险计划",
+        "「榮耀世代」儲蓄保險計劃",
+        "RYSD"
+      ],
+      "carrier": "周大福",
+      "carrier_full": "周大福人寿保险有限公司",
+      "product_name": "「荣耀世代」储蓄保险计划",
+      "sources": {
+        "policy_doc": {
+          "doc_code": "缺口：本批未见官方保单条款",
+          "title": "缺口：本批仅有产品小册子，未见官方保单条款",
+          "pages": 0
+        },
+        "brochure": {
+          "doc_code": "MKT/PM/0611/GTC/2608",
+          "title": "「荣耀世代」储蓄保险计划产品小册子（13页）",
+          "pages": 13
+        }
+      },
+      "basic_specs": {
+        "pay_terms": [
+          "整付保费"
+        ],
+        "min_annual_premium": {
+          "说明": "原文有最低保费，本卡按规则不收录金额"
+        },
+        "issue_age": {
+          "整付": "小册子有投保年龄表，逐字以小册子计划一览为准（本卡不抄金额门槛）"
+        },
+        "currencies": [
+          "USD"
+        ],
+        "currency_count": 1,
+        "cooling_off_days": 21
+      },
+      "dividend_and_clauses": {
+        "structure_type": "分红外形（小册子披露非保证红利/终期相关；缺条款逐字）。",
+        "rb_cv_guaranteed": false,
+        "loan_termination_includes_rb": false,
+        "rb_clause": {
+          "ref": "产品小册子（MKT/PM/0611/GTC/2608）",
+          "quote": "缺口细化：小册子载有非保证红利相关披露；归原/复归法定定义须补保单条款后逐字校准。本批仅据小册子确认存在非保证红利结构。"
+        },
+        "tb_clause": {
+          "ref": "产品小册子（MKT/PM/0611/GTC/2608）",
+          "quote": "缺口细化：终期红利法定措辞须补保单条款；小册子风险披露提及非保证利益可能与说明书不同。"
+        },
+        "loan_termination_clause": {
+          "ref": "缺口：本批未见官方保单条款",
+          "quote": "缺口：贷款超额自动终止须对照保单条款。"
+        },
+        "loan_cap_rule": "缺口：本批未见官方保单条款",
+        "surrender_delay_right": "缺口：本批未见官方保单条款"
+      },
+      "investment_strategy": {
+        "ref": "产品小册子（MKT/PM/0611/GTC/2608）投资策略章节",
+        "range": {
+          "fixed_income": "见小册子目标资产表",
+          "growth_assets": "见小册子目标资产表"
+        },
+        "long_term_target": {
+          "fixed_income": "见小册子",
+          "growth_assets": "见小册子"
+        },
+        "summary": "以小册子投资理念/目标资产组合为准；本卡不臆造未清晰OCR的精确百分比区间，补录时可对照册内投资页。"
+      },
+      "features": {
+        "currency_conversion": {
+          "available": false,
+          "detail": "小册子列保单货币为美元；未见多币种转换专章。"
+        },
+        "policy_split": {
+          "available": false,
+          "detail": "小册子未见明确保单分拆专章（待条款复核）。"
+        },
+        "value_lock_in": {
+          "available": false,
+          "detail": "小册子未见锁定/解锁专章（待条款复核）。"
+        },
+        "change_insured": {
+          "available": true,
+          "detail": "小册子披露转换受保人相关特色（细则以条款为准）。"
+        },
+        "premium_holiday_waiver": {
+          "available": false,
+          "detail": "整付保费计划；小册子未见保费假期。"
+        },
+        "incapacity_protection": {
+          "available": false,
+          "detail": "未见失能专章（待条款复核）。"
+        },
+        "retirement_income": {
+          "available": false,
+          "detail": "未见独立退休入息专章（待条款复核）。"
+        },
+        "education_award": {
+          "available": false,
+          "detail": "未见学术奖。"
+        },
+        "legacy_continuation": {
+          "available": true,
+          "detail": "小册子披露传承相关选项（细则以条款为准）。"
+        }
+      },
+      "key_risks_and_limits": [
+        "本批仅有产品小册子，缺官方保单条款。",
+        "整付美元储蓄；非保证利益以小册子风险披露为准。",
+        "未校准（本批单边入库，不标 verified）"
+      ]
+    },
     "CLHK_WLYY": {
       "product_id": "CLHK_WLYY",
       "aliases": [
@@ -2398,6 +2634,121 @@
         "贷款终止仅挂钩保证现金价值（第16条）。",
         "冷静期21个历日（第2条定义）。",
         "小册子纯图像：缴付年期／年龄／币种／投资比例待补。"
+      ]
+    },
+    "CLHK_FSLN": {
+      "product_id": "CLHK_FSLN",
+      "aliases": [
+        "丰盛连年",
+        "豐盛連年",
+        "丰盛连年储蓄保险计划",
+        "豐盛連年儲蓄保險計劃",
+        "FSLN",
+        "C462"
+      ],
+      "carrier": "国寿",
+      "carrier_full": "中国人寿保险（海外）股份有限公司",
+      "product_name": "丰盛连年储蓄保险计划",
+      "sources": {
+        "policy_doc": {
+          "doc_code": "缺口：本批未见官方保单条款",
+          "title": "缺口：本批仅有产品小册子，未见官方保单条款",
+          "pages": 0
+        },
+        "brochure": {
+          "doc_code": "C462-C463",
+          "title": "丰盛连年储蓄保险计划产品小册子（12页，OCR）",
+          "pages": 12
+        }
+      },
+      "basic_specs": {
+        "pay_terms": [
+          "5年"
+        ],
+        "min_annual_premium": {
+          "说明": "原文有最低保费，本卡按规则不收录金额"
+        },
+        "issue_age": {
+          "5年": "15天至80岁"
+        },
+        "currencies": [
+          "HKD",
+          "USD"
+        ],
+        "currency_count": 2,
+        "cooling_off_days": 21
+      },
+      "dividend_and_clauses": {
+        "structure_type": "保证可支取现金 + 非保证红利（约第31周年起）+ 非保证终期红利（约第8周年起）。缺条款。",
+        "rb_cv_guaranteed": false,
+        "loan_termination_includes_rb": false,
+        "rb_clause": {
+          "ref": "产品小册子（C462-C463）约第3页（OCR）",
+          "quote": "為進一步助您累積財富，本計劃由第31個保單週年日（即紅利開始日）起，將於其後每個保單週年日派發非保證紅利（如有）。您可將非保證紅利累積於保單內滾存生息，亦可選擇提取金額。"
+        },
+        "tb_clause": {
+          "ref": "产品小册子（C462-C463）约第3页（OCR）",
+          "quote": "本計劃將由第8個保單週年日（即終期紅利開始日）起……終期紅利（如有）；个案说明亦写明「終期紅利為非保證及為一次性分紅，並非永久附加於保單上，在日後公佈時終期紅利之金額或會有所增減」。"
+        },
+        "loan_termination_clause": {
+          "ref": "缺口：本批未见官方保单条款",
+          "quote": "缺口：贷款超额自动终止须对照保单条款。"
+        },
+        "loan_cap_rule": "缺口：本批未见官方保单条款",
+        "surrender_delay_right": "缺口：本批未见官方保单条款"
+      },
+      "investment_strategy": {
+        "ref": "产品小册子（C462-C463）",
+        "range": {
+          "note": "OCR未见清晰目标资产百分比表"
+        },
+        "long_term_target": {
+          "note": "缺口：小册子投资页OCR不完整"
+        },
+        "summary": "扫描件OCR未完整识别目标资产百分比；补条款/更清晰小册子前，投资策略区间标缺口。"
+      },
+      "features": {
+        "currency_conversion": {
+          "available": false,
+          "detail": "计划概要列港元/美元可选投保货币；未见保单期内货币转换专章。"
+        },
+        "policy_split": {
+          "available": true,
+          "detail": "可由第5周年或缴费期满日（较后者）起行使保单分拆；分拆保单不设冷静期（小册子）。"
+        },
+        "value_lock_in": {
+          "available": false,
+          "detail": "未见红利锁定专章。"
+        },
+        "change_insured": {
+          "available": true,
+          "detail": "第1周年起可无限次转换受保人；可指定最多两名后补受保人。"
+        },
+        "premium_holiday_waiver": {
+          "available": true,
+          "detail": "第2周年起可行使长达2年保费假期（须符合公司条件）。"
+        },
+        "incapacity_protection": {
+          "available": false,
+          "detail": "未见失能专章。"
+        },
+        "retirement_income": {
+          "available": true,
+          "detail": "第5–30周年每个周年派发保证可支取现金（约等于基本金额之3.889%，合共约100.889%）。"
+        },
+        "education_award": {
+          "available": false,
+          "detail": "未见学术奖。"
+        },
+        "legacy_continuation": {
+          "available": true,
+          "detail": "后补受保人安排 + 身故赔偿分期（10/20/30年）。"
+        }
+      },
+      "key_risks_and_limits": [
+        "本批仅有扫描版小册子（OCR），缺官方保单条款。",
+        "非保证红利自约第31周年起；终期红利自约第8周年起且非永久附加。",
+        "未校准（本批单边入库，不标 verified）"
       ]
     },
     "CLHK_FR3": {
@@ -3260,6 +3611,245 @@
         "本批条款仅为利益保障节选；小册子标注香港派发——与CLHK分卡，勿合并事实。"
       ]
     },
+    "CPIC_SDYX3": {
+      "product_id": "CPIC_SDYX3",
+      "aliases": [
+        "世代悦享3",
+        "世代悅享3",
+        "世代悦享储蓄寿险计划3",
+        "Everlasting Joy 3",
+        "SDYX3",
+        "J3202606"
+      ],
+      "carrier": "太保",
+      "carrier_full": "中国太平洋人寿保险（香港）有限公司",
+      "product_name": "世代悦享储蓄寿险计划3",
+      "sources": {
+        "policy_doc": {
+          "doc_code": "缺口：本批未见官方保单条款",
+          "title": "缺口：本批仅有产品小册子，未见官方保单条款",
+          "pages": 0
+        },
+        "brochure": {
+          "doc_code": "J3202606",
+          "title": "世代悦享3产品小册子（15页）",
+          "pages": 15
+        }
+      },
+      "basic_specs": {
+        "pay_terms": [
+          "见小册子计划一览"
+        ],
+        "min_annual_premium": {
+          "说明": "原文有最低保费，本卡按规则不收录金额"
+        },
+        "issue_age": {
+          "说明": "见小册子计划一览"
+        },
+        "currencies": [
+          "HKD",
+          "USD",
+          "RMB"
+        ],
+        "currency_count": 3,
+        "cooling_off_days": 21
+      },
+      "dividend_and_clauses": {
+        "structure_type": "三段式（保证现金价值 + 归原红利[宣布后面值=现价且保证] + 终期红利[非保证]）。缺条款原文。",
+        "rb_cv_guaranteed": true,
+        "loan_termination_includes_rb": true,
+        "rb_clause": {
+          "ref": "产品小册子（J3202606）约第3页",
+          "quote": "歸原紅利為非保證，我們將由指定的保單週年日起每年宣布歸原紅利的面值及現金價值，金額一經宣布即為保證。歸原紅利的面值相等於其現金價值。"
+        },
+        "tb_clause": {
+          "ref": "产品小册子（J3202606）约第3页",
+          "quote": "非保證終期紅利（小册子「重要說明 – 歸原紅利及終期紅利」部；法定逐字以条款为准）。"
+        },
+        "loan_termination_clause": {
+          "ref": "产品小册子（J3202606）风险披露",
+          "quote": "當保單的未償還貸款及其累積利息超過有關上限，您的保單將會失效，請參閱保單條款以了解有關上限之詳情。"
+        },
+        "loan_cap_rule": "小册子提示上限见保单条款；退保价值组成含归原现价+终期现价+红利锁定账户（约p.9）。",
+        "surrender_delay_right": "缺口：本批未见官方保单条款"
+      },
+      "investment_strategy": {
+        "ref": "产品小册子（J3202606）投资策略",
+        "range": {
+          "growth_assets": "0%–80%",
+          "fixed_income": "见小册子"
+        },
+        "long_term_target": {
+          "growth_assets": "0%–80%",
+          "fixed_income": "见小册子"
+        },
+        "summary": "小册子披露增长型资产0%–80%；固定收益以政府/企业债券及私募债券等为主（细则见投资页）。"
+      },
+      "features": {
+        "currency_conversion": {
+          "available": true,
+          "detail": "提供货币转换选项（可转至港元、人民币或其他公司提供之货币计划）；转换后冷静期不适用；细则见小册子备注。",
+          "start_year": null,
+          "count": 3
+        },
+        "policy_split": {
+          "available": true,
+          "detail": "小册子披露保单分拆；分拆保单冷静期不适用。"
+        },
+        "value_lock_in": {
+          "available": true,
+          "detail": "有红利锁定账户相关安排（与归原/终期一并出现于退保组成）。"
+        },
+        "change_insured": {
+          "available": true,
+          "detail": "有转换受保人相关披露。"
+        },
+        "premium_holiday_waiver": {
+          "available": false,
+          "detail": "小册子未见明确保费假期专章（待条款复核）。"
+        },
+        "incapacity_protection": {
+          "available": false,
+          "detail": "未见失能专章。"
+        },
+        "retirement_income": {
+          "available": false,
+          "detail": "未见独立退休入息专章。"
+        },
+        "education_award": {
+          "available": false,
+          "detail": "未见学术奖。"
+        },
+        "legacy_continuation": {
+          "available": true,
+          "detail": "有保单继承/传承相关披露。"
+        }
+      },
+      "key_risks_and_limits": [
+        "本批仅有小册子，缺条款。",
+        "归原宣布后面值=现价且保证（据小册子）；贷款上限细节须补条款。",
+        "未校准（本批单边入库，不标 verified）"
+      ]
+    },
+    "CPIC_SDZXRY": {
+      "product_id": "CPIC_SDZXRY",
+      "aliases": [
+        "世代臻享荣耀版",
+        "世代臻享2荣耀版",
+        "世代臻享储蓄寿险计划荣耀版",
+        "Everlasting Treasure 2 Glory",
+        "SDZXRY",
+        "GT202609"
+      ],
+      "carrier": "太保",
+      "carrier_full": "中国太平洋人寿保险（香港）有限公司",
+      "product_name": "世代臻享储蓄寿险计划荣耀版",
+      "sources": {
+        "policy_doc": {
+          "doc_code": "缺口：本批未见官方保单条款",
+          "title": "缺口：本批仅有产品小册子，未见官方保单条款",
+          "pages": 0
+        },
+        "brochure": {
+          "doc_code": "GT202609",
+          "title": "世代臻享2（荣耀版）产品小册子（11页）",
+          "pages": 11
+        }
+      },
+      "basic_specs": {
+        "pay_terms": [
+          "见小册子"
+        ],
+        "min_annual_premium": {
+          "说明": "原文有最低保费，本卡按规则不收录金额"
+        },
+        "issue_age": {
+          "说明": "见小册子"
+        },
+        "currencies": [
+          "USD"
+        ],
+        "currency_count": 1,
+        "cooling_off_days": 21
+      },
+      "dividend_and_clauses": {
+        "structure_type": "保证现金价值 + 非保证终期红利（可锁定）。未见归原。缺条款。",
+        "rb_cv_guaranteed": false,
+        "loan_termination_includes_rb": false,
+        "rb_clause": {
+          "ref": "产品小册子（GT202609）",
+          "quote": "本计划小册子披露保证现金价值及非保证终期红利；未见归原/复归红利结构。"
+        },
+        "tb_clause": {
+          "ref": "产品小册子（GT202609）约第2–4页",
+          "quote": "亦會派發非保證終期紅利……由第10個保單週年日起，您可行使「終期紅利鎖定選項」……每次可將高達75%的已宣布之終期紅利鎖定，並存於保單的紅利鎖定帳戶內賺取非保證的利息。"
+        },
+        "loan_termination_clause": {
+          "ref": "缺口：本批未见官方保单条款",
+          "quote": "缺口：贷款超额自动终止须对照保单条款。"
+        },
+        "loan_cap_rule": "缺口：本批未见官方保单条款",
+        "surrender_delay_right": "缺口：本批未见官方保单条款"
+      },
+      "investment_strategy": {
+        "ref": "产品小册子（GT202609）投资/风险页",
+        "range": {
+          "fixed_income": "见小册子",
+          "growth_assets": "见小册子"
+        },
+        "long_term_target": {
+          "fixed_income": "见小册子",
+          "growth_assets": "见小册子"
+        },
+        "summary": "以小册子投资策略页为准；本卡不臆造未清晰列出的精确区间。"
+      },
+      "features": {
+        "currency_conversion": {
+          "available": false,
+          "detail": "小册子主推美元；未见多币种转换主打（待条款复核）。"
+        },
+        "policy_split": {
+          "available": true,
+          "detail": "第3个保单周年日或之后可申请保单分拆；分拆保单冷静期不适用。"
+        },
+        "value_lock_in": {
+          "available": true,
+          "detail": "第10周年起终期红利锁定，每次最高75%至红利锁定账户，无解锁披露。",
+          "start_year": 10,
+          "range_pct": "每次最高75%",
+          "unlock_available": false
+        },
+        "change_insured": {
+          "available": true,
+          "detail": "有转换受保人/保单继承相关披露。"
+        },
+        "premium_holiday_waiver": {
+          "available": false,
+          "detail": "未见保费假期专章。"
+        },
+        "incapacity_protection": {
+          "available": false,
+          "detail": "未见失能专章。"
+        },
+        "retirement_income": {
+          "available": false,
+          "detail": "未见独立退休入息专章。"
+        },
+        "education_award": {
+          "available": false,
+          "detail": "未见学术奖。"
+        },
+        "legacy_continuation": {
+          "available": true,
+          "detail": "有保单继承相关披露。"
+        }
+      },
+      "key_risks_and_limits": [
+        "本批仅有小册子，缺条款。",
+        "无归原；终期红利非保证，可自第10周年锁定（最高75%/次）。",
+        "未校准（本批单边入库，不标 verified）"
+      ]
+    },
     "CPIC_JMY": {
       "product_id": "CPIC_JMY",
       "aliases": [
@@ -3378,6 +3968,120 @@
         "限额发售：是否可投保取决于当时额度／发售安排。",
         "终期红利非保证；贷款限额含终期，终期下调可能压缩可借空间并加速触发终止。",
         "提前退保／部分退保可能导致回报大幅低于预期甚至低于已缴保费（手册风险披露）。"
+      ]
+    },
+    "CPIC_XAY": {
+      "product_id": "CPIC_XAY",
+      "aliases": [
+        "鑫安逸",
+        "鑫安逸储蓄保险计划",
+        "Golden Pleasure",
+        "XAY",
+        "NA202606"
+      ],
+      "carrier": "太保",
+      "carrier_full": "中国太平洋人寿保险（香港）有限公司",
+      "product_name": "鑫安逸储蓄保险计划",
+      "sources": {
+        "policy_doc": {
+          "doc_code": "缺口：本批未见官方保单条款",
+          "title": "缺口：本批仅有产品小册子，未见官方保单条款",
+          "pages": 0
+        },
+        "brochure": {
+          "doc_code": "NA202606",
+          "title": "鑫安逸产品小册子（8页）",
+          "pages": 8
+        }
+      },
+      "basic_specs": {
+        "pay_terms": [
+          "见小册子"
+        ],
+        "min_annual_premium": {
+          "说明": "原文有最低保费，本卡按规则不收录金额"
+        },
+        "issue_age": {
+          "说明": "见小册子"
+        },
+        "currencies": [
+          "HKD",
+          "USD"
+        ],
+        "currency_count": 2,
+        "cooling_off_days": 21
+      },
+      "dividend_and_clauses": {
+        "structure_type": "小册子披露保证与非保证利益（细节见计划页）；缺条款逐字。",
+        "rb_cv_guaranteed": false,
+        "loan_termination_includes_rb": false,
+        "rb_clause": {
+          "ref": "产品小册子（NA202606）",
+          "quote": "缺口细化：归原/复归是否设置须补保单条款；本批小册子篇幅较短，未给出可逐字引用的归原定义专段。"
+        },
+        "tb_clause": {
+          "ref": "产品小册子（NA202606）",
+          "quote": "缺口细化：终期红利法定措辞须补保单条款。"
+        },
+        "loan_termination_clause": {
+          "ref": "缺口：本批未见官方保单条款",
+          "quote": "缺口：贷款超额自动终止须对照保单条款。"
+        },
+        "loan_cap_rule": "缺口：本批未见官方保单条款",
+        "surrender_delay_right": "缺口：本批未见官方保单条款"
+      },
+      "investment_strategy": {
+        "ref": "产品小册子（NA202606）",
+        "range": {
+          "note": "见小册子投资页"
+        },
+        "long_term_target": {
+          "note": "见小册子"
+        },
+        "summary": "以小册子投资披露为准；缺条款与更完整资产表时不臆造百分比。"
+      },
+      "features": {
+        "currency_conversion": {
+          "available": false,
+          "detail": "可选港元或美元投保；未见保单期内货币转换专章。"
+        },
+        "policy_split": {
+          "available": true,
+          "detail": "小册子提及分拆相关冷静期不适用情形（待条款复核细则）。"
+        },
+        "value_lock_in": {
+          "available": false,
+          "detail": "未见锁定专章。"
+        },
+        "change_insured": {
+          "available": true,
+          "detail": "有转换受保人/保单继承相关披露。"
+        },
+        "premium_holiday_waiver": {
+          "available": false,
+          "detail": "未见保费假期专章。"
+        },
+        "incapacity_protection": {
+          "available": false,
+          "detail": "未见失能专章。"
+        },
+        "retirement_income": {
+          "available": false,
+          "detail": "未见独立退休入息专章。"
+        },
+        "education_award": {
+          "available": false,
+          "detail": "未见学术奖。"
+        },
+        "legacy_continuation": {
+          "available": true,
+          "detail": "有保单继承相关披露。"
+        }
+      },
+      "key_risks_and_limits": [
+        "本批仅有8页小册子，缺条款；多项红利法定定义标缺口。",
+        "保单货币港元/美元。",
+        "未校准（本批单边入库，不标 verified）"
       ]
     },
     "TPLHK_YNLX2": {
@@ -3633,6 +4337,124 @@
         "整付无保费假期／自动保费贷款；2／5年缴有自动保费贷款风险。",
         "灵活入息行使后保单终止，不再派发復歸／终期／额外终期。",
         "意外身故权益于第1个保单周年日即自动终止；提前退保可能少于已缴保费。"
+      ]
+    },
+    "TPMAC_XYRS": {
+      "product_id": "TPMAC_XYRS",
+      "aliases": [
+        "喜悦人生",
+        "喜悅人生",
+        "喜悦人生终身储蓄保险计划",
+        "Superior Delight Whole Life Savings Plan",
+        "XYRS"
+      ],
+      "carrier": "太平澳门",
+      "carrier_full": "中国太平人寿保险（澳门）股份有限公司",
+      "product_name": "喜悦人生终身储蓄保险计划",
+      "sources": {
+        "policy_doc": {
+          "doc_code": "缺口：本批未见官方保单条款",
+          "title": "缺口：本批仅有产品小册子，未见官方保单条款",
+          "pages": 0
+        },
+        "brochure": {
+          "doc_code": "Macau_SV_SD_PB_OC (01/25)C",
+          "title": "喜悦人生终身储蓄保险计划产品小册子（11页，2025年1月）",
+          "pages": 11
+        }
+      },
+      "basic_specs": {
+        "pay_terms": [
+          "见小册子"
+        ],
+        "min_annual_premium": {
+          "说明": "原文有最低保费，本卡按规则不收录金额"
+        },
+        "issue_age": {
+          "说明": "见小册子"
+        },
+        "currencies": [
+          "USD",
+          "HKD",
+          "MOP"
+        ],
+        "currency_count": 3,
+        "cooling_off_days": 21
+      },
+      "dividend_and_clauses": {
+        "structure_type": "现金红利 + 终期相关非保证利益（小册子披露）。缺条款。",
+        "rb_cv_guaranteed": false,
+        "loan_termination_includes_rb": false,
+        "rb_clause": {
+          "ref": "产品小册子（Macau_SV_SD_PB_OC (01/25)C）",
+          "quote": "小册子披露现金红利及由现金红利积存的任何利息为非保证；归原/复归法定分类须补条款。"
+        },
+        "tb_clause": {
+          "ref": "产品小册子（Macau_SV_SD_PB_OC (01/25)C）",
+          "quote": "小册子披露终期/非保证利益可能与销售说明文件不同；法定措辞须补条款。"
+        },
+        "loan_termination_clause": {
+          "ref": "缺口：本批未见官方保单条款",
+          "quote": "缺口：贷款超额自动终止须对照保单条款。"
+        },
+        "loan_cap_rule": "缺口：本批未见官方保单条款",
+        "surrender_delay_right": "缺口：本批未见官方保单条款"
+      },
+      "investment_strategy": {
+        "ref": "产品小册子投资策略页",
+        "range": {
+          "fixed_income": "见小册子",
+          "growth_assets": "见小册子"
+        },
+        "long_term_target": {
+          "fixed_income": "见小册子",
+          "growth_assets": "见小册子"
+        },
+        "summary": "公司主要投资策略致力于建立均衡投资组合，含固定收益工具等（见小册子）；本卡不臆造未清晰百分比。"
+      },
+      "features": {
+        "currency_conversion": {
+          "available": false,
+          "detail": "投保可选美元/港元/澳门元；未见保单期内货币转换专章。"
+        },
+        "policy_split": {
+          "available": true,
+          "detail": "小册子披露保单分拆；分拆之保单不设冷静期。"
+        },
+        "value_lock_in": {
+          "available": false,
+          "detail": "未见锁定专章。"
+        },
+        "change_insured": {
+          "available": true,
+          "detail": "有转换受保人相关披露（细则待条款）。"
+        },
+        "premium_holiday_waiver": {
+          "available": false,
+          "detail": "未见保费假期专章。"
+        },
+        "incapacity_protection": {
+          "available": false,
+          "detail": "未见失能专章。"
+        },
+        "retirement_income": {
+          "available": false,
+          "detail": "未见独立退休入息专章。"
+        },
+        "education_award": {
+          "available": false,
+          "detail": "未见学术奖。"
+        },
+        "legacy_continuation": {
+          "available": true,
+          "detail": "有传承/分拆相关披露。"
+        }
+      },
+      "key_risks_and_limits": [
+        "本批仅有小册子，缺条款。",
+        "产品仅限澳门特别行政区境内销售。",
+        "现金红利及其积存利息为非保证。",
+        "未校准（本批单边入库，不标 verified）"
       ]
     },
     "AXA_FM2J": {
@@ -5203,6 +6025,233 @@
         "3年缴为限量发售，公司可随时收回而不作另行通知（小册子印刷页第8页）。"
       ]
     },
+    "ML_CZHY": {
+      "product_id": "ML_CZHY",
+      "aliases": [
+        "财挚宏耀",
+        "財摯宏耀",
+        "财挚宏耀保险计划",
+        "CZHY",
+        "PA-SP"
+      ],
+      "carrier": "宏利",
+      "carrier_full": "宏利人寿保险（国际）有限公司",
+      "product_name": "财挚宏耀保险计划",
+      "sources": {
+        "policy_doc": {
+          "doc_code": "1-PA-SP-TC (01/2026)",
+          "title": "财挚宏耀保险计划保单条款（整付，22页）",
+          "pages": 22
+        },
+        "brochure": {
+          "doc_code": "缺口：本批未见官方产品小册子",
+          "title": "缺口：本批仅有保单条款，未见官方产品小册子",
+          "pages": 0
+        }
+      },
+      "basic_specs": {
+        "pay_terms": [
+          "整付保费"
+        ],
+        "min_annual_premium": {
+          "说明": "原文有最低保费，本卡按规则不收录金额"
+        },
+        "issue_age": {
+          "说明": "承保表载明；本卡不抄样本数字"
+        },
+        "currencies": [
+          "USD"
+        ],
+        "currency_count": 1,
+        "cooling_off_days": 21
+      },
+      "dividend_and_clauses": {
+        "structure_type": "两段式（保证现金价值 + 非保证终期红利；可锁定终期）。无归原/复归。",
+        "rb_cv_guaranteed": false,
+        "loan_termination_includes_rb": false,
+        "rb_clause": {
+          "ref": "保单条款（1-PA-SP-TC (01/2026)）结构说明",
+          "quote": "本计划不设每年派发之归原/复归红利，仅提供保证现金价值及非保证终期红利（见第19条）。"
+        },
+        "tb_clause": {
+          "ref": "保单条款（1-PA-SP-TC (01/2026)）第11页 第19条",
+          "quote": "終期紅利將於保單完全退保或部分退保，或受保人身故時支付。終期紅利為非保證。終期紅利的金額由本公司不定期加以修訂及全權決定。本公司或會隨時更改或撤消終期紅利。"
+        },
+        "loan_termination_clause": {
+          "ref": "保单条款（1-PA-SP-TC (01/2026)）第11页 第18条",
+          "quote": "若任何時間欠款相等於或超過表格所示現金價值、任何累積非保證入息及任何累積已鎖定終期紅利的總和，本公司對保單之一切責任即告終止。"
+        },
+        "loan_cap_rule": "贷款价值（含利息）相等于下个周年日表格所示现金价值、累积非保证入息及累积已锁定终期红利总和的某个百分比（公司不时厘定）（第17条）。",
+        "surrender_delay_right": "缺口：本批条款未单独摘录退保延期专条页码。"
+      },
+      "investment_strategy": {
+        "ref": "缺口：本批未见官方产品小册子",
+        "range": {
+          "note": "缺小册子"
+        },
+        "long_term_target": {
+          "note": "缺小册子"
+        },
+        "summary": "缺口：本批未见产品小册子，投资策略目标配置无法标注页码与区间。"
+      },
+      "features": {
+        "currency_conversion": {
+          "available": false,
+          "detail": "条款样本列美元；未见货币转换专章。"
+        },
+        "policy_split": {
+          "available": false,
+          "detail": "未见保单分拆专章。"
+        },
+        "value_lock_in": {
+          "available": true,
+          "detail": "条款身故/贷款涉及「累积已锁定终期红利」；锁定细则待小册子/批注补全。"
+        },
+        "change_insured": {
+          "available": false,
+          "detail": "未见转换受保人专章。"
+        },
+        "premium_holiday_waiver": {
+          "available": false,
+          "detail": "整付保费；未见保费假期。"
+        },
+        "incapacity_protection": {
+          "available": true,
+          "detail": "含身心守护预支保障条款专章。"
+        },
+        "retirement_income": {
+          "available": false,
+          "detail": "未见独立退休入息专章。"
+        },
+        "education_award": {
+          "available": false,
+          "detail": "未见学术奖。"
+        },
+        "legacy_continuation": {
+          "available": false,
+          "detail": "未见保单延续专章。"
+        }
+      },
+      "key_risks_and_limits": [
+        "本批仅有整付条款，缺小册子。",
+        "无归原；贷款终止线含GCV+累积非保证入息+已锁定终期红利，不含未锁定终期。",
+        "未校准（本批单边入库，不标 verified）"
+      ]
+    },
+    "FWD_ZYS2": {
+      "product_id": "FWD_ZYS2",
+      "aliases": [
+        "智优盛2",
+        "智優盛2",
+        "智优盛储蓄保险计划2",
+        "ZYS2",
+        "EWP2"
+      ],
+      "carrier": "富卫",
+      "carrier_full": "富卫人寿保险（百慕达）有限公司",
+      "product_name": "智优盛储蓄保险计划2",
+      "sources": {
+        "policy_doc": {
+          "doc_code": "LBC EWP2 V082024H",
+          "title": "智优盛储蓄保险计划2保单条款（16页）",
+          "pages": 16
+        },
+        "brochure": {
+          "doc_code": "缺口：本批未见官方产品小册子",
+          "title": "缺口：本批仅有保单条款，未见官方产品小册子",
+          "pages": 0
+        }
+      },
+      "basic_specs": {
+        "pay_terms": [
+          "见保单资料页（条款定义含预缴第二年保费）"
+        ],
+        "min_annual_premium": {
+          "说明": "原文有最低保费，本卡按规则不收录金额"
+        },
+        "issue_age": {
+          "说明": "保单资料页"
+        },
+        "currencies": [
+          "见保单资料页"
+        ],
+        "currency_count": 1,
+        "cooling_off_days": 21
+      },
+      "dividend_and_clauses": {
+        "structure_type": "保证现金价值型短年期储蓄（期满日为第8个保单周年日）；条款未见归原/复归/终期红利。",
+        "rb_cv_guaranteed": false,
+        "loan_termination_includes_rb": false,
+        "rb_clause": {
+          "ref": "保单条款（LBC EWP2 V082024H）结构说明",
+          "quote": "本计划不设每年派发之归原/复归红利；条款权益以保证现金价值、期满权益等为主。"
+        },
+        "tb_clause": {
+          "ref": "保单条款（LBC EWP2 V082024H）结构说明",
+          "quote": "本条款样本未见终期红利专条。"
+        },
+        "loan_termination_clause": {
+          "ref": "保单条款（LBC EWP2 V082024H）定义/权益",
+          "quote": "总欠款定义提及保单贷款，但本样本未见独立的「贷款超额自动终止」专条；退保价值=保证现金价值扣除总欠款及保费征费（第4.2条）。"
+        },
+        "loan_cap_rule": "缺口：未见明确最高贷款百分比专条。",
+        "surrender_delay_right": "缺口：未见明确最长延期月数专条。"
+      },
+      "investment_strategy": {
+        "ref": "缺口：本批未见官方产品小册子",
+        "range": {
+          "note": "缺小册子"
+        },
+        "long_term_target": {
+          "note": "缺小册子"
+        },
+        "summary": "缺口：本批未见产品小册子，投资策略无法标注。"
+      },
+      "features": {
+        "currency_conversion": {
+          "available": false,
+          "detail": "未见货币转换专章。"
+        },
+        "policy_split": {
+          "available": false,
+          "detail": "未见保单分拆专章。"
+        },
+        "value_lock_in": {
+          "available": false,
+          "detail": "未见锁定专章。"
+        },
+        "change_insured": {
+          "available": true,
+          "detail": "第1周年起可书面申请更改被保人（第4.4条）。"
+        },
+        "premium_holiday_waiver": {
+          "available": false,
+          "detail": "未见保费假期。"
+        },
+        "incapacity_protection": {
+          "available": false,
+          "detail": "未见失能专章。"
+        },
+        "retirement_income": {
+          "available": false,
+          "detail": "短年期至第8周年期满；期满支付名义金额（扣欠款）。"
+        },
+        "education_award": {
+          "available": false,
+          "detail": "未见学术奖。"
+        },
+        "legacy_continuation": {
+          "available": true,
+          "detail": "有后续被保人/后続保单权益人安排（定义与一般条款）。"
+        }
+      },
+      "key_risks_and_limits": [
+        "本批仅有条款，缺小册子。",
+        "期满日为第8个保单周年日；无传统红利结构。",
+        "冷静期21个历日（第2.2条）。",
+        "未校准（本批单边入库，不标 verified）"
+      ]
+    },
     "FWD_MW2": {
       "product_id": "FWD_MW2",
       "aliases": [
@@ -5463,6 +6512,349 @@
         "指数过往表现不代表将来；投资者不能直接投资于指数（条款指数声明）。",
         "最低投保额 500,000 美元；灵活保费。",
         "贷款超额后须在宽限期内缴付违约款项，否则终止（条款第12条）。"
+      ]
+    },
+    "GE_ZAXB": {
+      "product_id": "GE_ZAXB",
+      "aliases": [
+        "挚爱相伴",
+        "摯愛相伴",
+        "LionPatron",
+        "ZAXB",
+        "WPC/01/1124"
+      ],
+      "carrier": "忠意",
+      "carrier_full": "忠意人寿（香港）有限公司",
+      "product_name": "挚爱相伴",
+      "sources": {
+        "policy_doc": {
+          "doc_code": "WPC/01/1124",
+          "title": "挚爱相伴保单条款（30页，LionPatron）",
+          "pages": 30
+        },
+        "brochure": {
+          "doc_code": "缺口：本批未见官方产品小册子",
+          "title": "缺口：本批仅有保单条款，未见官方产品小册子",
+          "pages": 0
+        }
+      },
+      "basic_specs": {
+        "pay_terms": [
+          "见保单一览表"
+        ],
+        "min_annual_premium": {
+          "说明": "原文有最低保费，本卡按规则不收录金额"
+        },
+        "issue_age": {
+          "说明": "保单一览表"
+        },
+        "currencies": [
+          "见保单一览表"
+        ],
+        "currency_count": 1,
+        "cooling_off_days": 21
+      },
+      "dividend_and_clauses": {
+        "structure_type": "保证现金价值 + 非保证终期红利（可锁定至保障累积账户）。无归原/复归。",
+        "rb_cv_guaranteed": false,
+        "loan_termination_includes_rb": false,
+        "rb_clause": {
+          "ref": "保单条款（WPC/01/1124）红利条款",
+          "quote": "本计划不设每年派发之归原/复归红利，仅提供终期红利（见红利条款第1条）。"
+        },
+        "tb_clause": {
+          "ref": "保单条款（WPC/01/1124）第26页 红利条款第1条",
+          "quote": "終期紅利並非保證及本公司亦可隨時更改終期紅利。於保單開始提供終期紅利及保單仍然生效時，本公司將在每個保單週年日，於相關的保單週年通知書上通知閣下更新的終期紅利金額（如有）。終期紅利之實際金額於行使終期紅利鎖定選項或應付時按本公司之絕對酌情權而釐訂。"
+        },
+        "loan_termination_clause": {
+          "ref": "保单条款（WPC/01/1124）第29页 贷款条款第2条",
+          "quote": "若保證現金價值加保障累積賬戶餘額（如有）的總和少於逾期未付之保費加上任何債項，本保單將會於首個未付保費的到期日失效。"
+        },
+        "loan_cap_rule": "保单贷款不可超过保证现金价值的80%减去债项（如有）（第29页第1条）；可延迟至多6个月发放。",
+        "surrender_delay_right": "缺口：退保延期月数未见本批摘录专条。"
+      },
+      "investment_strategy": {
+        "ref": "缺口：本批未见官方产品小册子",
+        "range": {
+          "note": "缺小册子"
+        },
+        "long_term_target": {
+          "note": "缺小册子"
+        },
+        "summary": "缺口：本批未见产品小册子，投资策略无法标注。"
+      },
+      "features": {
+        "currency_conversion": {
+          "available": false,
+          "detail": "未见货币转换专章。"
+        },
+        "policy_split": {
+          "available": false,
+          "detail": "未见保单分拆专章。"
+        },
+        "value_lock_in": {
+          "available": true,
+          "detail": "第15周年或已缴清基本计划保费（较后者）起可锁定终期红利至保障累积账户；最高总锁定百分比20%；未见解锁。",
+          "start_year": 15,
+          "range_pct": "最高总锁定20%",
+          "unlock_available": false
+        },
+        "change_insured": {
+          "available": false,
+          "detail": "未见转换受保人专章。"
+        },
+        "premium_holiday_waiver": {
+          "available": true,
+          "detail": "条款含保费假期相关安排（见保费条款；假期期间限制保单变更/贷款）。"
+        },
+        "incapacity_protection": {
+          "available": false,
+          "detail": "含末期疾病等保障定义；非独立失能安全网专章。"
+        },
+        "retirement_income": {
+          "available": false,
+          "detail": "未见独立退休入息专章。"
+        },
+        "education_award": {
+          "available": false,
+          "detail": "未见学术奖。"
+        },
+        "legacy_continuation": {
+          "available": false,
+          "detail": "待小册子/其他条款补全。"
+        }
+      },
+      "key_risks_and_limits": [
+        "本批仅有条款，缺小册子。",
+        "无归原；终期红利非保证；锁定总上限20%。",
+        "自动保费贷款不足时于欠费到期日失效。",
+        "未校准（本批单边入库，不标 verified）"
+      ]
+    },
+    "GE_LHSY": {
+      "product_id": "GE_LHSY",
+      "aliases": [
+        "灵活升誉保",
+        "灵活昇誉",
+        "靈活昇譽保險計劃",
+        "LionPainter Flexi",
+        "LHSY"
+      ],
+      "carrier": "忠意",
+      "carrier_full": "忠意人寿（香港）有限公司",
+      "product_name": "灵活昇誉保险计划",
+      "sources": {
+        "policy_doc": {
+          "doc_code": "缺口：本批未见官方保单条款",
+          "title": "缺口：本批仅有产品小册子，未见官方保单条款",
+          "pages": 0
+        },
+        "brochure": {
+          "doc_code": "RL/LPFIP/ENTC/OCT26",
+          "title": "灵活昇誉保险计划产品小册子（13页）",
+          "pages": 13
+        }
+      },
+      "basic_specs": {
+        "pay_terms": [
+          "10–25年（自订）"
+        ],
+        "min_annual_premium": {
+          "说明": "原文有最低保费，本卡按规则不收录金额"
+        },
+        "issue_age": {
+          "说明": "见小册子"
+        },
+        "currencies": [
+          "USD"
+        ],
+        "currency_count": 1,
+        "cooling_off_days": 21
+      },
+      "dividend_and_clauses": {
+        "structure_type": "小册子披露退保保障等结构；缺条款逐字红利定义。",
+        "rb_cv_guaranteed": false,
+        "loan_termination_includes_rb": false,
+        "rb_clause": {
+          "ref": "产品小册子（RL/LPFIP/ENTC/OCT26）",
+          "quote": "缺口细化：归原/复归/周年红利法定定义须补保单条款。"
+        },
+        "tb_clause": {
+          "ref": "产品小册子（RL/LPFIP/ENTC/OCT26）",
+          "quote": "缺口细化：终期红利法定措辞须补保单条款。"
+        },
+        "loan_termination_clause": {
+          "ref": "缺口：本批未见官方保单条款",
+          "quote": "缺口：贷款超额自动终止须对照保单条款。"
+        },
+        "loan_cap_rule": "缺口：本批未见官方保单条款",
+        "surrender_delay_right": "缺口：本批未见官方保单条款"
+      },
+      "investment_strategy": {
+        "ref": "产品小册子（RL/LPFIP/ENTC/OCT26）",
+        "range": {
+          "note": "见小册子"
+        },
+        "long_term_target": {
+          "note": "见小册子"
+        },
+        "summary": "以小册子投资披露为准；缺清晰百分比表时不臆造。"
+      },
+      "features": {
+        "currency_conversion": {
+          "available": false,
+          "detail": "美元计划；未见多币种转换。"
+        },
+        "policy_split": {
+          "available": false,
+          "detail": "小册子未见明确分拆专章（待条款）。"
+        },
+        "value_lock_in": {
+          "available": false,
+          "detail": "未见锁定专章。"
+        },
+        "change_insured": {
+          "available": false,
+          "detail": "未见明确转换受保人主打（待条款）。"
+        },
+        "premium_holiday_waiver": {
+          "available": false,
+          "detail": "自订10–25年缴费；未见保费假期专章。"
+        },
+        "incapacity_protection": {
+          "available": false,
+          "detail": "未见失能专章。"
+        },
+        "retirement_income": {
+          "available": true,
+          "detail": "小册子案例含保费退还利益等（Premium Refund Benefit）；细则以条款为准。"
+        },
+        "education_award": {
+          "available": false,
+          "detail": "未见学术奖。"
+        },
+        "legacy_continuation": {
+          "available": true,
+          "detail": "小册子案例含身故给付安排。"
+        }
+      },
+      "key_risks_and_limits": [
+        "本批仅有小册子，缺条款。",
+        "缴费年期可自订10–25年；冷静期内退保相关披露见小册子。",
+        "未校准（本批单边入库，不标 verified）"
+      ]
+    },
+    "GE_KYCF2": {
+      "product_id": "GE_KYCF2",
+      "aliases": [
+        "跨越创富保2",
+        "跨越創富保2",
+        "LionTycoon Beyond 2",
+        "KYCF2",
+        "WP9/04/0123"
+      ],
+      "carrier": "忠意",
+      "carrier_full": "忠意人寿（香港）有限公司",
+      "product_name": "跨越创富保2",
+      "sources": {
+        "policy_doc": {
+          "doc_code": "WP9/04/0123",
+          "title": "跨越创富保2保单条款（35页，LionTycoon Beyond 2）",
+          "pages": 35
+        },
+        "brochure": {
+          "doc_code": "缺口：本批未见官方产品小册子",
+          "title": "缺口：本批仅有保单条款，未见官方产品小册子",
+          "pages": 0
+        }
+      },
+      "basic_specs": {
+        "pay_terms": [
+          "见保单一览表"
+        ],
+        "min_annual_premium": {
+          "说明": "原文有最低保费，本卡按规则不收录金额"
+        },
+        "issue_age": {
+          "说明": "保单一览表"
+        },
+        "currencies": [
+          "见保单一览表"
+        ],
+        "currency_count": 1,
+        "cooling_off_days": 21
+      },
+      "dividend_and_clauses": {
+        "structure_type": "保证现金价值 + 非保证终期红利（可锁定）。无归原/复归（据本批条款结构）。",
+        "rb_cv_guaranteed": false,
+        "loan_termination_includes_rb": false,
+        "rb_clause": {
+          "ref": "保单条款（WP9/04/0123）结构说明",
+          "quote": "本计划不设每年派发之归原/复归红利；条款含终期红利及锁定相关安排（与挚爱相伴同系列结构，逐字以本文件红利条款为准）。"
+        },
+        "tb_clause": {
+          "ref": "保单条款（WP9/04/0123）红利条款",
+          "quote": "终期红利为非保证，公司可更改；实际金额于应付或行使锁定时按绝对酌情厘定（结构同系列；页码以本文件红利条款章节为准）。"
+        },
+        "loan_termination_clause": {
+          "ref": "保单条款（WP9/04/0123）第34页 贷款条款第2条",
+          "quote": "若保證現金價值加保障累積賬戶餘額（如有）的總和少於逾期未付之保費加上任何債項，则保单将失效（自动保费贷款不足时）。"
+        },
+        "loan_cap_rule": "保单贷款不可超过保证现金价值的80%减去债项（如有）（第34页）；可延迟至多6个月。",
+        "surrender_delay_right": "缺口：退保延期月数未见本批摘录专条。"
+      },
+      "investment_strategy": {
+        "ref": "缺口：本批未见官方产品小册子",
+        "range": {
+          "note": "缺小册子"
+        },
+        "long_term_target": {
+          "note": "缺小册子"
+        },
+        "summary": "缺口：本批未见产品小册子，投资策略无法标注。"
+      },
+      "features": {
+        "currency_conversion": {
+          "available": false,
+          "detail": "未见货币转换专章。"
+        },
+        "policy_split": {
+          "available": false,
+          "detail": "未见保单分拆专章。"
+        },
+        "value_lock_in": {
+          "available": true,
+          "detail": "含终期红利锁定至保障累积账户（见红利条款）。"
+        },
+        "change_insured": {
+          "available": false,
+          "detail": "未见转换受保人专章。"
+        },
+        "premium_holiday_waiver": {
+          "available": true,
+          "detail": "含保费假期/延长宽限期相关安排。"
+        },
+        "incapacity_protection": {
+          "available": false,
+          "detail": "含保障定义；非独立失能安全网。"
+        },
+        "retirement_income": {
+          "available": false,
+          "detail": "未见独立退休入息专章。"
+        },
+        "education_award": {
+          "available": false,
+          "detail": "未见学术奖。"
+        },
+        "legacy_continuation": {
+          "available": true,
+          "detail": "条款提及传承相关权益（Legacy Planning Option）在保费假期限制中的例外。"
+        }
+      },
+      "key_risks_and_limits": [
+        "本批仅有条款，缺小册子。",
+        "贷款上限GCV的80%；自动保费贷款不足则失效。",
+        "未校准（本批单边入库，不标 verified）"
       ]
     },
     "SLHK_ZJ2": {
@@ -5727,6 +7119,145 @@
         "归原公布前仍非保证；终期可增减。",
         "价值锁定不可撤销；货币转换改变保证／非保证组合。",
         "主摘录为5年缴套；2年缴条款另存作补充。"
+      ]
+    },
+    "SLHK_SJG2": {
+      "product_id": "SLHK_SJG2",
+      "aliases": [
+        "SunJoy Global Insurance Plan II",
+        "万年青星河尊享2",
+        "万年青·星河尊享 II",
+        "星河尊享2",
+        "SJG2",
+        "9010344"
+      ],
+      "carrier": "永明",
+      "carrier_full": "香港永明金融有限公司",
+      "product_name": "万年青·星河尊享保险计划 II",
+      "sources": {
+        "policy_doc": {
+          "doc_code": "1-01-0341/0726",
+          "title": "一般条款5年缴（13页，主）+ 保障条款2年缴1-01-0340/0726（5页）；2年缴一般条款1-01-0339/0326（13页）作缴别补充；5年缴保障条款1-01-0342/0726缺口（微盘有此文件，本次未下载）",
+          "pages": 13
+        },
+        "brochure": {
+          "doc_code": "9010344-C/08-2026",
+          "title": "万年青·星河尊享保险计划 II 产品小册子（34页，封底2026年8月编印）",
+          "pages": 34
+        }
+      },
+      "basic_specs": {
+        "pay_terms": [
+          "2年",
+          "5年"
+        ],
+        "min_annual_premium": {
+          "2年": "未收录",
+          "5年": "未收录"
+        },
+        "issue_age": {
+          "2年": "0-80岁",
+          "5年": "0-75岁"
+        },
+        "currencies": [
+          "USD",
+          "CAD",
+          "GBP",
+          "RMB",
+          "AUD",
+          "HKD",
+          "EUR",
+          "SGD",
+          "AED",
+          "CHF"
+        ],
+        "currency_count": 10,
+        "cooling_off_days": 21
+      },
+      "dividend_and_clauses": {
+        "structure_type": "三段式（保证现金价值 + 归原红利[派发即保证面值及现价] + 终期红利[非保证]）",
+        "rb_cv_guaranteed": true,
+        "loan_termination_includes_rb": true,
+        "rb_clause": {
+          "ref": "一般条款5年缴（1-01-0341/0726）第5页 分红保单 (i)",
+          "quote": "归原红利为一项周年红利，至少每年公布一(1)次并会分派到本保单内。归原红利在分派后，累积归原红利的面值及现金价值将变成保证并于本保单内累积。"
+        },
+        "tb_clause": {
+          "ref": "一般条款5年缴（1-01-0341/0726）第5页 分红保单 (ii)",
+          "quote": "终期红利为一笔过支付的红利，而并不是永久附加于本保单上，在日后公布终期红利时，终期红利或会有所增减。"
+        },
+        "loan_termination_clause": {
+          "ref": "一般条款5年缴（1-01-0341/0726）第11页 保单贷款",
+          "quote": "当累积的贷款与利息高于保证现金价值、任何累积归原红利的现金价值（如有）、以及任何价值锁定户口内的金额之总和时，本保单将自动终止。"
+        },
+        "loan_excess_risk_clause": {
+          "ref": "产品小册子（9010344-C/08-2026）印刷第30页 主要产品风险第7(a)条",
+          "quote": "累积保单贷款及利息超过保证现金价值及累积归原红利之现金价值（如有）及价值锁定户口内的金额（如有）的总和"
+        },
+        "loan_cap_rule": "贷款金额不超过保证现金价值、任何累积归原红利的现金价值、以及利息的金额及任何价值锁定户口内的金额之总和（其中扣除计算截至下一个保单周年日为止在此项贷款或任何其他贷款上计算的利息）的指定百分比，而该指定百分比由本公司不时厘定之届时生效的行政规则所指定（5年缴一般条款第11页）",
+        "surrender_delay_right": "本公司保留（当视为必须时）于申请日起计最长延期六(6)个月处理及缴付完全退保的款项之权利（5年缴一般条款第11页 保单退保）"
+      },
+      "investment_strategy": {
+        "ref": "产品小册子（9010344-C/08-2026）印刷第29页（PDF第28页）",
+        "range": {
+          "fixed_income": "25%-80%",
+          "non_fixed_income": "20%-75%"
+        },
+        "long_term_target": {
+          "fixed_income": "25%-80%",
+          "non_fixed_income": "20%-75%"
+        },
+        "summary": "长期目标固定收入资产 25%-80%、非固定收入资产 20%-75%；全球化投资策略，大部分资产投资在美国和亚太区（小册子印刷第29页）。"
+      },
+      "features": {
+        "currency_conversion": {
+          "available": true,
+          "start_year": 3,
+          "count": 10,
+          "detail": "第三(3)个保单周年日或之后可申请货币转换，每个保单年度只可申请一(1)次（5年缴一般条款第8页）；小册子印刷第7页列10种保单货币。"
+        },
+        "policy_split": {
+          "available": true,
+          "start_year": 3,
+          "detail": "第三(3)个保单周年日或之后可申请保单分拆，每个保单年度只可申请一(1)次；分拆之保单不设冷静期（5年缴一般条款第7页）。"
+        },
+        "value_lock_in": {
+          "available": true,
+          "start_year": 5,
+          "range_pct": "10%–50%（年度累计锁定百分比不超过50%）",
+          "unlock_available": false,
+          "detail": "第五(5)个保单周年日或之后可申请将基本计划内价值的百分比转移至价值锁定户口；申请一经批核便不可撤销及更改（5年缴一般条款第8页）。"
+        },
+        "change_insured": {
+          "available": true,
+          "detail": "第一(1)个保单周年日后可申请更换受保人（5年缴一般条款第7页）；更改保障范围选项可在个人人寿与联合人寿之间切换（第6页）。"
+        },
+        "premium_holiday_waiver": {
+          "available": true,
+          "detail": "5年缴一般条款第10页载保费假期选项：第二(2)个保单周年日或之后、申请时本保单下没有贷款，可暂停缴交保费一(1)年，合共不得超逾两(2)年；2年缴一般条款无此条款。小册子印刷第9页：保费假期选项及保费豁免保障、付款人保费豁免保障只适用于5年缴保单。"
+        },
+        "incapacity_protection": {
+          "available": true,
+          "detail": "保障条款2年缴（1-01-0340/0726）第3页起载丧失行为能力保障，可建议最多三(3)位人士按顺位成为领取人；小册子印刷第11页载丧失行为能力安全网（行政安排+保障）。"
+        },
+        "retirement_income": {
+          "available": false,
+          "detail": "已下载的条款分册及小册子未见退休入息选项。"
+        },
+        "education_award": {
+          "available": false,
+          "detail": "已下载的条款分册及小册子未见学术优异奖。"
+        },
+        "legacy_continuation": {
+          "available": true,
+          "detail": "保障条款2年缴（1-01-0340/0726）第1页身故保障支付选项含（I）灵活选项与（II）延续选项；小册子印刷第17页载保单分拆与延续选项。"
+        }
+      },
+      "key_risks_and_limits": [
+        "归原红利公布前仍非保证；终期红利日后公布时可增可减（5年缴一般条款第5页）。",
+        "贷款与利息高于保证现金价值、累积归原红利现金价值及价值锁定户口金额之总和时，保单自动终止（5年缴一般条款第11页）。",
+        "价值锁定申请一经批核便不可撤销及更改（5年缴一般条款第8页）；货币转换会改变保证现金价值与非保证红利组合（小册子印刷第30页 风险第8条）。",
+        "缺口：5年缴保障条款（1-01-0342/0726）微盘有此文件，本次未下载；本地镜像未与微盘字节核对。未校准。"
       ]
     },
     "SLHK_SJG3": {
@@ -6093,6 +7624,121 @@
         "仅整付、仅美元；最低名义金额美元125,000。"
       ]
     },
+    "SLHK_YONGYING": {
+      "product_id": "SLHK_YONGYING",
+      "aliases": [
+        "永盈",
+        "永盈储蓄保险计划",
+        "永盈儲蓄保險計劃",
+        "YY",
+        "9010286"
+      ],
+      "carrier": "永明",
+      "carrier_full": "香港永明金融有限公司",
+      "product_name": "永盈储蓄保险计划",
+      "sources": {
+        "policy_doc": {
+          "doc_code": "缺口：本批未见官方保单条款",
+          "title": "缺口：本批仅有产品小册子，未见官方保单条款",
+          "pages": 0
+        },
+        "brochure": {
+          "doc_code": "9010286-SC/11-2023",
+          "title": "永盈储蓄保险计划产品小册子（23页，2023年11月编印）",
+          "pages": 23
+        }
+      },
+      "basic_specs": {
+        "pay_terms": [
+          "见小册子"
+        ],
+        "min_annual_premium": {
+          "说明": "原文有最低保费，本卡按规则不收录金额"
+        },
+        "issue_age": {
+          "说明": "见小册子"
+        },
+        "currencies": [
+          "USD"
+        ],
+        "currency_count": 1,
+        "cooling_off_days": 21
+      },
+      "dividend_and_clauses": {
+        "structure_type": "小册子披露保证每年可支取现金等；缺条款逐字归原/终期定义。",
+        "rb_cv_guaranteed": false,
+        "loan_termination_includes_rb": false,
+        "rb_clause": {
+          "ref": "产品小册子（9010286-SC/11-2023）",
+          "quote": "缺口细化：归原/复归法定定义须补保单条款；小册子为推销刊物。"
+        },
+        "tb_clause": {
+          "ref": "产品小册子（9010286-SC/11-2023）",
+          "quote": "缺口细化：终期红利法定措辞须补保单条款。"
+        },
+        "loan_termination_clause": {
+          "ref": "产品小册子（9010286-SC/11-2023）风险披露",
+          "quote": "如发生以下情况，我们有权终止此基本计划（以最先者为准）：a. 积累保单贷款和利息超过保证现金价值和积累保证每年可支取现金和利息（如有）的总和；……"
+        },
+        "loan_cap_rule": "见上：终止线含GCV+累积保证每年可支取现金及利息（小册子风险披露）。",
+        "surrender_delay_right": "缺口：本批未见官方保单条款"
+      },
+      "investment_strategy": {
+        "ref": "产品小册子（9010286-SC/11-2023）长期目标资产组合页",
+        "range": {
+          "fixed_income": "见小册子",
+          "non_fixed_income": "见小册子"
+        },
+        "long_term_target": {
+          "fixed_income": "见小册子",
+          "non_fixed_income": "见小册子"
+        },
+        "summary": "小册子要求细阅长期目标资产组合；本卡在百分比未清晰摘录前不臆造区间。"
+      },
+      "features": {
+        "currency_conversion": {
+          "available": false,
+          "detail": "未见多币种转换主打。"
+        },
+        "policy_split": {
+          "available": true,
+          "detail": "风险披露提及行使保单分拆选项时原保单终止。"
+        },
+        "value_lock_in": {
+          "available": false,
+          "detail": "未见锁定专章。"
+        },
+        "change_insured": {
+          "available": false,
+          "detail": "待条款复核。"
+        },
+        "premium_holiday_waiver": {
+          "available": false,
+          "detail": "待条款复核。"
+        },
+        "incapacity_protection": {
+          "available": true,
+          "detail": "风险披露提及精神上无行为能力保障赔偿可触发终止。"
+        },
+        "retirement_income": {
+          "available": true,
+          "detail": "保证每年可支取现金相关结构（详见小册子）。"
+        },
+        "education_award": {
+          "available": false,
+          "detail": "未见学术奖。"
+        },
+        "legacy_continuation": {
+          "available": false,
+          "detail": "待条款复核。"
+        }
+      },
+      "key_risks_and_limits": [
+        "本批仅有小册子（2023-11编印），缺条款。",
+        "贷款+利息超过GCV+累积保证每年可支取现金及利息总和可终止（小册子）。",
+        "未校准（本批单边入库，不标 verified）"
+      ]
+    },
     "SLHK_YL": {
       "product_id": "SLHK_YL",
       "aliases": [
@@ -6333,6 +7979,349 @@
         "主摘录以18年缴一般条款＋6/12/18保障条款为准；3年及6/12年条款作缴别补充。",
         "身故保障「适用百分比」自105%起逐年+1%至120%（小册子 p.23）。",
         "价值锁定与货币转换影响未来价值组合。"
+      ]
+    },
+    "WL_XXNN3": {
+      "product_id": "WL_XXNN3",
+      "aliases": [
+        "息享年年3",
+        "「息」享年年储蓄保3",
+        "Well Save Annual Coupon Plan 3",
+        "XXNN3"
+      ],
+      "carrier": "立桥",
+      "carrier_full": "立桥人寿保险有限公司",
+      "product_name": "「息」享年年储蓄保3",
+      "sources": {
+        "policy_doc": {
+          "doc_code": "Provision (Well Save Coupon 3)",
+          "title": "「息」享年年储蓄保3保单条款（11页）",
+          "pages": 11
+        },
+        "brochure": {
+          "doc_code": "缺口：本批未见官方产品小册子",
+          "title": "缺口：本批仅有保单条款，未见官方产品小册子",
+          "pages": 0
+        }
+      },
+      "basic_specs": {
+        "pay_terms": [
+          "承保表载明"
+        ],
+        "min_annual_premium": {
+          "说明": "原文有最低保费，本卡按规则不收录金额"
+        },
+        "issue_age": {
+          "说明": "承保表"
+        },
+        "currencies": [
+          "USD",
+          "HKD",
+          "RMB"
+        ],
+        "currency_count": 3,
+        "cooling_off_days": 21
+      },
+      "dividend_and_clauses": {
+        "structure_type": "分红保单：保证现金价值 + 周年红利 + 终期红利（均可非保证 discretionary）。",
+        "rb_cv_guaranteed": false,
+        "loan_termination_includes_rb": false,
+        "rb_clause": {
+          "ref": "保单条款（Well Save Coupon 3）第8页 周年红利",
+          "quote": "本保單為分紅保單，可分享本公司的可分配盈餘。本保單可獲分配盈餘的份額由本公司按絕對酌情權每年決定，由第一(1)個保單週年日起並於每個保單週年日以紅利方式給付。"
+        },
+        "tb_clause": {
+          "ref": "保单条款（Well Save Coupon 3）利益条款（含终期红利）",
+          "quote": "身故/退保等利益组成含「終期紅利，如有」；终期红利非保证，由公司酌情决定（见利益与红利相关条款）。"
+        },
+        "loan_termination_clause": {
+          "ref": "保单条款（Well Save Coupon 3）第11页 6.1",
+          "quote": "若在本保單之下所欠本公司的未償還總貸款金額包括利息超出總保證現金價值的100%（指沒有剩下不能作廢價值），本保單將自動終止。"
+        },
+        "loan_cap_rule": "可供贷款金额不能多于最高保单贷款金额（保证现金价值的90%）减去任何欠款；可延迟至多6个月发放。",
+        "surrender_delay_right": "公司保留延迟发放退保价值权利，最迟不超过退保生效日起计六(6)个月（见退保条款）。"
+      },
+      "investment_strategy": {
+        "ref": "缺口：本批未见官方产品小册子",
+        "range": {
+          "note": "缺小册子"
+        },
+        "long_term_target": {
+          "note": "缺小册子"
+        },
+        "summary": "缺口：本批未见产品小册子，投资策略无法标注。"
+      },
+      "features": {
+        "currency_conversion": {
+          "available": false,
+          "detail": "条款提及多货币最低保额示例，但未见保单期内货币转换专章。"
+        },
+        "policy_split": {
+          "available": false,
+          "detail": "未见保单分拆专章。"
+        },
+        "value_lock_in": {
+          "available": false,
+          "detail": "未见锁定专章。"
+        },
+        "change_insured": {
+          "available": false,
+          "detail": "未见转换受保人专章。"
+        },
+        "premium_holiday_waiver": {
+          "available": false,
+          "detail": "未见保费假期专章。"
+        },
+        "incapacity_protection": {
+          "available": false,
+          "detail": "未见失能专章。"
+        },
+        "retirement_income": {
+          "available": true,
+          "detail": "名称含年度票息/可支取结构；保证现金票息细节见利益条款与承保表。"
+        },
+        "education_award": {
+          "available": false,
+          "detail": "未见学术奖。"
+        },
+        "legacy_continuation": {
+          "available": false,
+          "detail": "未见保单延续专章。"
+        }
+      },
+      "key_risks_and_limits": [
+        "本批仅有条款，缺小册子。",
+        "贷款终止线=总GCV的100%；可贷上限=GCV的90%减欠款。",
+        "周年红利自第1周年起，公司绝对酌情。",
+        "未校准（本批单边入库，不标 verified）"
+      ]
+    },
+    "WL_ZX20": {
+      "product_id": "WL_ZX20",
+      "aliases": [
+        "智选储蓄保20年",
+        "智選儲蓄保",
+        "Target Saving Pro",
+        "ZX20"
+      ],
+      "carrier": "立桥",
+      "carrier_full": "立桥人寿保险有限公司",
+      "product_name": "智选储蓄保（20年保障期变体）",
+      "sources": {
+        "policy_doc": {
+          "doc_code": "Provision (Target Saving Pro)",
+          "title": "智选储蓄保保单条款（9页；微盘文件名标20年）",
+          "pages": 9
+        },
+        "brochure": {
+          "doc_code": "缺口：本批未见官方产品小册子",
+          "title": "缺口：本批仅有保单条款，未见官方产品小册子",
+          "pages": 0
+        }
+      },
+      "basic_specs": {
+        "pay_terms": [
+          "承保表载明"
+        ],
+        "min_annual_premium": {
+          "说明": "原文有最低保费，本卡按规则不收录金额"
+        },
+        "issue_age": {
+          "说明": "承保表"
+        },
+        "currencies": [
+          "USD",
+          "HKD"
+        ],
+        "currency_count": 2,
+        "cooling_off_days": 21
+      },
+      "dividend_and_clauses": {
+        "structure_type": "保证现金价值 + 非保证终期红利（条款未见周年/归原红利）。保障年期见承保表。",
+        "rb_cv_guaranteed": false,
+        "loan_termination_includes_rb": false,
+        "rb_clause": {
+          "ref": "保单条款（Target Saving Pro）结构说明",
+          "quote": "本计划不设每年派发之归原/复归/周年红利专条；利益组成含终期红利（如有）。"
+        },
+        "tb_clause": {
+          "ref": "保单条款（Target Saving Pro）利益条款",
+          "quote": "期满/退保/身故等利益组成含「終期紅利，如有」；终期红利非保证。当本保单于第六(6)个保单周年日或之后……终期红利（如有）应付（见终期红利条款）。"
+        },
+        "loan_termination_clause": {
+          "ref": "保单条款（Target Saving Pro）第9页 6.1",
+          "quote": "若在本保單之下所欠本公司的未償還總貸款金額包括利息超出總保證現金價值的100%（指沒有剩下不能作廢價值），本保單將自動終止。"
+        },
+        "loan_cap_rule": "可供贷款金额不能多于最高保单贷款金额（保证现金价值的90%）减去任何欠款；可延迟至多6个月。",
+        "surrender_delay_right": "公司保留延迟发放退保价值权利，最迟不超过退保生效日起计六(6)个月。"
+      },
+      "investment_strategy": {
+        "ref": "缺口：本批未见官方产品小册子",
+        "range": {
+          "note": "缺小册子"
+        },
+        "long_term_target": {
+          "note": "缺小册子"
+        },
+        "summary": "缺口：本批未见产品小册子，投资策略无法标注。"
+      },
+      "features": {
+        "currency_conversion": {
+          "available": false,
+          "detail": "未见货币转换专章。"
+        },
+        "policy_split": {
+          "available": false,
+          "detail": "未见保单分拆专章。"
+        },
+        "value_lock_in": {
+          "available": false,
+          "detail": "未见锁定专章。"
+        },
+        "change_insured": {
+          "available": false,
+          "detail": "未见转换受保人专章。"
+        },
+        "premium_holiday_waiver": {
+          "available": false,
+          "detail": "未见保费假期专章。"
+        },
+        "incapacity_protection": {
+          "available": false,
+          "detail": "未见失能专章。"
+        },
+        "retirement_income": {
+          "available": false,
+          "detail": "目标储蓄至承保表保障年期届满；期满支付GCV+终期红利（如有）减欠款。"
+        },
+        "education_award": {
+          "available": false,
+          "detail": "未见学术奖。"
+        },
+        "legacy_continuation": {
+          "available": false,
+          "detail": "未见保单延续专章。"
+        }
+      },
+      "key_risks_and_limits": [
+        "本批仅有条款，缺小册子。",
+        "与另一智选年期变体 PDF 字节相同；保障年期以承保表为准。",
+        "贷款终止线=总GCV的100%。",
+        "未校准（本批单边入库，不标 verified）"
+      ]
+    },
+    "WL_ZX25": {
+      "product_id": "WL_ZX25",
+      "aliases": [
+        "智选储蓄保25年",
+        "智選儲蓄保",
+        "Target Saving Pro",
+        "ZX25"
+      ],
+      "carrier": "立桥",
+      "carrier_full": "立桥人寿保险有限公司",
+      "product_name": "智选储蓄保（25年保障期变体）",
+      "sources": {
+        "policy_doc": {
+          "doc_code": "Provision (Target Saving Pro)",
+          "title": "智选储蓄保保单条款（9页；微盘文件名标25年）",
+          "pages": 9
+        },
+        "brochure": {
+          "doc_code": "缺口：本批未见官方产品小册子",
+          "title": "缺口：本批仅有保单条款，未见官方产品小册子",
+          "pages": 0
+        }
+      },
+      "basic_specs": {
+        "pay_terms": [
+          "承保表载明"
+        ],
+        "min_annual_premium": {
+          "说明": "原文有最低保费，本卡按规则不收录金额"
+        },
+        "issue_age": {
+          "说明": "承保表"
+        },
+        "currencies": [
+          "USD",
+          "HKD"
+        ],
+        "currency_count": 2,
+        "cooling_off_days": 21
+      },
+      "dividend_and_clauses": {
+        "structure_type": "保证现金价值 + 非保证终期红利（条款未见周年/归原红利）。保障年期见承保表。",
+        "rb_cv_guaranteed": false,
+        "loan_termination_includes_rb": false,
+        "rb_clause": {
+          "ref": "保单条款（Target Saving Pro）结构说明",
+          "quote": "本计划不设每年派发之归原/复归/周年红利专条；利益组成含终期红利（如有）。"
+        },
+        "tb_clause": {
+          "ref": "保单条款（Target Saving Pro）利益条款",
+          "quote": "期满/退保/身故等利益组成含「終期紅利，如有」；终期红利非保证。当本保单于第六(6)个保单周年日或之后……终期红利（如有）应付（见终期红利条款）。"
+        },
+        "loan_termination_clause": {
+          "ref": "保单条款（Target Saving Pro）第9页 6.1",
+          "quote": "若在本保單之下所欠本公司的未償還總貸款金額包括利息超出總保證現金價值的100%（指沒有剩下不能作廢價值），本保單將自動終止。"
+        },
+        "loan_cap_rule": "可供贷款金额不能多于最高保单贷款金额（保证现金价值的90%）减去任何欠款；可延迟至多6个月。",
+        "surrender_delay_right": "公司保留延迟发放退保价值权利，最迟不超过退保生效日起计六(6)个月。"
+      },
+      "investment_strategy": {
+        "ref": "缺口：本批未见官方产品小册子",
+        "range": {
+          "note": "缺小册子"
+        },
+        "long_term_target": {
+          "note": "缺小册子"
+        },
+        "summary": "缺口：本批未见产品小册子，投资策略无法标注。"
+      },
+      "features": {
+        "currency_conversion": {
+          "available": false,
+          "detail": "未见货币转换专章。"
+        },
+        "policy_split": {
+          "available": false,
+          "detail": "未见保单分拆专章。"
+        },
+        "value_lock_in": {
+          "available": false,
+          "detail": "未见锁定专章。"
+        },
+        "change_insured": {
+          "available": false,
+          "detail": "未见转换受保人专章。"
+        },
+        "premium_holiday_waiver": {
+          "available": false,
+          "detail": "未见保费假期专章。"
+        },
+        "incapacity_protection": {
+          "available": false,
+          "detail": "未见失能专章。"
+        },
+        "retirement_income": {
+          "available": false,
+          "detail": "目标储蓄至承保表保障年期届满；期满支付GCV+终期红利（如有）减欠款。"
+        },
+        "education_award": {
+          "available": false,
+          "detail": "未见学术奖。"
+        },
+        "legacy_continuation": {
+          "available": false,
+          "detail": "未见保单延续专章。"
+        }
+      },
+      "key_risks_and_limits": [
+        "本批仅有条款，缺小册子。",
+        "与另一智选年期变体 PDF 字节相同；保障年期以承保表为准。",
+        "贷款终止线=总GCV的100%。",
+        "未校准（本批单边入库，不标 verified）"
       ]
     }
   }
