@@ -1,11 +1,14 @@
 #!/usr/bin/env python3
 """
-Obsidian Vault -> product_kb_v1.json 严格校验与一键编译脚本（v1.1）
+Obsidian Vault -> product_kb_v1.json 严格校验与一键编译脚本（v1.2 / 2026-12-11）
 --------------------------------------------------------------------
 职责：
   1. 扫描本 Obsidian 仓库 `02_产品主卡/*.md` 中的 ```json kb-record``` 代码块；
   2. 执行严格 Schema 校验（必填字段、布尔类型、条款原文与页码出处、9 维功能键、双向链接检查）；
-  3. 全部通过后编译生成标准 `product_kb_v1.json`，输出至：
+  3. 对「产品属性框架 v1」的 3 个扩展键执行「整体选填、存在即严格校验」
+     （product_attributes / special_claims / narrative_scenarios；阶段 1 不设必填，
+      未填的 65 款不受影响，避免全库校验失败中断下游同步）；
+  4. 全部通过后编译生成标准 `product_kb_v1.json`，输出至：
        - 本仓库 `99_自动化脚本/dist/product_kb_v1.json`
        - 项目知识库 `产品条款与手册知识库/product_kb_v1.json`（或 `--sync-to` 指定路径）
 
@@ -39,6 +42,115 @@ REQUIRED_FEATURES = [
     "premium_holiday_waiver", "incapacity_protection", "retirement_income",
     "education_award", "legacy_continuation",
 ]
+
+# ---------------------------------------------------------------------------
+# 产品属性框架 v1 扩展键（2026-12-11 Jasper 确认「阶段 1：选填」）
+#   - 三键为「整体选填」：全部不填 → 直接通过（其余 65 款主卡不受影响）；
+#   - 任一出现 → 三者必须同时齐全，并执行严格校验（类型、字段、ID 引用完整性）。
+#   - 不加入 REQUIRED_TOP_KEYS，避免全库 67 款校验失败、中断下游同步。
+#   - schema_version 保持 1.0.0；全库补齐后再升 1.1.0 并把三键改为必填。
+# ---------------------------------------------------------------------------
+ATTRIBUTE_KEYS = ["product_attributes", "special_claims", "narrative_scenarios"]
+ATTR_ID_RE = re.compile(r"^A\d{2}$")
+SCENE_ID_RE = re.compile(r"^S\d{2}$")
+SCENE_VOCAB = {f"S{i:02d}" for i in range(1, 11)}
+
+
+def validate_attribute_extension(rec: dict, md_name: str) -> list[str]:
+    """属性扩展键：整体选填，存在即严格校验。"""
+    errs = []
+    present = [k for k in ATTRIBUTE_KEYS if k in rec]
+    if not present:
+        return errs  # 未启用扩展 → 完全放行
+
+    for k in ATTRIBUTE_KEYS:
+        if k not in rec:
+            errs.append(f"{md_name}: 属性扩展键不完整（检测到 {present}，缺少 `{k}`；三键须同时存在）")
+
+    pa = rec.get("product_attributes")
+    claims = rec.get("special_claims")
+    scenes = rec.get("narrative_scenarios")
+    attr_ids: set[str] = set()
+
+    # ---- L2 属性底座 ----
+    if not isinstance(pa, dict):
+        errs.append(f"{md_name}: `product_attributes` 必须为对象")
+    else:
+        if not str(pa.get("framework_version", "")).strip():
+            errs.append(f"{md_name}: `product_attributes.framework_version` 缺失或为空")
+        attrs = pa.get("attributes")
+        if not isinstance(attrs, list) or not attrs:
+            errs.append(f"{md_name}: `product_attributes.attributes` 必须为非空列表")
+        else:
+            for i, a in enumerate(attrs, 1):
+                if not isinstance(a, dict):
+                    errs.append(f"{md_name}: `attributes[{i}]` 必须为对象")
+                    continue
+                aid = a.get("attr_id", "")
+                if not isinstance(aid, str) or not ATTR_ID_RE.match(aid):
+                    errs.append(f"{md_name}: `attributes[{i}].attr_id` 须为 Axx 格式（当前 {aid!r}）")
+                elif aid in attr_ids:
+                    errs.append(f"{md_name}: `attr_id` 重复：{aid}")
+                else:
+                    attr_ids.add(aid)
+                if not str(a.get("name", "")).strip():
+                    errs.append(f"{md_name}: `attributes[{i}].name` 缺失或为空")
+                if not isinstance(a.get("is_admin_arrangement"), bool):
+                    errs.append(f"{md_name}: `attributes[{i}].is_admin_arrangement` 必须为布尔值")
+                if not str(a.get("source", "")).strip():
+                    errs.append(f"{md_name}: `attributes[{i}].source` 缺失或为空（须带页码）")
+
+    def check_refs(ids, where):
+        if not isinstance(ids, list):
+            errs.append(f"{md_name}: `{where}` 必须为列表")
+            return
+        for x in ids:
+            if x not in attr_ids:
+                errs.append(f"{md_name}: `{where}` 引用了 L2 未定义的 attr_id `{x}`")
+
+    # ---- L3 特殊宣称 ----
+    if not isinstance(claims, list) or not claims:
+        errs.append(f"{md_name}: `special_claims` 必须为非空列表")
+    else:
+        for i, c in enumerate(claims, 1):
+            if not isinstance(c, dict):
+                errs.append(f"{md_name}: `special_claims[{i}]` 必须为对象")
+                continue
+            for f in ("claim_word", "attr_id", "mechanism_one_liner",
+                      "comparison_basis", "as_of_date", "client_wording_boundary", "source"):
+                if not str(c.get(f, "")).strip():
+                    errs.append(f"{md_name}: `special_claims[{i}].{f}` 缺失或为空")
+            if c.get("attr_id") and c["attr_id"] not in attr_ids:
+                errs.append(f"{md_name}: `special_claims[{i}].attr_id` 引用了 L2 未定义的属性 `{c['attr_id']}`")
+            if not isinstance(c.get("is_admin_arrangement"), bool):
+                errs.append(f"{md_name}: `special_claims[{i}].is_admin_arrangement` 必须为布尔值")
+
+    # ---- L4 叙事场景 ----
+    if not isinstance(scenes, list) or not scenes:
+        errs.append(f"{md_name}: `narrative_scenarios` 必须为非空列表")
+    else:
+        sids: set[str] = set()
+        for i, s in enumerate(scenes, 1):
+            if not isinstance(s, dict):
+                errs.append(f"{md_name}: `narrative_scenarios[{i}]` 必须为对象")
+                continue
+            sid = s.get("scene_id", "")
+            if not isinstance(sid, str) or not SCENE_ID_RE.match(sid):
+                errs.append(f"{md_name}: `narrative_scenarios[{i}].scene_id` 须为 Sxx 格式（当前 {sid!r}）")
+            elif sid in sids:
+                errs.append(f"{md_name}: `scene_id` 重复：{sid}")
+            else:
+                sids.add(sid)
+            if not str(s.get("scene_name", "")).strip():
+                errs.append(f"{md_name}: `narrative_scenarios[{i}].scene_name` 缺失或为空")
+            if not str(s.get("boundary", "")).strip():
+                errs.append(f"{md_name}: `narrative_scenarios[{i}].boundary` 缺失或为空（场景边界必填）")
+            check_refs(s.get("primary_attrs"), f"narrative_scenarios[{i}].primary_attrs")
+            check_refs(s.get("supporting_attrs"), f"narrative_scenarios[{i}].supporting_attrs")
+        for sid in sorted(SCENE_VOCAB - sids):
+            errs.append(f"{md_name}: 场景词表缺 `{sid}`（册子无对应内容时须填显式 not_covered 记录）")
+
+    return errs
 
 
 def validate_record(rec: dict, md_name: str, md_text: str) -> list[str]:
@@ -102,6 +214,9 @@ def validate_record(rec: dict, md_name: str, md_text: str) -> list[str]:
     if not isinstance(rec["key_risks_and_limits"], list) or len(rec["key_risks_and_limits"]) < 1:
         errs.append(f"{md_name}: `key_risks_and_limits` 必须至少包含 1 条风险/限制说明")
 
+    # 9. 产品属性框架 v1 扩展键（整体选填，存在即严格校验）
+    errs.extend(validate_attribute_extension(rec, md_name))
+
     return errs
 
 
@@ -150,6 +265,8 @@ def compile_vault(sync_to: Path | None = None) -> dict:
         "storage_policy": "OBSIDIAN_SSOT_TO_SERVER_JSON（本地唯一真相源在 OB知识库_vault，通过 compile_vault_to_kb.py 校验编译后同步至服务器供 kb_loader.py 远程调用）",
         "source_vault": VAULT_ROOT.name,
         "product_count": len(products),
+        "attribute_framework_version": "1.0",
+        "attribute_enabled_products": sorted(pid for pid, r in products.items() if "product_attributes" in r),
         "products": products,
     }
 

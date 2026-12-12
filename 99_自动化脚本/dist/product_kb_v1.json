@@ -1,9 +1,14 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": "2026-12-10",
+  "updated_at": "2026-12-11",
   "storage_policy": "OBSIDIAN_SSOT_TO_SERVER_JSON（本地唯一真相源在 OB知识库_vault，通过 compile_vault_to_kb.py 校验编译后同步至服务器供 kb_loader.py 远程调用）",
   "source_vault": "OB知识库_vault",
   "product_count": 67,
+  "attribute_framework_version": "1.0",
+  "attribute_enabled_products": [
+    "AIA_WF",
+    "SLHK_SJG3"
+  ],
   "products": {
     "BLUE_WWGXB3": {
       "product_id": "BLUE_WWGXB3",
@@ -799,28 +804,28 @@
       "dividend_and_clauses": {
         "structure_type": "三段式（保证现金价值 + 归原红利[面值一经公布保证派发，现金价值非保证] + 终期红利[非保证]）",
         "rb_cv_guaranteed": false,
-        "loan_termination_includes_rb": false,
+        "loan_termination_includes_rb": true,
         "rb_clause": {
-          "ref": "保单条款（CTRSTGP-08/2026）第2页 第2条；产品小册子（MKTX/QB0363C (08/26)_TRST）第16页 归原红利",
-          "quote": "条款：「倘若本公司选择分配利润，本公司会透过非保证归原红利及终期红利……的形式给予阁下一部份可分配利润。」小册子：「归原红利可於保单内累积滚存……一经公布，归原红利之面值即保证派发。」同时：「红利亦具备非保证现金价值……当您终止保单（因我们支付身故赔偿的情况除外）时，我们将支付红利的非保证现金价值（而非面值）。」"
+          "ref": "保单条款（CTRSTGP-08/2026）第2页 第2条 计划类别；产品小册子（MKTX/QB0363C (08/26)_TRST）第16页 归原红利",
+          "quote": "【条款第2页】倘若本公司選擇分配利潤，本公司會透過非保證歸原紅利及終期紅利（如同隨附的「保誠信守明天多元貨幣保險計劃 ─ 保障」的文件中第 3 條及第 5 條所規定）的形式給予 閣下一部份可分配利潤。【小册子第16页】歸原紅利可於保單內累積滾存，讓您的儲蓄隨年月增長。一經公佈，歸原紅利之面值即保證派發。紅利亦具備非保證現金價值，該現金價值由可能更改的折扣率所釐定。我們在釐定紅利之非保證現金價值時，可能會採用不同的折扣率。當您終止保單（因我們支付身故賠償的情況除外）時，我們將支付紅利的非保證現金價值（而非面值）。"
         },
         "tb_clause": {
           "ref": "产品小册子（MKTX/QB0363C (08/26)_TRST）第16页 终期红利",
-          "quote": "除终期红利锁定户口内之款项外（如适用），已公布之红利可升可跌，该红利并不会於保单内累积滚存，亦不会永久附加於保单的价值上。终期红利的金额或於每次公布时调整，其金额或会下调，并可能会低於过往公布的金额。"
+          "quote": "除終期紅利鎖定戶口內之款項外（如適用），已公佈之紅利可升可跌，該紅利並不會於保單內累積滾存，亦不會永久附加於保單的價值上。終期紅利的金額或於每次公佈時調整，其金額或會下調，並可能會低於過往公佈的金額。因此，總現金價值及身故賠償亦可能會低於往年的金額。"
         },
         "loan_termination_clause": {
           "ref": "保单条款（CTRSTGP-08/2026）第28页 第5.2条 申请保单贷款",
-          "quote": "假如本计划拥有保证现金价值，而未偿还本公司之总金额不多於本计划的保证现金价值及归原红利的现金价值的总和的百分之八十，阁下可以申请保单贷款。……假如本保单所欠本公司未偿还总金额（包括利息）相等於或超出本计划的保证现金价值及归原红利的现金价值的总和的百分之一百，本公司将立即终止本保单，而本公司将按本保单之条款支付退保价值予阁下。"
+          "quote": "假如本計劃擁有保證現金價值，而未償還本公司之總金額不多於本計劃的保證現金價值及歸原紅利的現金價值的總和的百分之八十， 閣下可以申請保單貸款。假如本保單所欠本公司未償還總金額（包括利息）相等於或超出本計劃的保證現金價值及歸原紅利的現金價值的總和的百分之一百，本公司將立即終止本保單，而本公司將按本保單之條款支付退保價值予 閣下。"
         },
         "loan_excess_risk_clause": {
-          "ref": "产品小册子（MKTX/QB0363C (08/26)_TRST）第16页及第32页",
-          "quote": "归原／终期红利现金价值均为非保证；小册子第32页：「当未偿还之保单贷款（连同应计利息）超出我们订明可用作贷款之金额时，我们可能终止您的保单……」。未见友邦式「须於一个月内偿还否则终止」之明示一个月宽限期条文。"
+          "ref": "产品小册子（MKTX/QB0363C (08/26)_TRST）第32页 主要风险「假如沒有繳交保費，會有甚麼後果？」",
+          "quote": "當未償還之保單貸款（連同應計利息）超出我們訂明可用作貸款之金額時，我們可能終止您的保單，而您可獲取的金額可能遠低於您已繳付的保費，同時您亦會喪失保單所提供的保障。"
         },
-        "loan_cap_rule": "未偿还总额不多於（保证现金价值＋归原红利现金价值）之和的80%；达该总和100%立即终止（条款第28页）",
-        "surrender_delay_right": "批准退保当日起计六个历月内支付退保价值（条款第28页 5.3）"
+        "loan_cap_rule": "「假如本計劃擁有保證現金價值，而未償還本公司之總金額不多於本計劃的保證現金價值及歸原紅利的現金價值的總和的百分之八十， 閣下可以申請保單貸款。」（条款第28页 5.2 逐字原文）",
+        "surrender_delay_right": "「一經本公司批准退保，本保單即自動終止。本公司將於批准退保當日起計六個曆月內，支付任何退保價值。」（条款第28页 5.3 逐字原文）"
       },
       "investment_strategy": {
-        "ref": "产品小册子（MKTX/QB0363C (08/26)_TRST）第31页",
+        "ref": "产品小册子（MKTX/QB0363C (08/26)_TRST）第31页 投资理念「您的計劃之投資組合」（現時之長期目標資產分配）",
         "range": {
           "fixed_income": "30%",
           "growth_assets": "70%"
@@ -829,7 +834,7 @@
           "fixed_income": "30%",
           "growth_assets": "70%"
         },
-        "summary": "长期目标资产配置：固定收益证券30%、股票类别证券70%；股票以美国及亚洲为主，终期红利锁定户口主要投资固收。"
+        "summary": "現時之長期目標資產分配：固定收益證券30%、股票類別證券70%；原件仅此一组，range 与 long_term_target 同源同值，非两组独立配置。實際資產分配可能有別於目標資產分配（逐字原文见 05_官方原文出处）。"
       },
       "features": {
         "currency_conversion": {
@@ -878,7 +883,10 @@
       "key_risks_and_limits": [
         "归原红利仅面值一经公布保证派发，退保／终止时支付的是非保证现金价值（小册子第16页）。",
         "贷款缓冲含归原红利现金价值，但该现金价值可调整；小册子未明示「1个月强平」宽限期（条款第28页；小册子第32页）。",
-        "货币转换会影响保证现价与非保证红利组合，转换后未来价值可升可跌（小册子第32页）。"
+        "货币转换会影响保证现价与非保证红利组合，转换后未来价值可升可跌（小册子第32页）。",
+        "终止线计入归原红利现金价值：条款第28页5.2逐字原文「保證現金價值及歸原紅利的現金價值的總和」，loan_termination_includes_rb 已更正为 true。",
+        "原件小册子第32页只写「我們可能終止您的保單」，无「一个月内偿还」；友邦式1个月宽限期不适用于本产品，勿跨家套用（原 quote 内的跨家评述已迁出原文区）。",
+        "小册子第31页只有一组「現時之長期目標資產分配」30%/70%；range 与 long_term_target 为同源同值，不可当作两个口径并列引用。"
       ]
     },
     "PRU_EGSP2": {
@@ -1900,7 +1908,7 @@
         },
         "brochure": {
           "doc_code": "PTA001419.0626",
-          "title": "财富盈活储蓄保险计划 产品简介（42页）",
+          "title": "财富盈活储蓄保险计划 产品简介（印刷42页／PDF 23页，编号 PTA001419.0626）",
           "pages": 42
         }
       },
@@ -1936,26 +1944,26 @@
         "rb_cv_guaranteed": false,
         "loan_termination_includes_rb": false,
         "rb_clause": {
-          "ref": "保单条款（06012026 DCIT）第4页 第二节 1. 如何厘定复归红利",
-          "quote": "复归红利的面值在公布后将永久附加于您的保单。……另一方面，如您为保单进行退保或保单因受保人身故以外的其他理由而终止，我们可能会支付已由我们公布的任何复归红利的现金价值（金额可能会等于或少于其面值）作为退保利益的一部分。任何复归红利的现金价值均由我们酌情决定并且为非保证。"
+          "ref": "保单条款（06012026 DCIT）第4页 第二节 如何厘定复归红利？",
+          "quote": "復歸紅利的面值在公佈後將永久附加於您的保單。如受保人身故，該面值將會如本第二節所述可能會成爲身故賠償的一部分。另一方面，如您為保單進行退保或保單因受保人身故以外的其他理由而終止，我們可能會支付已由我們公佈的任何復歸紅利的現金價值（金額可能會等於或少於其面值）作爲退保利益的一部分。任何復歸紅利的現金價值均由我們酌情決定並且為非保證。"
         },
         "tb_clause": {
-          "ref": "保单条款（06012026 DCIT）第4页 第二节 1. 如何厘定终期分红",
-          "quote": "与复归红利不同，任何已公布的终期分红并非永久附加于您的保单上，并且会根据我们其后公布的终期分红而改变（增加或減少）。"
+          "ref": "保单条款（06012026 DCIT）第4页 第二节 如何厘定终期分红？",
+          "quote": "與復歸紅利不同，任何已公佈的終期分紅並非永久附加於您的保單上，並且會根據我們其後公佈的終期分紅而改變（增加或減少）。"
         },
         "loan_termination_clause": {
-          "ref": "保单条款（06012026 DCIT）第30页 第五节 & 第31页 第六节(d)",
-          "quote": "如此保单尚欠我们的保单贷款总额（包括自动保费贷款和贷款利息）超过保证现金价值及任何复归红利的最新现金价值的总和，本保单将即时终止。"
+          "ref": "保单条款（06012026 DCIT）第30页 第五节 保单贷款",
+          "quote": "如此保單尚欠我們的保單貸款總額（包括如第四節所述之任何自動保費貸款和下述貸款利息）超過保證現金價值及任何復歸紅利的最新現金價值的總和，本保單將即時終止，而我們將按照此保單的條款支付任何退保價值（相等於第二節的退保利益）的餘額。"
         },
         "loan_excess_risk_clause": {
-          "ref": "产品小册子（PTA001419.0626）第38页 主要产品风险第11条",
-          "quote": "由于复归红利的现金价值并非保证，当复归红利的现金价值被调整时，可能会存在保单贷款超额的风险。当保单贷款超额时，您必须于一个月内偿还保单贷款，否则保单将会被终止。"
+          "ref": "产品小册子（PTA001419.0626）印刷第38页／PDF第20页 主要产品风险第11条；印刷第41页／PDF第22页 资料概要 主要产品风险第7条",
+          "quote": "由於復歸紅利的現金價值並非保證，當復歸紅利的現金價值被調整時，可能會存在保單貸款超額的風險。當保單貸款超額時，您必須於一個月內償還保單貸款，否則您的保單將會被終止。"
         },
-        "loan_cap_rule": "不超过保证现金价值及复归红利最新非保证现金价值总和的90%（条款第30页）",
+        "loan_cap_rule": "保單貸款「金額不能多於保證現金價值及任何復歸紅利的最新現金價值的總和的90%」（条款 PDF 第30页 第五节 逐字原文）",
         "surrender_delay_right": "批准退保申请起6个月内支付退保利益；贷款申请有权延迟批核不多于6个月（条款第5、30页）"
       },
       "investment_strategy": {
-        "ref": "产品小册子（PTA001419.0626）第37页",
+        "ref": "产品小册子（PTA001419.0626）印刷第37–38页／PDF第20页 投资理念、目标及策略",
         "range": {
           "fixed_income": "20%–100%",
           "growth_assets": "0%–80%"
@@ -1964,7 +1972,7 @@
           "fixed_income": "20%–100%",
           "growth_assets": "0%–80%"
         },
-        "summary": "债券及固收 20%–100%、增长型资产（上市股票、私募、房地产等）0%–80%，随利率周期积极动态调整。"
+        "summary": "目標資產組合：債券及其他固定收入工具 20%至100%、增長型資產 0%至80%；積極管理，實際配置可隨市況與分紅業務財務狀況調整（逐字原文见 05_官方原文出处）。"
       },
       "features": {
         "currency_conversion": {
@@ -2015,7 +2023,544 @@
       "key_risks_and_limits": [
         "复归红利仅面值永久附加，其退保现金价值仍为非保证且由公司酌情厘定；小册子第38页明示可能触发「保单贷款超额风险（须1个月内偿还否则终止）」。",
         "5年缴最低年缴门槛高达 100,000 美元（高于永明的 3,000 美元），定位偏高净值大单。",
-        "「未来心愿安排」「保单暂管人安排」属行政增值服务而非保单合同条款，公司保留随时取消或更改权利。"
+        "「未来心愿安排」「保单暂管人安排」属行政增值服务而非保单合同条款，公司保留随时取消或更改权利。",
+        "口径差异：条款（06012026 DCIT）第30页第五节规定贷款超额「即時終止」，全文「一個月」出现0次；「一個月內償還」仅见于产品小册子／资料概要的风险披露，两者不可混同或相互外推。"
+      ],
+      "product_attributes": {
+        "framework_version": "1.0",
+        "L1_supplement": {
+          "value_structure": "四段式：保证现金价值＋非保证復歸紅利＋非保证終期分紅＋「价值保障户口／红利及分红锁定户口」两户口余额",
+          "page_map": "印刷页 = 2×PDF页−3 ～ 2×PDF页−2（1 PDF 页含 2 印刷页）",
+          "doc_code": "PTA001419.0626",
+          "chapter_skeleton": "用心傳承(p4–7)／靈活資金(p8–9)／生財有道(p10–11)＋保障一覽(p13–18)＋資料概要(p22)",
+          "adaptation_note": "23 PDF 页／42 印刷页；21 页繁体自定义字体须版面内核；封面封底 2 页 needs_ocr"
+        },
+        "attributes": [
+          {
+            "attr_id": "A01",
+            "name": "未來心願安排",
+            "claim_tag": "市場首創",
+            "trigger_or_limit": "预先订立指示，关键人生时刻生效",
+            "is_admin_arrangement": true,
+            "admin_arrangement_note": "增值服务·非产品特点",
+            "primary_scenes": [
+              "S04",
+              "S10"
+            ],
+            "source": "p3–4",
+            "verbatim_status": "paraphrased"
+          },
+          {
+            "attr_id": "A02",
+            "name": "保單暫管人安排",
+            "claim_tag": "",
+            "trigger_or_limit": "指定暂管人＋第二持有人代持至指定日期／年龄",
+            "is_admin_arrangement": true,
+            "admin_arrangement_note": "增值服务·非产品特点",
+            "primary_scenes": [
+              "S10"
+            ],
+            "source": "p5",
+            "verbatim_status": "paraphrased"
+          },
+          {
+            "attr_id": "A03",
+            "name": "未來守護選項",
+            "claim_tag": "市場首創★",
+            "trigger_or_limit": "仅适用于保单暂管人安排；分拆＋指定新持有人",
+            "is_admin_arrangement": true,
+            "admin_arrangement_note": "增值服务·非产品特点",
+            "primary_scenes": [
+              "S10"
+            ],
+            "source": "p5",
+            "verbatim_status": "paraphrased"
+          },
+          {
+            "attr_id": "A04",
+            "name": "第二持有人",
+            "claim_tag": "",
+            "trigger_or_limit": "≥18 岁，无限次指定／更改；身故后经批准备案接任",
+            "is_admin_arrangement": false,
+            "admin_arrangement_note": "否",
+            "primary_scenes": [
+              "S04"
+            ],
+            "source": "p5/p15",
+            "verbatim_status": "paraphrased"
+          },
+          {
+            "attr_id": "A05",
+            "name": "更改受保人選項",
+            "claim_tag": "",
+            "trigger_or_limit": "第 1 周年后起无限次；新受保人 15 日–60 岁",
+            "is_admin_arrangement": false,
+            "admin_arrangement_note": "否",
+            "primary_scenes": [
+              "S04"
+            ],
+            "source": "p5/p15",
+            "verbatim_status": "paraphrased"
+          },
+          {
+            "attr_id": "A06",
+            "name": "第二受保人選項",
+            "claim_tag": "",
+            "trigger_or_limit": "无限次；身故后接任申请须 1 年内获批",
+            "is_admin_arrangement": false,
+            "admin_arrangement_note": "否",
+            "primary_scenes": [
+              "S04"
+            ],
+            "source": "p5/p15",
+            "verbatim_status": "paraphrased"
+          },
+          {
+            "attr_id": "A07",
+            "name": "保單分拆選項",
+            "claim_tag": "",
+            "trigger_or_limit": "第 1 周年／付清后起，每日 1 次；**分拆保单不设冷静期**",
+            "is_admin_arrangement": false,
+            "admin_arrangement_note": "否",
+            "primary_scenes": [
+              "S04",
+              "S07"
+            ],
+            "source": "p6/p16",
+            "verbatim_status": "paraphrased"
+          },
+          {
+            "attr_id": "A08",
+            "name": "健康障礙選項",
+            "claim_tag": "市場首創+",
+            "trigger_or_limit": "第 3 周年起；最多 2 位接收人，百分比总和 100%，各限 1 次",
+            "is_admin_arrangement": false,
+            "admin_arrangement_note": "否（但受行政规则约束）",
+            "primary_scenes": [
+              "S03"
+            ],
+            "source": "p6/p17/p18",
+            "verbatim_status": "paraphrased"
+          },
+          {
+            "attr_id": "A09",
+            "name": "身故賠償支付辦法",
+            "claim_tag": "",
+            "trigger_or_limit": "月／季／半年／年分期；每年 ≥总额 2%；<50,000 USD 不适用",
+            "is_admin_arrangement": false,
+            "admin_arrangement_note": "否",
+            "primary_scenes": [
+              "S04",
+              "S10"
+            ],
+            "source": "p7/p18",
+            "verbatim_status": "paraphrased"
+          },
+          {
+            "attr_id": "A10",
+            "name": "受益人靈活選項",
+            "claim_tag": "市場首創\\*",
+            "trigger_or_limit": "达指定年龄或患 5 类指定疾病可改支付办法；>50,000 USD 才有 4 种",
+            "is_admin_arrangement": false,
+            "admin_arrangement_note": "否",
+            "primary_scenes": [
+              "S10"
+            ],
+            "source": "p7/p16",
+            "verbatim_status": "paraphrased"
+          },
+          {
+            "attr_id": "A11",
+            "name": "意外身故賠償",
+            "claim_tag": "",
+            "trigger_or_limit": "首 12 个月；400,000 USD／3,000,000 HKD·MOP 上限",
+            "is_admin_arrangement": false,
+            "admin_arrangement_note": "否",
+            "primary_scenes": [
+              "S06"
+            ],
+            "source": "p7/p18",
+            "verbatim_status": "paraphrased"
+          },
+          {
+            "attr_id": "A12",
+            "name": "靈活提取選項",
+            "claim_tag": "",
+            "trigger_or_limit": "第 5 周年／付清后起；收款对象与次数可不限次更改（须批准）",
+            "is_admin_arrangement": false,
+            "admin_arrangement_note": "否",
+            "primary_scenes": [
+              "S02"
+            ],
+            "source": "p8/p13",
+            "verbatim_status": "paraphrased"
+          },
+          {
+            "attr_id": "A13",
+            "name": "價值保障選項",
+            "claim_tag": "市場罕有^",
+            "trigger_or_limit": "第 6 周年起；转户口赚**非保证利息**；不可取消或逆转",
+            "is_admin_arrangement": false,
+            "admin_arrangement_note": "否",
+            "primary_scenes": [
+              "S01",
+              "S02"
+            ],
+            "source": "p9/p14",
+            "verbatim_status": "paraphrased"
+          },
+          {
+            "attr_id": "A14",
+            "name": "紅利及分紅鎖定選項",
+            "claim_tag": "",
+            "trigger_or_limit": "第 15 周年起每年 1 次；**10%–70%**，两类红利须同百分比",
+            "is_admin_arrangement": false,
+            "admin_arrangement_note": "否",
+            "primary_scenes": [
+              "S01"
+            ],
+            "source": "p9/p14",
+            "verbatim_status": "paraphrased"
+          },
+          {
+            "attr_id": "A15",
+            "name": "紅利及分紅解鎖選項",
+            "claim_tag": "市場首創Դ",
+            "trigger_or_limit": "锁定 1 年后起每年 1 次；**10%–100%** 转回**非保证**红利",
+            "is_admin_arrangement": false,
+            "admin_arrangement_note": "否",
+            "primary_scenes": [
+              "S01",
+              "S02"
+            ],
+            "source": "p9/p14",
+            "verbatim_status": "paraphrased"
+          },
+          {
+            "attr_id": "A16",
+            "name": "貨幣轉換選項",
+            "claim_tag": "市場首創#",
+            "trigger_or_limit": "第 2 周年起每年 1 次，9 种货币；转换成「最新计划」，价值可增可减",
+            "is_admin_arrangement": false,
+            "admin_arrangement_note": "否",
+            "primary_scenes": [
+              "S07"
+            ],
+            "source": "p10/p13",
+            "verbatim_status": "paraphrased"
+          },
+          {
+            "attr_id": "A17",
+            "name": "卓越成績獎",
+            "claim_tag": "",
+            "trigger_or_limit": "生效满 1 年、25 岁前、终身 1 次；680／2,800 USD",
+            "is_admin_arrangement": false,
+            "admin_arrangement_note": "否",
+            "primary_scenes": [
+              "S05"
+            ],
+            "source": "p11/p18",
+            "verbatim_status": "paraphrased"
+          },
+          {
+            "attr_id": "A18",
+            "name": "末期疾病利益",
+            "claim_tag": "",
+            "trigger_or_limit": "预计 12 个月内身故预支身故赔偿；**85 岁自动终止**",
+            "is_admin_arrangement": false,
+            "admin_arrangement_note": "否",
+            "primary_scenes": [
+              "S03",
+              "S06"
+            ],
+            "source": "p11/p18",
+            "verbatim_status": "paraphrased"
+          },
+          {
+            "attr_id": "A19",
+            "name": "延繳保費惠益",
+            "claim_tag": "",
+            "trigger_or_limit": "**仅 5 年缴**；9 类事件；31→最多 365 日；限 1 次",
+            "is_admin_arrangement": false,
+            "admin_arrangement_note": "否",
+            "primary_scenes": [
+              "S08"
+            ],
+            "source": "p11/p19/p21",
+            "verbatim_status": "paraphrased"
+          },
+          {
+            "attr_id": "A20",
+            "name": "公司投保",
+            "claim_tag": "",
+            "trigger_or_limit": "公司作财务规划／雇员福利；雇员离职可换受保人",
+            "is_admin_arrangement": false,
+            "admin_arrangement_note": "否",
+            "primary_scenes": [
+              "S09"
+            ],
+            "source": "p11",
+            "verbatim_status": "paraphrased"
+          },
+          {
+            "attr_id": "A21",
+            "name": "保單貸款",
+            "claim_tag": "",
+            "trigger_or_limit": "上限 90%；息率由公司全权决定",
+            "is_admin_arrangement": false,
+            "admin_arrangement_note": "否",
+            "primary_scenes": [
+              "S08"
+            ],
+            "source": "p19",
+            "verbatim_status": "paraphrased"
+          }
+        ]
+      },
+      "special_claims": [
+        {
+          "claim_word": "市場首創",
+          "claim_footnote": "",
+          "attr_id": "A01",
+          "mechanism_one_liner": "一项综合增值服务内就不同触发事件作不同指示",
+          "comparison_basis": "截至2026年6月1日，與香港主要保險公司之同類型服務比較。",
+          "comparison_basis_note": "通用基准 2026-06-01；同时是增值服务·非产品特点",
+          "as_of_date": "2026-06-01",
+          "first_introduced_by": "",
+          "nature": "营销限定词",
+          "is_admin_arrangement": true,
+          "client_wording_boundary": "不得简化为「全港首創／唯一」；须带「与香港主要保险公司同类型服务／储蓄保险产品比较」＋截至 2026-06-01。",
+          "source": "p3–4"
+        },
+        {
+          "claim_word": "市場首創",
+          "claim_footnote": "★",
+          "attr_id": "A03",
+          "mechanism_one_liner": "暂管人可分拆保单并指定新持有人按日期／年龄接管",
+          "comparison_basis": "截至2026年6月1日，與香港主要保險公司之同類型服務比較。",
+          "comparison_basis_note": "AIA 2025-06-23「財富源源」首創；同时是增值服务",
+          "as_of_date": "2026-06-01",
+          "first_introduced_by": "AIA 2025-06-23「財富源源」首創",
+          "nature": "营销限定词",
+          "is_admin_arrangement": true,
+          "client_wording_boundary": "不得简化为「全港首創／唯一」；须带「与香港主要保险公司同类型服务／储蓄保险产品比较」＋截至 2026-06-01。",
+          "source": "p3/p5"
+        },
+        {
+          "claim_word": "市場首創",
+          "claim_footnote": "+",
+          "attr_id": "A08",
+          "mechanism_one_liner": "可同时指定最多 2 位接收人并分别指定付款／转移拥有权",
+          "comparison_basis": "截至2026年6月1日，與香港主要保險公司之同類型服務比較。",
+          "comparison_basis_note": "AIA 2025-06-23「財富源源」首創",
+          "as_of_date": "2026-06-01",
+          "first_introduced_by": "AIA 2025-06-23「財富源源」首創",
+          "nature": "营销限定词",
+          "is_admin_arrangement": false,
+          "client_wording_boundary": "不得简化为「全港首創／唯一」；须带「与香港主要保险公司同类型服务／储蓄保险产品比较」＋截至 2026-06-01。",
+          "source": "p3/p6/p17"
+        },
+        {
+          "claim_word": "市場首創",
+          "claim_footnote": "*",
+          "attr_id": "A10",
+          "mechanism_one_liner": "受益人达指定年龄或患指定疾病可自选择赔偿支付办法",
+          "comparison_basis": "截至2026年6月1日，與香港主要保險公司之同類型服務比較。",
+          "comparison_basis_note": "AIA 2025-01-08「活享儲蓄計劃」首創",
+          "as_of_date": "2026-06-01",
+          "first_introduced_by": "AIA 2025-01-08「活享儲蓄計劃」首創",
+          "nature": "营销限定词",
+          "is_admin_arrangement": false,
+          "client_wording_boundary": "不得简化为「全港首創／唯一」；须带「与香港主要保险公司同类型服务／储蓄保险产品比较」＋截至 2026-06-01。",
+          "source": "p3/p7/p16"
+        },
+        {
+          "claim_word": "市場首創",
+          "claim_footnote": "#",
+          "attr_id": "A16",
+          "mechanism_one_liner": "第 2 周年起每年 1 次转换 9 种货币至最新计划",
+          "comparison_basis": "未披露比较基准（待回看原件）",
+          "comparison_basis_note": "⚠️ 脚注定义未在解析稿定位",
+          "as_of_date": "2026-06-01",
+          "first_introduced_by": "",
+          "nature": "营销限定词",
+          "is_admin_arrangement": false,
+          "client_wording_boundary": "不可对客引用：脚注定义未在解析稿定位，须回看原件。",
+          "source": "p3/p10/p13"
+        },
+        {
+          "claim_word": "市場首創",
+          "claim_footnote": "Դ",
+          "attr_id": "A15",
+          "mechanism_one_liner": "锁定 1 年后可 10%–100% 解锁转回非保证红利",
+          "comparison_basis": "未披露比较基准（待回看原件）",
+          "comparison_basis_note": "⚠️ 脚注定义未在解析稿定位",
+          "as_of_date": "2026-06-01",
+          "first_introduced_by": "",
+          "nature": "营销限定词",
+          "is_admin_arrangement": false,
+          "client_wording_boundary": "不可对客引用：脚注定义未在解析稿定位，须回看原件。",
+          "source": "p3/p9"
+        },
+        {
+          "claim_word": "市場罕有",
+          "claim_footnote": "^",
+          "attr_id": "A13",
+          "mechanism_one_liner": "第 6 周年起把红利／保证现价转户口赚非保证利息",
+          "comparison_basis": "未披露比较基准（待回看原件）",
+          "comparison_basis_note": "⚠️ 脚注定义未在解析稿定位",
+          "as_of_date": "2026-06-01",
+          "first_introduced_by": "",
+          "nature": "营销限定词",
+          "is_admin_arrangement": false,
+          "client_wording_boundary": "不可对客引用：脚注定义未在解析稿定位，须回看原件。",
+          "source": "p3/p9/p14"
+        }
+      ],
+      "narrative_scenarios": [
+        {
+          "scene_id": "S01",
+          "scene_name": "长线储蓄增值",
+          "primary_attrs": [
+            "A13",
+            "A14",
+            "A15"
+          ],
+          "supporting_attrs": [
+            "A12"
+          ],
+          "customer_question": "钱放哪能长期滚存",
+          "boundary": "红利与两户口利率**均非保证**；解锁后由保证转非保证",
+          "source": "册子章节骨架 p3–18、资料概要 p22"
+        },
+        {
+          "scene_id": "S02",
+          "scene_name": "退休养老收入",
+          "primary_attrs": [
+            "A12",
+            "A13"
+          ],
+          "supporting_attrs": [
+            "A14",
+            "A15"
+          ],
+          "customer_question": "退休后有无稳定现金",
+          "boundary": "提取降低保单价值与可持续性；公司可撤销提取指示",
+          "source": "册子章节骨架 p3–18、资料概要 p22"
+        },
+        {
+          "scene_id": "S03",
+          "scene_name": "失能／长期照护",
+          "primary_attrs": [
+            "A08",
+            "A18"
+          ],
+          "supporting_attrs": [
+            "A01"
+          ],
+          "customer_question": "失智卧床谁替我管钱",
+          "boundary": "A08 各限 1 次、百分比总和 100%；须持有人兼受保人；公司保留更改行政规则权",
+          "source": "册子章节骨架 p3–18、资料概要 p22"
+        },
+        {
+          "scene_id": "S04",
+          "scene_name": "财富传承",
+          "primary_attrs": [
+            "A04",
+            "A05",
+            "A06",
+            "A07",
+            "A09"
+          ],
+          "supporting_attrs": [
+            "A11"
+          ],
+          "customer_question": "怎么有序留给下一代",
+          "boundary": "第二持有人／第二受保人接任须 **1 年内获批**；分拆保单不设冷静期",
+          "source": "册子章节骨架 p3–18、资料概要 p22"
+        },
+        {
+          "scene_id": "S05",
+          "scene_name": "子女教育",
+          "primary_attrs": [
+            "A17"
+          ],
+          "supporting_attrs": [
+            "A10"
+          ],
+          "customer_question": "想留教育金／奖励学业",
+          "boundary": "25 岁前、终身 1 次；分拆保单不获发；已行使 A08 后不再提供",
+          "source": "册子章节骨架 p3–18、资料概要 p22"
+        },
+        {
+          "scene_id": "S06",
+          "scene_name": "意外保障",
+          "primary_attrs": [
+            "A11",
+            "A18"
+          ],
+          "supporting_attrs": [],
+          "customer_question": "意外不能自理怎么办",
+          "boundary": "仅首 12 个月；8 类不保事项；末期疾病有 90 日等候期与 85 岁终止",
+          "source": "册子章节骨架 p3–18、资料概要 p22"
+        },
+        {
+          "scene_id": "S07",
+          "scene_name": "货币与海外配置",
+          "primary_attrs": [
+            "A16"
+          ],
+          "supporting_attrs": [
+            "A07"
+          ],
+          "customer_question": "移民／海外退休／外币",
+          "boundary": "**转换成「最新计划」，产品特点可能显著差别，价值可增可减**；最坏情况选项或只能行使 1 次；MOP 只适用澳门缮发",
+          "source": "册子章节骨架 p3–18、资料概要 p22"
+        },
+        {
+          "scene_id": "S08",
+          "scene_name": "保费压力纾困",
+          "primary_attrs": [
+            "A19",
+            "A21"
+          ],
+          "supporting_attrs": [
+            "A12"
+          ],
+          "customer_question": "中途缴不起会怎样",
+          "boundary": "**仅 5 年缴**；延缴期内暂停公布红利；贷款超额口径册子／条款冲突（见 L5）",
+          "source": "册子章节骨架 p3–18、资料概要 p22"
+        },
+        {
+          "scene_id": "S09",
+          "scene_name": "大额／高净值",
+          "primary_attrs": [
+            "A20",
+            "A09"
+          ],
+          "supporting_attrs": [
+            "A16"
+          ],
+          "customer_question": "大额有无额外安排",
+          "boundary": "一次性缴最低 100 万美元；公司投保下部分选项（如 A12）不适用",
+          "source": "册子章节骨架 p3–18、资料概要 p22"
+        },
+        {
+          "scene_id": "S10",
+          "scene_name": "受益人保护／家族治理",
+          "primary_attrs": [
+            "A01",
+            "A02",
+            "A03",
+            "A10"
+          ],
+          "supporting_attrs": [
+            "A09"
+          ],
+          "customer_question": "受益人未成年或不善理财",
+          "boundary": "**A01／A02／A03 属「增值服務，並非產品特點」，不在保单契约下提供，公司有绝对酌情权随时取消**；A10 余额 <50,000 USD 仅一笔过",
+          "source": "册子章节骨架 p3–18、资料概要 p22"
+        }
       ]
     },
     "CTF_JXCC2ZS": {
@@ -7327,7 +7872,7 @@
         "surrender_delay_right": "保留最长延期6个月处理及缴付退保款项之权利（条款第14页 28.2.1）"
       },
       "investment_strategy": {
-        "ref": "产品小册子（9010368-SC/12-2026）第30页",
+        "ref": "产品小册子（9010368-SC/12-2026）印刷第30页／PDF第29页 投资理念（政策、目标和策略）",
         "range": {
           "fixed_income": "25%–80%",
           "non_fixed_income": "20%–75%"
@@ -7388,7 +7933,553 @@
       "key_risks_and_limits": [
         "归原红利在公布前仍属非保证，实际派发取决于投资表现与平滑机制；仅在公布后转为保证。",
         "无红利解锁功能；价值锁定一经批核不可撤销，且会按比例扣减基本名义金额与未来红利。",
-        "保单货币仅限4种（USD/HKD/RMB/AUD），少于友邦的9种货币；保单分拆与货币转换须满第3周年。"
+        "保单货币仅限4种（USD/HKD/RMB/AUD），少于友邦的9种货币；保单分拆与货币转换须满第3周年。",
+        "引用勿混用：印刷第30页另有较宽的「资产组合」范围（固定收入资产 25%–80%、非固定收入资产 20%–75%），与「长期目标资产配置」（25%–40%／45%–65%／5%–25%）表头不同，出方案须保留表头区分。"
+      ],
+      "product_attributes": {
+        "framework_version": "1.0",
+        "L1_supplement": {
+          "value_structure": "三段式：保证现金价值（增至第120个保单年度）＋归原红利＋终期红利（后二者非保证）",
+          "page_map": "印刷页 ≈ PDF 页 + 1",
+          "doc_code": "9010368-SC/12-2026",
+          "chapter_skeleton": "三章叙事：创造财富(p4–9)／迈向退休(p10–19)／需要传承(p20–26)",
+          "adaptation_note": "册子 34 页全文字层、简体、0 扫描页，pypdf 可直抽"
+        },
+        "attributes": [
+          {
+            "attr_id": "A01",
+            "name": "长线储蓄及增长潜力",
+            "claim_tag": "市场独有",
+            "trigger_or_limit": "归原红利公布后现金价值＝面值",
+            "is_admin_arrangement": false,
+            "admin_arrangement_note": "否",
+            "primary_scenes": [
+              "S01"
+            ],
+            "source": "p5",
+            "verbatim_status": "paraphrased"
+          },
+          {
+            "attr_id": "A02",
+            "name": "价值锁定选项",
+            "claim_tag": "",
+            "trigger_or_limit": "第 5 周年起；每次 10%–50%，年度累计 50%",
+            "is_admin_arrangement": false,
+            "admin_arrangement_note": "否",
+            "primary_scenes": [
+              "S01",
+              "S02"
+            ],
+            "source": "p6",
+            "verbatim_status": "paraphrased"
+          },
+          {
+            "attr_id": "A03",
+            "name": "货币转换选项",
+            "claim_tag": "",
+            "trigger_or_limit": "第 3 周年起，每年 1 次",
+            "is_admin_arrangement": false,
+            "admin_arrangement_note": "否",
+            "primary_scenes": [
+              "S07"
+            ],
+            "source": "p7",
+            "verbatim_status": "paraphrased"
+          },
+          {
+            "attr_id": "A04",
+            "name": "海外转账服务",
+            "claim_tag": "",
+            "trigger_or_limit": "每年豁免 1 次汇款银行费用",
+            "is_admin_arrangement": false,
+            "admin_arrangement_note": "否",
+            "primary_scenes": [
+              "S07"
+            ],
+            "source": "p8",
+            "verbatim_status": "paraphrased"
+          },
+          {
+            "attr_id": "A05",
+            "name": "保单分拆选项",
+            "claim_tag": "",
+            "trigger_or_limit": "第 3 周年起，每年 1 次；分拆保单不设冷静期",
+            "is_admin_arrangement": false,
+            "admin_arrangement_note": "否",
+            "primary_scenes": [
+              "S01",
+              "S04"
+            ],
+            "source": "p8",
+            "verbatim_status": "paraphrased"
+          },
+          {
+            "attr_id": "A06",
+            "name": "学术成就奖赏",
+            "claim_tag": "",
+            "trigger_or_limit": "<18 岁投保、25 岁前、最多 2 次",
+            "is_admin_arrangement": false,
+            "admin_arrangement_note": "否",
+            "primary_scenes": [
+              "S05"
+            ],
+            "source": "p9",
+            "verbatim_status": "paraphrased"
+          },
+          {
+            "attr_id": "A07",
+            "name": "尊尚入息选项",
+            "claim_tag": "市场罕有",
+            "trigger_or_limit": "第 10 周年起，可无限次",
+            "is_admin_arrangement": true,
+            "admin_arrangement_note": "是（注 11）",
+            "primary_scenes": [
+              "S02"
+            ],
+            "source": "p11–12",
+            "verbatim_status": "paraphrased"
+          },
+          {
+            "attr_id": "A08",
+            "name": "银禧奖赏",
+            "claim_tag": "市场罕有",
+            "trigger_or_limit": "80 岁＋满 10 年，最高 6,688 美元，1 次",
+            "is_admin_arrangement": false,
+            "admin_arrangement_note": "否",
+            "primary_scenes": [
+              "S02",
+              "S09"
+            ],
+            "source": "p13",
+            "verbatim_status": "paraphrased"
+          },
+          {
+            "attr_id": "A09",
+            "name": "丧失行为能力安全网",
+            "claim_tag": "市场上最全面",
+            "trigger_or_limit": "7 项指定疾病＋精神上无行为能力；两方案",
+            "is_admin_arrangement": true,
+            "admin_arrangement_note": "部分（方案 1 注 23）",
+            "primary_scenes": [
+              "S03"
+            ],
+            "source": "p14–15",
+            "verbatim_status": "paraphrased"
+          },
+          {
+            "attr_id": "A10",
+            "name": "守护保障·机构领取人",
+            "claim_tag": "市场罕有",
+            "trigger_or_limit": "可指定院舍／护理安老院／机构",
+            "is_admin_arrangement": false,
+            "admin_arrangement_note": "否",
+            "primary_scenes": [
+              "S03"
+            ],
+            "source": "p16",
+            "verbatim_status": "paraphrased"
+          },
+          {
+            "attr_id": "A11",
+            "name": "意外护理保障",
+            "claim_tag": "市场首创",
+            "trigger_or_limit": "意外致不能独立生活；个人 1000%／联合 500%",
+            "is_admin_arrangement": false,
+            "admin_arrangement_note": "否",
+            "primary_scenes": [
+              "S06"
+            ],
+            "source": "p17",
+            "verbatim_status": "paraphrased"
+          },
+          {
+            "attr_id": "A12",
+            "name": "保费纾困特点",
+            "claim_tag": "",
+            "trigger_or_limit": "**仅 5 年缴**；假期最多 2 年；豁免上限 20 万美元",
+            "is_admin_arrangement": false,
+            "admin_arrangement_note": "否",
+            "primary_scenes": [
+              "S08"
+            ],
+            "source": "p18–19",
+            "verbatim_status": "paraphrased"
+          },
+          {
+            "attr_id": "A13",
+            "name": "更改保障范围选项",
+            "claim_tag": "",
+            "trigger_or_limit": "个人⇄联合，不设次数限制",
+            "is_admin_arrangement": false,
+            "admin_arrangement_note": "否",
+            "primary_scenes": [
+              "S04"
+            ],
+            "source": "p21",
+            "verbatim_status": "paraphrased"
+          },
+          {
+            "attr_id": "A14",
+            "name": "更换受保人选项",
+            "claim_tag": "",
+            "trigger_or_limit": "第 1 周年后，不设次数限制",
+            "is_admin_arrangement": false,
+            "admin_arrangement_note": "否",
+            "primary_scenes": [
+              "S04"
+            ],
+            "source": "p21",
+            "verbatim_status": "paraphrased"
+          },
+          {
+            "attr_id": "A15",
+            "name": "后补主权人及保单暂托人",
+            "claim_tag": "",
+            "trigger_or_limit": "代持至指定年龄／日期／事件",
+            "is_admin_arrangement": true,
+            "admin_arrangement_note": "是（注 38、39）",
+            "primary_scenes": [
+              "S10"
+            ],
+            "source": "p22",
+            "verbatim_status": "paraphrased"
+          },
+          {
+            "attr_id": "A16",
+            "name": "全面身故保障支付选项",
+            "claim_tag": "市场上最全面",
+            "trigger_or_limit": "延续／灵活／一笔过，可混合搭配",
+            "is_admin_arrangement": false,
+            "admin_arrangement_note": "否",
+            "primary_scenes": [
+              "S04"
+            ],
+            "source": "p23",
+            "verbatim_status": "paraphrased"
+          },
+          {
+            "attr_id": "A17",
+            "name": "延续选项（预设）",
+            "claim_tag": "",
+            "trigger_or_limit": "身故→新保单，受益人接任；**不支付身故赔偿**",
+            "is_admin_arrangement": false,
+            "admin_arrangement_note": "否",
+            "primary_scenes": [
+              "S04"
+            ],
+            "source": "p24",
+            "verbatim_status": "paraphrased"
+          },
+          {
+            "attr_id": "A18",
+            "name": "丰裕延续奖赏",
+            "claim_tag": "市场罕有",
+            "trigger_or_limit": "延续生效 5 年后；首年保费 3%／1.5%",
+            "is_admin_arrangement": false,
+            "admin_arrangement_note": "否",
+            "primary_scenes": [
+              "S04"
+            ],
+            "source": "p24",
+            "verbatim_status": "paraphrased"
+          },
+          {
+            "attr_id": "A19",
+            "name": "延续选项下指定受托人安排",
+            "claim_tag": "市场罕有",
+            "trigger_or_limit": "受益人达指定条件前由受托人暂持",
+            "is_admin_arrangement": true,
+            "admin_arrangement_note": "是（注 42）",
+            "primary_scenes": [
+              "S10"
+            ],
+            "source": "p24",
+            "verbatim_status": "paraphrased"
+          },
+          {
+            "attr_id": "A20",
+            "name": "延续选项下受益人保费豁免",
+            "claim_tag": "",
+            "trigger_or_limit": "**仅 5 年缴**；受益人 <18 岁；上限 20 万美元",
+            "is_admin_arrangement": false,
+            "admin_arrangement_note": "否",
+            "primary_scenes": [
+              "S10"
+            ],
+            "source": "p25",
+            "verbatim_status": "paraphrased"
+          },
+          {
+            "attr_id": "A21",
+            "name": "灵活选项下保证终身年金",
+            "claim_tag": "市场首创",
+            "trigger_or_limit": "身故赔偿转为终身年金收入",
+            "is_admin_arrangement": true,
+            "admin_arrangement_note": "是（注 47）",
+            "primary_scenes": [
+              "S04",
+              "S10"
+            ],
+            "source": "p26",
+            "verbatim_status": "paraphrased"
+          }
+        ]
+      },
+      "special_claims": [
+        {
+          "claim_word": "市场独有",
+          "attr_id": "A01",
+          "mechanism_one_liner": "归原红利一经公布，现金价值与面值相同",
+          "comparison_basis": "截至2026-12-01，按保监局获授权保险人登记册中经营综合业务及长期业务的保险公司所提供之新造保单的储蓄人寿保险计划比较。",
+          "as_of_date": "2026-12-01",
+          "nature": "营销限定词",
+          "is_admin_arrangement": false,
+          "client_wording_boundary": "不得简化为「全港首创／唯一」直接引用；须带比较范围与截至日期（2026-12-01）。",
+          "source": "p5"
+        },
+        {
+          "claim_word": "市场罕有",
+          "attr_id": "A07",
+          "mechanism_one_liner": "第 10 周年起把保单价值转入息户口，定制退休现金流",
+          "comparison_basis": "截至2026-12-01，按保监局获授权保险人登记册中经营综合业务及长期业务的保险公司所提供之新造保单的储蓄人寿保险计划比较。",
+          "as_of_date": "2026-12-01",
+          "nature": "营销限定词",
+          "is_admin_arrangement": true,
+          "client_wording_boundary": "不得简化为「全港首创／唯一」直接引用；须带比较范围与截至日期（2026-12-01）。",
+          "source": "p11"
+        },
+        {
+          "claim_word": "市场罕有",
+          "attr_id": "A08",
+          "mechanism_one_liner": "80 岁且满 10 年派一次性长寿奖赏",
+          "comparison_basis": "截至2026-12-01，按保监局获授权保险人登记册中经营综合业务及长期业务的保险公司所提供之新造保单的储蓄人寿保险计划比较。",
+          "as_of_date": "2026-12-01",
+          "nature": "营销限定词",
+          "is_admin_arrangement": false,
+          "client_wording_boundary": "不得简化为「全港首创／唯一」直接引用；须带比较范围与截至日期（2026-12-01）。",
+          "source": "p13"
+        },
+        {
+          "claim_word": "市场上最全面",
+          "attr_id": "A09",
+          "mechanism_one_liner": "失能时「转让安排＋守护保障」双方案",
+          "comparison_basis": "截至2026-12-01，按保监局获授权保险人登记册中经营综合业务及长期业务的保险公司所提供之新造保单的储蓄人寿保险计划比较。",
+          "as_of_date": "2026-12-01",
+          "nature": "营销限定词",
+          "is_admin_arrangement": true,
+          "client_wording_boundary": "不得简化为「全港首创／唯一」直接引用；须带比较范围与截至日期（2026-12-01）。",
+          "source": "p14"
+        },
+        {
+          "claim_word": "市场罕有",
+          "attr_id": "A10",
+          "mechanism_one_liner": "守护保障领取人可为院舍／安老院／机构",
+          "comparison_basis": "截至2026-12-01，按保监局获授权保险人登记册中经营综合业务及长期业务的保险公司所提供之新造保单的储蓄人寿保险计划比较。",
+          "as_of_date": "2026-12-01",
+          "nature": "营销限定词",
+          "is_admin_arrangement": false,
+          "client_wording_boundary": "不得简化为「全港首创／唯一」直接引用；须带比较范围与截至日期（2026-12-01）。",
+          "source": "p16"
+        },
+        {
+          "claim_word": "市场首创",
+          "attr_id": "A11",
+          "mechanism_one_liner": "意外致不能独立生活，最高赔名义金额 1000%",
+          "comparison_basis": "截至2026-12-01，按保监局获授权保险人登记册中经营综合业务及长期业务的保险公司所提供之新造保单的储蓄人寿保险计划比较。",
+          "as_of_date": "2026-12-01",
+          "nature": "营销限定词",
+          "is_admin_arrangement": false,
+          "client_wording_boundary": "不得简化为「全港首创／唯一」直接引用；须带比较范围与截至日期（2026-12-01）。",
+          "source": "p17"
+        },
+        {
+          "claim_word": "市场上最全面",
+          "attr_id": "A16",
+          "mechanism_one_liner": "三类身故支付选项可混合、可按受益人定制",
+          "comparison_basis": "截至2026-12-01，按保监局获授权保险人登记册中经营综合业务及长期业务的保险公司所提供之新造保单的储蓄人寿保险计划比较。",
+          "as_of_date": "2026-12-01",
+          "nature": "营销限定词",
+          "is_admin_arrangement": false,
+          "client_wording_boundary": "不得简化为「全港首创／唯一」直接引用；须带比较范围与截至日期（2026-12-01）。",
+          "source": "p23"
+        },
+        {
+          "claim_word": "市场罕有",
+          "attr_id": "A18",
+          "mechanism_one_liner": "延续生效 5 年后按首年保费比例再奖赏",
+          "comparison_basis": "截至2026-12-01，按保监局获授权保险人登记册中经营综合业务及长期业务的保险公司所提供之新造保单的储蓄人寿保险计划比较。",
+          "as_of_date": "2026-12-01",
+          "nature": "营销限定词",
+          "is_admin_arrangement": false,
+          "client_wording_boundary": "不得简化为「全港首创／唯一」直接引用；须带比较范围与截至日期（2026-12-01）。",
+          "source": "p24"
+        },
+        {
+          "claim_word": "市场罕有",
+          "attr_id": "A19",
+          "mechanism_one_liner": "受托人暂持新保单至受益人达指定条件",
+          "comparison_basis": "截至2026-12-01，按保监局获授权保险人登记册中经营综合业务及长期业务的保险公司所提供之新造保单的储蓄人寿保险计划比较。",
+          "as_of_date": "2026-12-01",
+          "nature": "营销限定词",
+          "is_admin_arrangement": true,
+          "client_wording_boundary": "不得简化为「全港首创／唯一」直接引用；须带比较范围与截至日期（2026-12-01）。",
+          "source": "p24"
+        },
+        {
+          "claim_word": "市场首创",
+          "attr_id": "A21",
+          "mechanism_one_liner": "身故赔偿以保证终身年金形式持续支付",
+          "comparison_basis": "截至2026-12-01，按保监局获授权保险人登记册中经营综合业务及长期业务的保险公司所提供之新造保单的储蓄人寿保险计划比较。",
+          "as_of_date": "2026-12-01",
+          "nature": "营销限定词",
+          "is_admin_arrangement": true,
+          "client_wording_boundary": "不得简化为「全港首创／唯一」直接引用；须带比较范围与截至日期（2026-12-01）。",
+          "source": "p26"
+        }
+      ],
+      "narrative_scenarios": [
+        {
+          "scene_id": "S01",
+          "scene_name": "长线储蓄增值",
+          "primary_attrs": [
+            "A01",
+            "A02"
+          ],
+          "supporting_attrs": [
+            "A05",
+            "A03"
+          ],
+          "customer_question": "钱放哪能长期滚存",
+          "boundary": "红利非保证；价值锁定按非保证利率",
+          "source": "册子三章叙事骨架 p4–26"
+        },
+        {
+          "scene_id": "S02",
+          "scene_name": "退休养老收入",
+          "primary_attrs": [
+            "A07",
+            "A08"
+          ],
+          "supporting_attrs": [
+            "A02",
+            "A11"
+          ],
+          "customer_question": "退休后有无稳定现金",
+          "boundary": "A07 属行政安排；入息按当时费率",
+          "source": "册子三章叙事骨架 p4–26"
+        },
+        {
+          "scene_id": "S03",
+          "scene_name": "失能／长期照护",
+          "primary_attrs": [
+            "A09",
+            "A10"
+          ],
+          "supporting_attrs": [
+            "A11"
+          ],
+          "customer_question": "失智卧床谁替我管钱",
+          "boundary": "365 日索偿期；守护达 100% 保单终止",
+          "source": "册子三章叙事骨架 p4–26"
+        },
+        {
+          "scene_id": "S04",
+          "scene_name": "财富传承",
+          "primary_attrs": [
+            "A16",
+            "A17",
+            "A13",
+            "A14"
+          ],
+          "supporting_attrs": [
+            "A18",
+            "A19",
+            "A21"
+          ],
+          "customer_question": "怎么有序留给下一代",
+          "boundary": "延续选项**不支付身故赔偿**；A21 属行政安排",
+          "source": "册子三章叙事骨架 p4–26"
+        },
+        {
+          "scene_id": "S05",
+          "scene_name": "子女教育",
+          "primary_attrs": [
+            "A06"
+          ],
+          "supporting_attrs": [
+            "A03"
+          ],
+          "customer_question": "想留教育金／奖励学业",
+          "boundary": "仅 <18 岁投保；金额档须回看原表 p9",
+          "source": "册子三章叙事骨架 p4–26"
+        },
+        {
+          "scene_id": "S06",
+          "scene_name": "意外保障",
+          "primary_attrs": [
+            "A11"
+          ],
+          "supporting_attrs": [
+            "A07"
+          ],
+          "customer_question": "意外不能自理怎么办",
+          "boundary": "个人 1000%／联合 500%；有终身限额",
+          "source": "册子三章叙事骨架 p4–26"
+        },
+        {
+          "scene_id": "S07",
+          "scene_name": "货币与海外配置",
+          "primary_attrs": [
+            "A03",
+            "A04"
+          ],
+          "supporting_attrs": [
+            "A05"
+          ],
+          "customer_question": "移民／海外退休／外币",
+          "boundary": "转换后保证现价可增可减；人民币非自由兑换",
+          "source": "册子三章叙事骨架 p4–26"
+        },
+        {
+          "scene_id": "S08",
+          "scene_name": "保费压力纾困",
+          "primary_attrs": [
+            "A12"
+          ],
+          "supporting_attrs": [],
+          "customer_question": "中途缴不起会怎样",
+          "boundary": "**仅 5 年缴**；疾病豁免 2 年等候期",
+          "source": "册子三章叙事骨架 p4–26"
+        },
+        {
+          "scene_id": "S09",
+          "scene_name": "大额／高净值",
+          "primary_attrs": [
+            "A08"
+          ],
+          "supporting_attrs": [
+            "A16"
+          ],
+          "customer_question": "大额有无额外礼遇",
+          "boundary": "银禧奖赏按名义金额分档，须核实门槛",
+          "source": "册子三章叙事骨架 p4–26"
+        },
+        {
+          "scene_id": "S10",
+          "scene_name": "受益人保护／家族治理",
+          "primary_attrs": [
+            "A19",
+            "A15",
+            "A21",
+            "A20"
+          ],
+          "supporting_attrs": [
+            "A16"
+          ],
+          "customer_question": "受益人未成年或不善理财",
+          "boundary": "4 项均涉行政安排／年龄与核准限制",
+          "source": "册子三章叙事骨架 p4–26"
+        }
       ]
     },
     "SLHK_YY": {

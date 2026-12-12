@@ -1,6 +1,6 @@
 ---
 type: sop
-updated_at: 2026-12-07
+updated_at: 2026-12-11
 target_audience: 其他可执行入库的 AI 模型（如具备企业微信微盘读取能力的模型）
 ---
 
@@ -86,6 +86,17 @@ target_audience: 其他可执行入库的 AI 模型（如具备企业微信微�
   ]
 }
 ```
+
+
+---
+
+## 二之补、可选扩展字段：产品属性框架 v1（2026-12-11 起）
+
+- **规范文件**：[[产品属性框架_v1]]，即 `00_总览与看板/产品属性框架_v1.md`。
+- 自 2026-12-11 起，`json kb-record` 可**选填** 3 个顶层键：`product_attributes`（L1 补强＋L2 属性）、`special_claims`（L3 特殊宣称）、`narrative_scenarios`（L4 属性→叙事场景映射）。
+- **整体选填**：三键全不填时不影响编译；任一填入则三者必须同时齐全，`compile_vault_to_kb.py` 会严格校验 `attr_id` 引用完整性、`comparison_basis`／`as_of_date`、`is_admin_arrangement` 布尔类型与 `S01–S10` 场景覆盖。
+- 这 3 个键是**模板之外的可选扩展**，不计入红线 3 的「必填英文 key 100% 一致」检查；**既有英文 key 一律不得改动**。
+- 目前仅 [[永明_万年青星河尊享III]]（`SLHK_SJG3`）与 [[友邦_财富盈活]]（`AIA_WF`）两张主卡已填，作为样板；其余产品按框架逐步补齐。
 
 ---
 
