@@ -26,8 +26,39 @@ from pathlib import Path
 
 VAULT_ROOT = Path(__file__).resolve().parent.parent
 PRODUCTS_DIR = VAULT_ROOT / "02_产品主卡"
+CARRIERS_DIR = VAULT_ROOT / "01_保险公司"
+MECHANISMS_DIR = VAULT_ROOT / "03_条款与核心机制"
+RISKS_DIR = VAULT_ROOT / "04_风险与合规红线"
+OVERVIEW_DIR = VAULT_ROOT / "00_总览与看板"
 DIST_OUT = Path(__file__).resolve().parent / "dist" / "product_kb_v1.json"
 DEFAULT_PROJECT_KB = Path("/Users/a112233/Desktop/Jasper工作文档（不含EA项目）/项目工作区/客户方案系统/产品条款与手册知识库/product_kb_v1.json")
+
+FRONTMATTER_RE = re.compile(r"^---\s*\n.*?\n---\s*\n", re.DOTALL)
+GAP_PAT = re.compile(r"待补|文字层损坏|编码损坏|纯图像|无法pdftotext还原")
+
+
+def strip_frontmatter(md_text: str) -> str:
+    return FRONTMATTER_RE.sub("", md_text or "").strip()
+
+
+def audit_product_ob_maturity(rec: dict) -> tuple[str, list[str]]:
+    """计算单款产品的真实 OB 成熟度等级：L2_FULL（深度满血）/ L1_STANDARD（基础完整）/ L0_INCOMPLETE（含待补缺口）。"""
+    gaps: list[str] = []
+    bs = rec.get("basic_specs") or {}
+    if GAP_PAT.search(json.dumps(bs, ensure_ascii=False)):
+        gaps.append("基础规格(缴费期/门槛/币种)因原小册子文字层损坏存在『待补』缺口")
+    inv = rec.get("investment_strategy") or {}
+    if GAP_PAT.search(json.dumps(inv, ensure_ascii=False)):
+        gaps.append("长期目标资产配置(固收/权益比例)因原小册子编码损坏存在『待补』缺口")
+    feats = rec.get("features") or {}
+    for fk, fobj in feats.items():
+        if GAP_PAT.search(json.dumps(fobj, ensure_ascii=False)):
+            gaps.append(f"功能条款 `{fk}` 含待补缺口")
+    if gaps:
+        return "L0_INCOMPLETE", gaps
+    if all(k in rec for k in ("product_attributes", "special_claims", "narrative_scenarios")):
+        return "L2_FULL", []
+    return "L1_STANDARD", []
 
 BLOCK_RE = re.compile(r"```json\s+kb-record\s*\n(.*?)\n```", re.DOTALL)
 WIKILINK_RE = re.compile(r"\[\[[^\]]+\]\]")
@@ -248,8 +279,17 @@ def compile_vault(sync_to: Path | None = None) -> dict:
         if pid in products:
             all_errors.append(f"{md.name}: product_id `{pid}` 重复")
             continue
+        ob_tier, ob_gaps = audit_product_ob_maturity(rec)
+        rec["ob_tier"] = ob_tier
+        rec["ob_gaps"] = ob_gaps
+        rec["vault_card_file"] = md.name
+        prose_part = strip_frontmatter(text[:m.start()])
+        split_idx = prose_part.find("## 机器可读知识库记录")
+        if split_idx != -1:
+            prose_part = prose_part[:split_idx]
+        rec["vault_markdown_body"] = prose_part.strip()
         products[pid] = rec
-        print(f"[OK] 校验通过: {pid} ({rec['carrier']}《{rec['product_name']}》) <- {md.name}")
+        print(f"[OK] 校验通过 [{ob_tier}]: {pid} ({rec['carrier']}《{rec['product_name']}》) <- {md.name}")
 
     if all_errors:
         print("\n[SCHEMA_CHECK_FAILED] 以下问题未通过严格校验，已拒绝写入 product_kb_v1.json：", file=sys.stderr)
@@ -259,14 +299,46 @@ def compile_vault(sync_to: Path | None = None) -> dict:
 
     print(f"[ALL_SCHEMA_CHECKS_PASSED] 共 {len(products)} 款产品全部通过严格字段与原文溯源校验！")
 
+    carrier_profiles = {}
+    if CARRIERS_DIR.exists():
+        for cmd in sorted(CARRIERS_DIR.glob("*.md")):
+            raw_c = cmd.read_text(encoding="utf-8")
+            cname = cmd.stem.split("_")[0]
+            carrier_profiles[cname] = strip_frontmatter(raw_c)
+
+    mechanism_notes = {}
+    if MECHANISMS_DIR.exists():
+        for mmd in sorted(MECHANISMS_DIR.glob("*.md")):
+            mechanism_notes[mmd.stem] = strip_frontmatter(mmd.read_text(encoding="utf-8"))
+
+    risk_redlines = {}
+    if RISKS_DIR.exists():
+        for rmd in sorted(RISKS_DIR.glob("*.md")):
+            risk_redlines[rmd.stem] = strip_frontmatter(rmd.read_text(encoding="utf-8"))
+
+    matrix_8d_md = ""
+    if (OVERVIEW_DIR / "8维核心机制横向对照.md").exists():
+        matrix_8d_md = strip_frontmatter((OVERVIEW_DIR / "8维核心机制横向对照.md").read_text(encoding="utf-8"))
+
+    tier_counts = {
+        "L2_FULL": sum(1 for r in products.values() if r.get("ob_tier") == "L2_FULL"),
+        "L1_STANDARD": sum(1 for r in products.values() if r.get("ob_tier") == "L1_STANDARD"),
+        "L0_INCOMPLETE": sum(1 for r in products.values() if r.get("ob_tier") == "L0_INCOMPLETE"),
+    }
+
     payload = {
         "schema_version": "1.0.0",
         "updated_at": datetime.date.today().isoformat(),
         "storage_policy": "OBSIDIAN_SSOT_TO_SERVER_JSON（本地唯一真相源在 OB知识库_vault，通过 compile_vault_to_kb.py 校验编译后同步至服务器供 kb_loader.py 远程调用）",
         "source_vault": VAULT_ROOT.name,
         "product_count": len(products),
+        "ob_tier_counts": tier_counts,
         "attribute_framework_version": "1.0",
         "attribute_enabled_products": sorted(pid for pid, r in products.items() if "product_attributes" in r),
+        "carrier_profiles": carrier_profiles,
+        "mechanism_notes": mechanism_notes,
+        "risk_redlines": risk_redlines,
+        "matrix_8d_md": matrix_8d_md,
         "products": products,
     }
 
