@@ -139,9 +139,9 @@ def validate_attribute_extension(rec: dict, md_name: str) -> list[str]:
             if x not in attr_ids:
                 errs.append(f"{md_name}: `{where}` 引用了 L2 未定义的 attr_id `{x}`")
 
-    # ---- L3 特殊宣称 ----
-    if not isinstance(claims, list) or not claims:
-        errs.append(f"{md_name}: `special_claims` 必须为非空列表")
+    # ---- L3 特殊宣称（允许空列表 []：当原版小册子确无“市场首创/罕有/唯一”等排他宣称词时如实记空；非空时逐项严检） ----
+    if not isinstance(claims, list):
+        errs.append(f"{md_name}: `special_claims` 必须为列表（无特殊宣称填 []）")
     else:
         for i, c in enumerate(claims, 1):
             if not isinstance(c, dict):
