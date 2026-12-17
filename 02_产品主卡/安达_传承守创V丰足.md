@@ -9,7 +9,11 @@ brochure_code: 传承守创V小册子_20250630
 rb_cv_guaranteed: false
 currency_count: 1
 cooling_off_days: 21
-tags: [港险储蓄, 安达, 增保红利, 31天强平]
+tags:
+  - 港险储蓄
+  - 安达
+  - 增保红利
+  - 31天强平
 ---
 
 # 安达《传承守创保险计划 V – 丰足》（CHUBB_MLFZ）
