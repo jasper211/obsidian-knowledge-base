@@ -1,0 +1,1966 @@
+[
+  {
+    "product_id": "SLHK_SJG3",
+    "path": "aliases",
+    "before": [
+      "SJG_5_103",
+      "SJG3",
+      "永明",
+      "万年青·星河尊享 III",
+      "万年青星河尊享III",
+      "SunJoy Global Insurance Plan III"
+    ],
+    "after": [
+      "SJG_5_103",
+      "SJG3",
+      "永明",
+      "万年青·星河尊享 III",
+      "万年青星河尊享III",
+      "SunJoy Global Insurance Plan III",
+      "万年青星河尊享3",
+      "星河尊享3"
+    ]
+  },
+  {
+    "product_id": "SLHK_SJG3",
+    "path": "basic_specs.premium_modes",
+    "before": null,
+    "after": [
+      "年缴",
+      "半年缴",
+      "月缴"
+    ]
+  },
+  {
+    "product_id": "SLHK_SJG3",
+    "path": "dividend_and_clauses.loan_termination_clause.quote",
+    "before": "当累积的贷款与利息高于保证现金价值、任何累积归原红利的现金价值（如有）、以及任何价值锁定户口内的金额之总和时，本保单将自动终止。",
+    "after": "當累積的貸款與利息高於保證現金價值、任何累積歸原紅利的現金價值（如有）、以及任何價值鎖定戶口內的金額之總和時，本保單將自動終止。"
+  },
+  {
+    "product_id": "SLHK_SJG3",
+    "path": "dividend_and_clauses.rb_clause.quote",
+    "before": "归原红利在分派后，累积归原红利的面值及现金价值将变成保证并于本保单内累积。",
+    "after": "歸原紅利在分派後，累積歸原紅利的面值及現金價值將變成保證並於本保單內累積。"
+  },
+  {
+    "product_id": "SLHK_SJG3",
+    "path": "dividend_and_clauses.tb_clause.quote",
+    "before": "终期红利为一笔过支付的红利，而并不是永久附加于本保单上，在日后公布终期红利时，终期红利或会有所增减。",
+    "after": "終期紅利為一筆過支付的紅利，而並不是永久附加於本保單上，在日後公布終期紅利時，終期紅利或會有所增減。"
+  },
+  {
+    "product_id": "SLHK_SJG3",
+    "path": "evidence_index",
+    "before": null,
+    "after": {
+      "version": "1.0",
+      "documents": {
+        "SB": {
+          "doc_id": "SB",
+          "document": "永明产品册",
+          "code": "9010368-SC/12-2026",
+          "source": "OB_产品PDF_外部存档/永明/永明_万年青星河尊享3_产品小册子_20261126.pdf",
+          "sha256": "a14a5aa081375b18b838a8bb453675e846a261eec54758736bb5519bd27d068a",
+          "pdf_pages": 34
+        },
+        "SP": {
+          "doc_id": "SP",
+          "document": "永明保单文件",
+          "code": "1-01-0391/1126",
+          "source": "OB_产品PDF_外部存档/永明/永明_万年青星河尊享III_保单条款(5年缴)_20261110.pdf",
+          "sha256": "b7a470785d517328da2cce38fbab1c4997f3fcf26e637438b3b2573df8f698ee",
+          "pdf_pages": 27
+        }
+      },
+      "page_ids": "文件代号 + 两位PDF序号，从01开始",
+      "review_note": "保单文件按外部存档标为 5 年缴。2 年缴资料限册子披露。分拆与换币的年度窗口在周年日前，延续和现金赔偿按份额分别核定。",
+      "guide": "永明_万年青星河尊享III_复核版"
+    }
+  },
+  {
+    "product_id": "SLHK_SJG3",
+    "path": "features.change_insured.detail",
+    "before": "第1周年日后不限次数更换受保人；支持个人人寿与联合人寿不限次数互换（条款第8页 14/15）。",
+    "after": "第1周年后可申请更换受保人，册子列不限次数。须核对在生、可保利益、年龄、书面同意及核保。个人与联合保障互换另按一般条款14。〔SB21 SP08 SP09〕"
+  },
+  {
+    "product_id": "SLHK_SJG3",
+    "path": "features.change_insured.evidence_ids",
+    "before": null,
+    "after": [
+      "SB21",
+      "SP08",
+      "SP09"
+    ]
+  },
+  {
+    "product_id": "SLHK_SJG3",
+    "path": "features.currency_conversion.application_window",
+    "before": null,
+    "after": {
+      "anchor": "policy_anniversary",
+      "direction": "before",
+      "days": 30,
+      "contract_scope": "5年缴"
+    }
+  },
+  {
+    "product_id": "SLHK_SJG3",
+    "path": "features.currency_conversion.detail",
+    "before": "第3个保单周年日起每年1次，可转换至4种货币（USD/HKD/RMB/AUD）；转换后保单年度不变。",
+    "after": "第3周年或以后，每年一次，须在周年日前30日内申请。非保费假期、无转让、清偿贷款及利息，满足最低额与适用书面同意。四币种，获批不可改，保证与非保证占比可变。〔SB07 SP09 SP10〕"
+  },
+  {
+    "product_id": "SLHK_SJG3",
+    "path": "features.currency_conversion.evidence_ids",
+    "before": null,
+    "after": [
+      "SB07",
+      "SP09",
+      "SP10"
+    ]
+  },
+  {
+    "product_id": "SLHK_SJG3",
+    "path": "features.currency_conversion.frequency",
+    "before": null,
+    "after": "每年一次"
+  },
+  {
+    "product_id": "SLHK_SJG3",
+    "path": "features.education_award.detail",
+    "before": "学术成就奖赏：25岁前最多可领2次（不同类别），含内地高考600分+/托福110+/雅思8+/IB 41+/SAT 1500+（800美元）及全球前10大学无条件录取（3,200美元，条款第27页）。",
+    "after": "签发未满18岁，相关最迟日起一年后、25岁生日当日或紧接其后周年日前，180日内交证。跨单最多两次、不同类别。HKDSE合资格每科320美元，指定考试含高考600分档800美元，前十大学合资格录取3,200美元。〔SB09 SP27〕"
+  },
+  {
+    "product_id": "SLHK_SJG3",
+    "path": "features.education_award.evidence_ids",
+    "before": null,
+    "after": [
+      "SB09",
+      "SP27"
+    ]
+  },
+  {
+    "product_id": "SLHK_SJG3",
+    "path": "features.incapacity_protection.detail",
+    "before": "丧失行为能力安全网：可按顺位指定最多3位领取人（支持指定持牌安老院/残疾人士院舍等机构），覆盖精神无行为能力及7项指定疾病（含完全永久伤残、不能独立生活等，条款第23–25页）。",
+    "after": "主权人精神无行为能力或七项指定疾病，最多三名顺位领取人，按条件付一位。365日内申请。比例25%–100%，100%扣债息并终止，部分给付按顺序提取，转让指示另核。〔SB14 SB15 SB16 SP23 SP24 SP25〕"
+  },
+  {
+    "product_id": "SLHK_SJG3",
+    "path": "features.incapacity_protection.evidence_ids",
+    "before": null,
+    "after": [
+      "SB14",
+      "SB15",
+      "SB16",
+      "SP23",
+      "SP24",
+      "SP25"
+    ]
+  },
+  {
+    "product_id": "SLHK_SJG3",
+    "path": "features.legacy_continuation.detail",
+    "before": "预设身故延续选项（自动组成新保单）+ 5年后一次性3%丰裕延续奖赏 + 指定受托人安排 + 灵活选项保证终身年金（条款第17–20页、小册子第24–27页）。",
+    "after": "延续份额按条件转新单，与现金给付分开。新单五年后仍生效时，首年年度化保费乘受益人及延续份额再乘3%（5年缴）。2年缴1.5%仅据册子。终身年金须预设、属行政安排。〔SB23 SB24 SB25 SB26 SP17 SP18 SP19 SP20〕"
+  },
+  {
+    "product_id": "SLHK_SJG3",
+    "path": "features.legacy_continuation.evidence_ids",
+    "before": null,
+    "after": [
+      "SB23",
+      "SB24",
+      "SB25",
+      "SB26",
+      "SP17",
+      "SP18",
+      "SP19",
+      "SP20"
+    ]
+  },
+  {
+    "product_id": "SLHK_SJG3",
+    "path": "features.policy_split.application_window",
+    "before": null,
+    "after": {
+      "anchor": "policy_anniversary",
+      "direction": "before",
+      "days": 30,
+      "contract_scope": "5年缴"
+    }
+  },
+  {
+    "product_id": "SLHK_SJG3",
+    "path": "features.policy_split.detail",
+    "before": "第3个保单周年日起每年1次，分拆至两份或以上新保单，无冷静期。",
+    "after": "第3周年或以后，周年日前30日内每年一次。须满足各单最低额、未转让、已清贷款利息及适用书面同意。批核后不可改，原单终止，新单无冷静期。〔SB08 SP09〕"
+  },
+  {
+    "product_id": "SLHK_SJG3",
+    "path": "features.policy_split.evidence_ids",
+    "before": null,
+    "after": [
+      "SB08",
+      "SP09"
+    ]
+  },
+  {
+    "product_id": "SLHK_SJG3",
+    "path": "features.policy_split.frequency",
+    "before": null,
+    "after": "每年一次"
+  },
+  {
+    "product_id": "SLHK_SJG3",
+    "path": "features.premium_holiday_waiver.detail",
+    "before": "5年缴专享：第2周年日起最多2年保费假期；内含70岁前完全永久伤残保费豁免、付款人保费豁免及延续选项受益人豁免（最高豁免限额20万美元，条款第13、19–21页）。",
+    "after": "仅5年缴。第2周年起无贷款可申请每次一年，最多两次共两年，可分开。假期内暂停公布归原红利。三类豁免另核年龄、伤病起点、90日证明、共同上限及互斥。〔SB18 SB19 SP03 SP13 SP19 SP20 SP21 SP22 SP23〕"
+  },
+  {
+    "product_id": "SLHK_SJG3",
+    "path": "features.premium_holiday_waiver.evidence_ids",
+    "before": null,
+    "after": [
+      "SB18",
+      "SB19",
+      "SP03",
+      "SP13",
+      "SP19",
+      "SP20",
+      "SP21",
+      "SP22",
+      "SP23"
+    ]
+  },
+  {
+    "product_id": "SLHK_SJG3",
+    "path": "features.retirement_income.detail",
+    "before": "市场罕有尊尚入息选项（第10周年日起无限次转入尊尚入息户口）+ 80岁银禧奖赏（最高6,688美元，名义金额50万档为3,688美元）+ 市场首创意外护理保障（最高1,000%名义金额/125万美元，条款第11、22、26页）。",
+    "after": "第10周年起可申请转入部分价值，入息按届时费率。意外护理款另有转入路径。银禧须满80岁及最迟相关日起十年，按签发名义金额分档。银禧最高6,688美元。护理个人首次1,000%、联合每人500%，同人累计最高125万美元，另核既往赔付。〔SB11 SB12 SB13 SB17 SP11 SP22 SP23 SP26〕"
+  },
+  {
+    "product_id": "SLHK_SJG3",
+    "path": "features.retirement_income.evidence_ids",
+    "before": null,
+    "after": [
+      "SB11",
+      "SB12",
+      "SB13",
+      "SB17",
+      "SP11",
+      "SP22",
+      "SP23",
+      "SP26"
+    ]
+  },
+  {
+    "product_id": "SLHK_SJG3",
+    "path": "features.value_lock_in.detail",
+    "before": "第5周年日起可锁定保单总价值（含GCV+归原+终期）10%–50%至价值锁定户口，不可撤销（无解锁功能）。",
+    "after": "第5周年起每次10%–50%，年度累计≤50%。触发自动部分退保，名义金额等下降，批核后不可改。锁定户口利率非保证。册子另列保费假期限制。〔SB06 SP10〕"
+  },
+  {
+    "product_id": "SLHK_SJG3",
+    "path": "features.value_lock_in.evidence_ids",
+    "before": null,
+    "after": [
+      "SB06",
+      "SP10"
+    ]
+  },
+  {
+    "product_id": "SLHK_SJG3",
+    "path": "key_risks_and_limits",
+    "before": [
+      "归原红利在公布前仍属非保证，实际派发取决于投资表现与平滑机制；仅在公布后转为保证。",
+      "无红利解锁功能；价值锁定一经批核不可撤销，且会按比例扣减基本名义金额与未来红利。",
+      "保单货币仅限4种（USD/HKD/RMB/AUD），少于友邦的9种货币；保单分拆与货币转换须满第3周年。",
+      "引用勿混用：印刷第30页另有较宽的「资产组合」范围（固定收入资产 25%–80%、非固定收入资产 20%–75%），与「长期目标资产配置」（25%–40%／45%–65%／5%–25%）表头不同，出方案须保留表头区分。"
+    ],
+    "after": [
+      "归原红利在公布前仍属非保证，实际派发取决于投资表现与平滑机制；仅在公布后转为保证。",
+      "无红利解锁功能；价值锁定一经批核不可撤销，且会按比例扣减基本名义金额与未来红利。",
+      "册子列四种保单货币。5年缴存档条款对分拆与转换同时列第3周年或以后、周年日前30日内及年度次数。2年缴的办理要求另核。",
+      "引用勿混用：印刷第30页另有较宽的「资产组合」范围（固定收入资产 25%–80%、非固定收入资产 20%–75%），与「长期目标资产配置」（25%–40%／45%–65%／5%–25%）表头不同，出方案须保留表头区分。"
+    ]
+  },
+  {
+    "product_id": "SLHK_SJG3",
+    "path": "narrative_scenarios.0.boundary",
+    "before": "红利非保证；价值锁定按非保证利率",
+    "after": "归原分派后面值和现价保证。终期红利及价值锁定户口利率可变。"
+  },
+  {
+    "product_id": "SLHK_SJG3",
+    "path": "narrative_scenarios.1.boundary",
+    "before": "A07 属行政安排；入息按当时费率",
+    "after": "第19条列转入机制。册子注11另列行政安排，入息看届时费率。"
+  },
+  {
+    "product_id": "SLHK_SJG3",
+    "path": "narrative_scenarios.4.boundary",
+    "before": "仅 <18 岁投保；金额档须回看原表 p9",
+    "after": "签发未满18岁，最迟相关日起一年后及25岁相关周年日前，180日交证，同人跨单最多两次、类别须不同。"
+  },
+  {
+    "product_id": "SLHK_SJG3",
+    "path": "narrative_scenarios.5.boundary",
+    "before": "个人 1000%／联合 500%；有终身限额",
+    "after": "册子列18–65岁。个人首次1,000%、曾赔另列500%，联合每位500%；同人累计上限及六个月通知证明另核。"
+  },
+  {
+    "product_id": "SLHK_SJG3",
+    "path": "narrative_scenarios.6.boundary",
+    "before": "转换后保证现价可增可减；人民币非自由兑换",
+    "after": "第3周年或以后，周年日前30日内每年一次，保费假期内不可用。"
+  },
+  {
+    "product_id": "SLHK_SJG3",
+    "path": "narrative_scenarios.8.boundary",
+    "before": "银禧奖赏按名义金额分档，须核实门槛",
+    "after": "年满80岁且签发、复效、改范围、换人、延续中最迟日起满十年。签发名义金额定档，同人跨单一次。"
+  },
+  {
+    "product_id": "SLHK_SJG3",
+    "path": "product_attributes.L1_supplement.page_map",
+    "before": "印刷页 ≈ PDF 页 + 1",
+    "after": "PDF 2、3 分别跨印刷1–2、3–4，PDF 4–31 对应印刷5–32。封面与末三页按版面定位。"
+  },
+  {
+    "product_id": "SLHK_SJG3",
+    "path": "product_attributes.L1_supplement.value_structure",
+    "before": "三段式：保证现金价值（增至第120个保单年度）＋归原红利＋终期红利（后二者非保证）",
+    "after": "保证现金价值、分派后面值和现价保证的归原红利、可变终期红利。另核价值锁定余额及欠款。"
+  },
+  {
+    "product_id": "SLHK_SJG3",
+    "path": "product_attributes.attributes.0.evidence_ids",
+    "before": null,
+    "after": [
+      "SB05",
+      "SP06",
+      "SP07"
+    ]
+  },
+  {
+    "product_id": "SLHK_SJG3",
+    "path": "product_attributes.attributes.0.source",
+    "before": "p5",
+    "after": "SB05 SP06 SP07"
+  },
+  {
+    "product_id": "SLHK_SJG3",
+    "path": "product_attributes.attributes.0.trigger_or_limit",
+    "before": "归原红利公布后现金价值＝面值",
+    "after": "分派后累积归原面值及现价保证；终期红利可增减。退保看现价，身故比较用面值。"
+  },
+  {
+    "product_id": "SLHK_SJG3",
+    "path": "product_attributes.attributes.1.evidence_ids",
+    "before": null,
+    "after": [
+      "SB06",
+      "SP10"
+    ]
+  },
+  {
+    "product_id": "SLHK_SJG3",
+    "path": "product_attributes.attributes.1.source",
+    "before": "p6",
+    "after": "SB06 SP10"
+  },
+  {
+    "product_id": "SLHK_SJG3",
+    "path": "product_attributes.attributes.1.trigger_or_limit",
+    "before": "第 5 周年起；每次 10%–50%，年度累计 50%",
+    "after": "第5周年起每次10%–50%、年度累计≤50%，自动部分退保；锁定利率非保证。"
+  },
+  {
+    "product_id": "SLHK_SJG3",
+    "path": "product_attributes.attributes.2.evidence_ids",
+    "before": null,
+    "after": [
+      "SB07",
+      "SP09",
+      "SP10"
+    ]
+  },
+  {
+    "product_id": "SLHK_SJG3",
+    "path": "product_attributes.attributes.2.source",
+    "before": "p7",
+    "after": "SB07 SP09 SP10"
+  },
+  {
+    "product_id": "SLHK_SJG3",
+    "path": "product_attributes.attributes.2.trigger_or_limit",
+    "before": "第 3 周年起，每年 1 次",
+    "after": "第3周年或以后，周年日前30日内每年一次，保费假期内不可用。"
+  },
+  {
+    "product_id": "SLHK_SJG3",
+    "path": "product_attributes.attributes.3.evidence_ids",
+    "before": null,
+    "after": [
+      "SB08"
+    ]
+  },
+  {
+    "product_id": "SLHK_SJG3",
+    "path": "product_attributes.attributes.3.source",
+    "before": "p8",
+    "after": "SB08"
+  },
+  {
+    "product_id": "SLHK_SJG3",
+    "path": "product_attributes.attributes.3.trigger_or_limit",
+    "before": "每年豁免 1 次汇款银行费用",
+    "after": "第三方服务每年豁免一次相关汇款银行费用；汇兑及指定收款人另有条件。"
+  },
+  {
+    "product_id": "SLHK_SJG3",
+    "path": "product_attributes.attributes.4.evidence_ids",
+    "before": null,
+    "after": [
+      "SB08",
+      "SP09"
+    ]
+  },
+  {
+    "product_id": "SLHK_SJG3",
+    "path": "product_attributes.attributes.4.source",
+    "before": "p8",
+    "after": "SB08 SP09"
+  },
+  {
+    "product_id": "SLHK_SJG3",
+    "path": "product_attributes.attributes.4.trigger_or_limit",
+    "before": "第 3 周年起，每年 1 次；分拆保单不设冷静期",
+    "after": "第3周年或以后，周年日前30日内每年一次，原单终止，分拆单无冷静期。"
+  },
+  {
+    "product_id": "SLHK_SJG3",
+    "path": "product_attributes.attributes.5.evidence_ids",
+    "before": null,
+    "after": [
+      "SB09",
+      "SP27"
+    ]
+  },
+  {
+    "product_id": "SLHK_SJG3",
+    "path": "product_attributes.attributes.5.source",
+    "before": "p9",
+    "after": "SB09 SP27"
+  },
+  {
+    "product_id": "SLHK_SJG3",
+    "path": "product_attributes.attributes.5.trigger_or_limit",
+    "before": "<18 岁投保、25 岁前、最多 2 次",
+    "after": "签发未满18岁，最迟相关日起一年后及25岁相关周年日前，180日交证，同人跨单最多两次、类别须不同。"
+  },
+  {
+    "product_id": "SLHK_SJG3",
+    "path": "product_attributes.attributes.6.admin_arrangement_note",
+    "before": "是（注 11）",
+    "after": "一般第19条列转入与扣减，基本计划价值转入自第10周年；册注11另列入息安排的行政性质和费率条件。"
+  },
+  {
+    "product_id": "SLHK_SJG3",
+    "path": "product_attributes.attributes.6.evidence_ids",
+    "before": null,
+    "after": [
+      "SB11",
+      "SB12",
+      "SP11"
+    ]
+  },
+  {
+    "product_id": "SLHK_SJG3",
+    "path": "product_attributes.attributes.6.source",
+    "before": "p11–12",
+    "after": "SB11 SB12 SP11"
+  },
+  {
+    "product_id": "SLHK_SJG3",
+    "path": "product_attributes.attributes.6.trigger_or_limit",
+    "before": "第 10 周年起，可无限次",
+    "after": "一般第19条列转入与扣减，基本计划价值转入自第10周年；册注11另列入息安排的行政性质和费率条件。"
+  },
+  {
+    "product_id": "SLHK_SJG3",
+    "path": "product_attributes.attributes.7.evidence_ids",
+    "before": null,
+    "after": [
+      "SB13",
+      "SP26"
+    ]
+  },
+  {
+    "product_id": "SLHK_SJG3",
+    "path": "product_attributes.attributes.7.source",
+    "before": "p13",
+    "after": "SB13 SP26"
+  },
+  {
+    "product_id": "SLHK_SJG3",
+    "path": "product_attributes.attributes.7.trigger_or_limit",
+    "before": "80 岁＋满 10 年，最高 6,688 美元，1 次",
+    "after": "年满80岁且签发、复效、改范围、换人、延续中最迟日起满十年。签发名义金额定档，同人跨单一次。"
+  },
+  {
+    "product_id": "SLHK_SJG3",
+    "path": "product_attributes.attributes.8.admin_arrangement_note",
+    "before": "部分（方案 1 注 23）",
+    "after": "分开判断行政转让安排与合同守护保障；主权人精神上无行为能力或七项指定疾病。"
+  },
+  {
+    "product_id": "SLHK_SJG3",
+    "path": "product_attributes.attributes.8.evidence_ids",
+    "before": null,
+    "after": [
+      "SB14",
+      "SB15",
+      "SP23",
+      "SP24",
+      "SP25"
+    ]
+  },
+  {
+    "product_id": "SLHK_SJG3",
+    "path": "product_attributes.attributes.8.source",
+    "before": "p14–15",
+    "after": "SB14 SB15 SP23 SP24 SP25"
+  },
+  {
+    "product_id": "SLHK_SJG3",
+    "path": "product_attributes.attributes.8.trigger_or_limit",
+    "before": "7 项指定疾病＋精神上无行为能力；两方案",
+    "after": "分开判断行政转让安排与合同守护保障；主权人精神上无行为能力或七项指定疾病。"
+  },
+  {
+    "product_id": "SLHK_SJG3",
+    "path": "product_attributes.attributes.9.evidence_ids",
+    "before": null,
+    "after": [
+      "SB15",
+      "SB16",
+      "SP23",
+      "SP24"
+    ]
+  },
+  {
+    "product_id": "SLHK_SJG3",
+    "path": "product_attributes.attributes.9.source",
+    "before": "p16",
+    "after": "SB15 SB16 SP23 SP24"
+  },
+  {
+    "product_id": "SLHK_SJG3",
+    "path": "product_attributes.attributes.9.trigger_or_limit",
+    "before": "可指定院舍／护理安老院／机构",
+    "after": "领取人须符资格及批准，按顺位最多三名，仅付一位；核对机构证明与索偿时限。"
+  },
+  {
+    "product_id": "SLHK_SJG3",
+    "path": "product_attributes.attributes.10.evidence_ids",
+    "before": null,
+    "after": [
+      "SB17",
+      "SP02",
+      "SP03",
+      "SP22",
+      "SP23"
+    ]
+  },
+  {
+    "product_id": "SLHK_SJG3",
+    "path": "product_attributes.attributes.10.source",
+    "before": "p17",
+    "after": "SB17 SP02 SP03 SP22 SP23"
+  },
+  {
+    "product_id": "SLHK_SJG3",
+    "path": "product_attributes.attributes.10.trigger_or_limit",
+    "before": "意外致不能独立生活；个人 1000%／联合 500%",
+    "after": "册子列18–65岁。个人首次1,000%、曾赔另列500%，联合每位500%；同人累计上限及六个月通知证明另核。"
+  },
+  {
+    "product_id": "SLHK_SJG3",
+    "path": "product_attributes.attributes.11.evidence_ids",
+    "before": null,
+    "after": [
+      "SB18",
+      "SB19",
+      "SP13",
+      "SP19",
+      "SP20",
+      "SP21"
+    ]
+  },
+  {
+    "product_id": "SLHK_SJG3",
+    "path": "product_attributes.attributes.11.source",
+    "before": "p18–19",
+    "after": "SB18 SB19 SP13 SP19 SP20 SP21"
+  },
+  {
+    "product_id": "SLHK_SJG3",
+    "path": "product_attributes.attributes.11.trigger_or_limit",
+    "before": "**仅 5 年缴**；假期最多 2 年；豁免上限 20 万美元",
+    "after": "仅5年缴。假期无贷款，最多两年。豁免另核身份、等待、互斥及合计限额。"
+  },
+  {
+    "product_id": "SLHK_SJG3",
+    "path": "product_attributes.attributes.12.evidence_ids",
+    "before": null,
+    "after": [
+      "SB21",
+      "SP08"
+    ]
+  },
+  {
+    "product_id": "SLHK_SJG3",
+    "path": "product_attributes.attributes.12.source",
+    "before": "p21",
+    "after": "SB21 SP08"
+  },
+  {
+    "product_id": "SLHK_SJG3",
+    "path": "product_attributes.attributes.12.trigger_or_limit",
+    "before": "个人⇄联合，不设次数限制",
+    "after": "个人与联合互换不设次数限制，须满足在生、核保、同意及审批要求。"
+  },
+  {
+    "product_id": "SLHK_SJG3",
+    "path": "product_attributes.attributes.13.evidence_ids",
+    "before": null,
+    "after": [
+      "SB21",
+      "SP08",
+      "SP09"
+    ]
+  },
+  {
+    "product_id": "SLHK_SJG3",
+    "path": "product_attributes.attributes.13.source",
+    "before": "p21",
+    "after": "SB21 SP08 SP09"
+  },
+  {
+    "product_id": "SLHK_SJG3",
+    "path": "product_attributes.attributes.13.trigger_or_limit",
+    "before": "第 1 周年后，不设次数限制",
+    "after": "第1周年后可多次申请，须满足年龄、可保利益及书面同意等。"
+  },
+  {
+    "product_id": "SLHK_SJG3",
+    "path": "product_attributes.attributes.14.evidence_ids",
+    "before": null,
+    "after": [
+      "SB22"
+    ]
+  },
+  {
+    "product_id": "SLHK_SJG3",
+    "path": "product_attributes.attributes.14.source",
+    "before": "p22",
+    "after": "SB22"
+  },
+  {
+    "product_id": "SLHK_SJG3",
+    "path": "product_attributes.attributes.14.trigger_or_limit",
+    "before": "代持至指定年龄／日期／事件",
+    "after": "行政安排，按指定年龄、日期或事件办理暂托和接任，核对表格。"
+  },
+  {
+    "product_id": "SLHK_SJG3",
+    "path": "product_attributes.attributes.15.evidence_ids",
+    "before": null,
+    "after": [
+      "SB23",
+      "SP17",
+      "SP18"
+    ]
+  },
+  {
+    "product_id": "SLHK_SJG3",
+    "path": "product_attributes.attributes.15.source",
+    "before": "p23",
+    "after": "SB23 SP17 SP18"
+  },
+  {
+    "product_id": "SLHK_SJG3",
+    "path": "product_attributes.attributes.15.trigger_or_limit",
+    "before": "延续／灵活／一笔过，可混合搭配",
+    "after": "分受益人及份额选延续、灵活或一笔过，可组合。"
+  },
+  {
+    "product_id": "SLHK_SJG3",
+    "path": "product_attributes.attributes.16.evidence_ids",
+    "before": null,
+    "after": [
+      "SB24",
+      "SP17",
+      "SP18"
+    ]
+  },
+  {
+    "product_id": "SLHK_SJG3",
+    "path": "product_attributes.attributes.16.source",
+    "before": "p24",
+    "after": "SB24 SP17 SP18"
+  },
+  {
+    "product_id": "SLHK_SJG3",
+    "path": "product_attributes.attributes.16.trigger_or_limit",
+    "before": "身故→新保单，受益人接任；**不支付身故赔偿**",
+    "after": "预设延续须符合条件，延续份额转新单，须核对例外及未能延续的处理。"
+  },
+  {
+    "product_id": "SLHK_SJG3",
+    "path": "product_attributes.attributes.17.evidence_ids",
+    "before": null,
+    "after": [
+      "SB24",
+      "SP20"
+    ]
+  },
+  {
+    "product_id": "SLHK_SJG3",
+    "path": "product_attributes.attributes.17.source",
+    "before": "p24",
+    "after": "SB24 SP20"
+  },
+  {
+    "product_id": "SLHK_SJG3",
+    "path": "product_attributes.attributes.17.trigger_or_limit",
+    "before": "延续生效 5 年后；首年保费 3%／1.5%",
+    "after": "延续生效五年后新单仍有效，首年年度化保费乘两项份额和缴期比例，每份新单一次。"
+  },
+  {
+    "product_id": "SLHK_SJG3",
+    "path": "product_attributes.attributes.18.evidence_ids",
+    "before": null,
+    "after": [
+      "SB24"
+    ]
+  },
+  {
+    "product_id": "SLHK_SJG3",
+    "path": "product_attributes.attributes.18.source",
+    "before": "p24",
+    "after": "SB24"
+  },
+  {
+    "product_id": "SLHK_SJG3",
+    "path": "product_attributes.attributes.18.trigger_or_limit",
+    "before": "受益人达指定条件前由受托人暂持",
+    "after": "受托人按预设条件暂持，管理权有限，须核对单张及指定表格。"
+  },
+  {
+    "product_id": "SLHK_SJG3",
+    "path": "product_attributes.attributes.19.evidence_ids",
+    "before": null,
+    "after": [
+      "SB25",
+      "SP19"
+    ]
+  },
+  {
+    "product_id": "SLHK_SJG3",
+    "path": "product_attributes.attributes.19.source",
+    "before": "p25",
+    "after": "SB25 SP19"
+  },
+  {
+    "product_id": "SLHK_SJG3",
+    "path": "product_attributes.attributes.19.trigger_or_limit",
+    "before": "**仅 5 年缴**；受益人 <18 岁；上限 20 万美元",
+    "after": "5年缴，新受保人延续生效时未满18岁，另核原主权人年龄、身故原因及等待期，90日内通知举证。"
+  },
+  {
+    "product_id": "SLHK_SJG3",
+    "path": "product_attributes.attributes.20.evidence_ids",
+    "before": null,
+    "after": [
+      "SB26"
+    ]
+  },
+  {
+    "product_id": "SLHK_SJG3",
+    "path": "product_attributes.attributes.20.source",
+    "before": "p26",
+    "after": "SB26"
+  },
+  {
+    "product_id": "SLHK_SJG3",
+    "path": "product_attributes.attributes.20.trigger_or_limit",
+    "before": "身故赔偿转为终身年金收入",
+    "after": "主权人须预设，受益人申领时不能临时选择，行政安排须核准。"
+  },
+  {
+    "product_id": "SLHK_SJG3",
+    "path": "sources.policy_doc.scope",
+    "before": null,
+    "after": "存档名标识5年缴。无单独2年缴合同或已签个单批注。"
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "aliases",
+    "before": [
+      "WF",
+      "AIA_WF",
+      "友邦",
+      "财富盈活",
+      "財富盈活儲蓄保險計劃",
+      "Wealth Flexi Savings Insurance Plan"
+    ],
+    "after": [
+      "WF",
+      "AIA_WF",
+      "友邦",
+      "财富盈活",
+      "財富盈活儲蓄保險計劃",
+      "Wealth Flexi Savings Insurance Plan",
+      "友邦财富盈活"
+    ]
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "basic_specs.currency_scope",
+    "before": null,
+    "after": {
+      "initial_brochure": {
+        "HK": [
+          "USD",
+          "HKD"
+        ],
+        "MO": [
+          "USD",
+          "HKD",
+          "MOP"
+        ]
+      },
+      "conversion_listed": {
+        "HK": [
+          "USD",
+          "HKD",
+          "RMB",
+          "AUD",
+          "CAD",
+          "GBP",
+          "EUR",
+          "SGD"
+        ],
+        "MO": [
+          "USD",
+          "HKD",
+          "RMB",
+          "AUD",
+          "CAD",
+          "GBP",
+          "EUR",
+          "SGD",
+          "MOP"
+        ]
+      },
+      "condition": "转换排除当前币种，核对申请日供应及缮发地。AB13 / AP16"
+    }
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "basic_specs.min_annual_premium.5年",
+    "before": "100,000美元 / 750,000港元",
+    "after": "100,000美元 / 750,000港元 / 750,000澳门币（仅澳门缮发）"
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "basic_specs.min_annual_premium.一次性",
+    "before": "1,000,000美元 / 7,500,000港元",
+    "after": "1,000,000美元 / 7,500,000港元 / 7,500,000澳门币（仅澳门缮发）"
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "basic_specs.premium_modes",
+    "before": null,
+    "after": {
+      "一次性": [
+        "整付"
+      ],
+      "5年": [
+        "年缴",
+        "半年缴",
+        "季缴",
+        "月缴"
+      ]
+    }
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "dividend_and_clauses.loan_excess_risk_clause.ref",
+    "before": "产品小册子（PTA001419.0626）印刷第38页／PDF第20页 主要产品风险第11条；印刷第41页／PDF第22页 资料概要 主要产品风险第7条",
+    "after": "产品册 PTA001419.0626 印刷第42页／PDF第22页 资料概要风险7。另见印刷38页风险11，末句措辞有别。"
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "evidence_index",
+    "before": null,
+    "after": {
+      "version": "1.0",
+      "documents": {
+        "AB": {
+          "doc_id": "AB",
+          "document": "友邦产品简介",
+          "code": "PTA001419.0626",
+          "source": "OB_产品PDF_外部存档/友邦/友邦_财富盈活_产品小册子_20260608.pdf",
+          "sha256": "de998a30dcc065d0f806305a4a4c0f0564eb263282d7a3d3810a4afa11bba401",
+          "pdf_pages": 23
+        },
+        "AP": {
+          "doc_id": "AP",
+          "document": "友邦基本保单",
+          "code": "06012026 DCIT",
+          "source": "OB_产品PDF_外部存档/友邦/友邦_财富盈活_保单条款(基本保单)_20260528.pdf",
+          "sha256": "426f5b1585204ae14f1357b8195b086d263f07ae6e0c4b29a9e594c9bfecb54b",
+          "pdf_pages": 41
+        },
+        "AF": {
+          "doc_id": "AF",
+          "document": "未来心愿安排批注",
+          "code": "06012026 THNG",
+          "source": "OB_产品PDF_外部存档/友邦/友邦_财富盈活_保单条款(批注-未来心愿安排)_20260528.pdf",
+          "sha256": "59a08faa10f5dc6b4b4936e34ccd5d0f5aa0100b7dff347dca9c2bdc08280a1c",
+          "pdf_pages": 19
+        },
+        "AC": {
+          "doc_id": "AC",
+          "document": "儿童赔偿批注",
+          "code": "06012021 BDCL",
+          "source": "OB_产品PDF_外部存档/友邦/友邦_财富盈活_保单条款(批注-儿童赔偿)_20260528.pdf",
+          "sha256": "ee3350882cca966e8cca92c02c8f4020c921bb938727fb87e29abef45e0f0bd3",
+          "pdf_pages": 1
+        },
+        "AR": {
+          "doc_id": "AR",
+          "document": "中华人民共和国批注",
+          "code": "10012023 BBCI",
+          "source": "OB_产品PDF_外部存档/友邦/友邦_财富盈活_保单条款(批注-中华人民共和国)_20250620.pdf",
+          "sha256": "d610dbf6728b0e370e4e90e500175592604fbe7e459a8ccb248f1f80fe2bfbe8",
+          "pdf_pages": 1
+        }
+      },
+      "page_ids": "文件代号 + 两位PDF序号，从01开始",
+      "review_note": "[[友邦_财富盈活_三份批注适用表]] 汇集 THNG、BDCL、BBCI。换币窗口为周年日后30日内。资料概要风险第7项在印刷第42页。",
+      "guide": "友邦_财富盈活_复核版"
+    }
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "features.change_insured.detail",
+    "before": "第1周年日起不限次数更改受保人（新受保人15日–60岁）+ 第二受保人 + 第二持有人 + 增值服务「未来心愿安排」「保单暂管人安排」（条款第18–20、32页）。",
+    "after": "第1周年起更改受保人，申请年龄15日至60岁，须可保性与可保利益证明。第二受保人接任另须身故后一年内获批。未来心愿安排生效时取代原四类指定，按批注和获批表核查。〔AB03 AP18 AP19 AP20 AP32 AF01 AF02〕"
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "features.change_insured.evidence_ids",
+    "before": null,
+    "after": [
+      "AB03",
+      "AP18",
+      "AP19",
+      "AP20",
+      "AP32",
+      "AF01",
+      "AF02"
+    ]
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "features.currency_conversion.application_window",
+    "before": null,
+    "after": {
+      "anchor": "policy_anniversary",
+      "direction": "after",
+      "days": 30,
+      "contract_scope": "基本保单，另查批注"
+    }
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "features.currency_conversion.count_scope",
+    "before": null,
+    "after": "所有市场合计清单，须按basic_specs.currency_scope过滤。"
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "features.currency_conversion.detail",
+    "before": "第2个保单周年日起每年1次，支持多达9种货币（USD/HKD/RMB/AUD/CAD/GBP/EUR/SGD/MOP）；转换至最新计划后条款/价值可能调整。",
+    "after": "第2周年起，周年日后30日内每年一次。香港列八币，澳门另有澳门币，排除原币并核当期供应。提交不可撤改，批准前缴清应付保费及欠款，转换至最新计划。适用BBCI时澳门换币另核亲递。〔AB13 AP16 AR01〕"
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "features.currency_conversion.evidence_ids",
+    "before": null,
+    "after": [
+      "AB13",
+      "AP16",
+      "AR01"
+    ]
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "features.currency_conversion.frequency",
+    "before": null,
+    "after": "每年一次"
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "features.education_award.detail",
+    "before": "卓越成绩奖：25岁前限领1次，含HKDSE/托福/雅思/SAT/IB（680美元）及全球前10大学录取（2,800美元；不含内地高考，条款第25页）。",
+    "after": "首周年起或换人后满一年，25岁后紧接周年日前取得，180日内交证。同一受保人的财富盈活只可一次，分拆单不适用。HKDSE合资格每科280美元，四项考试680美元，合资格前十大学录取2,800美元。〔AB11 AP25〕"
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "features.education_award.evidence_ids",
+    "before": null,
+    "after": [
+      "AB11",
+      "AP25"
+    ]
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "features.incapacity_protection.detail",
+    "before": "市场首创「健康障碍选项」：可同时指定最多2位家庭成员分别接收款项与转移拥有权（总和100%），覆盖永久精神无行为能力、植物人及昏迷（条款第21–24页；须持有人与受保人为同一人）。",
+    "after": "基本保单下付款指定自第3周年，转移拥有权或并用取第3周年与付清日较后者。并用比例合计100%，核持有人兼受保人及第二持有人。适用THNG时按事件及份额重查。〔AP21 AP22 AP23 AP24 AF15 AF16 AF17 AF18 AF19〕"
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "features.incapacity_protection.evidence_ids",
+    "before": null,
+    "after": [
+      "AP21",
+      "AP22",
+      "AP23",
+      "AP24",
+      "AF15",
+      "AF16",
+      "AF17",
+      "AF18",
+      "AF19"
+    ]
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "features.legacy_continuation.detail",
+    "before": "身故赔偿分期办法 + 市场首创「受益人灵活选项」（达指定年龄或患5种指定重疾可自主变更领取方式）+ 第二受保人无缝延续（条款第14–15、19页）。",
+    "after": "先核第二受保人能否接任，再看受益人支付选择、年龄及疾病。区分选择支付办法和首笔处理时的余额。若附未来心愿安排，按生效指示逐份额判断延续与赔偿。〔AB16 AB17 AP14 AP15 AP19 AF06 AF10 AF11〕"
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "features.legacy_continuation.evidence_ids",
+    "before": null,
+    "after": [
+      "AB16",
+      "AB17",
+      "AP14",
+      "AP15",
+      "AP19",
+      "AF06",
+      "AF10",
+      "AF11"
+    ]
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "features.policy_split.detail",
+    "before": "缴清后或第1周年日后（以较后者为准）每日可申请1次，灵活分拆多份保单。",
+    "after": "付清与第1周年取较后者，之后每日一次。双方达最低额，无逾期保费、欠款及在办索偿。提交不可撤改。分拆单不带附约及成绩奖，健康障碍与灵活提取指示撤销。另核THNG是否有效。〔AB16 AP17 AF02〕"
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "features.policy_split.evidence_ids",
+    "before": null,
+    "after": [
+      "AB16",
+      "AP17",
+      "AF02"
+    ]
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "features.policy_split.frequency",
+    "before": null,
+    "after": "每日一次"
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "features.policy_split.start_rule",
+    "before": null,
+    "after": "付清日与第1周年较后者之后"
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "features.premium_holiday_waiver.detail",
+    "before": "5年缴专享「延缴保费惠益」：遇失业/结婚/离婚/生育/买房/住院180日等9类事件，宽限期由31日延至最多365日（免息，限1次，条款第26–27页）；无内置免费保费豁免。",
+    "after": "5年缴九类事件可申请一次延缴。31日宽限最多延至365日，可提前终止，期满前清缴才免息。期间暂停公布保证现价、复归红利及终期分红。若附THNG须核自动撤销。〔AB19 AP26 AP27 AP29 AF02〕"
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "features.premium_holiday_waiver.evidence_ids",
+    "before": null,
+    "after": [
+      "AB19",
+      "AP26",
+      "AP27",
+      "AP29",
+      "AF02"
+    ]
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "features.retirement_income.detail",
+    "before": "第5周年/付清后支持「灵活提取选项」定期定向付款予指定收款人；首年意外身故额外赔付40万美元 + 85岁前末期疾病预支（条款第6、11–12页）。",
+    "after": "灵活提取取第5周年与付清日较后者，须无欠款。意外身故从缮发或保单日期较后起一年内，同人同计划合计上限按币种（美元40万）。末期疾病利益受证明和85岁相关周年日等限制。〔AP06 AP11 AP12 AP13 AP28〕"
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "features.retirement_income.evidence_ids",
+    "before": null,
+    "after": [
+      "AP06",
+      "AP11",
+      "AP12",
+      "AP13",
+      "AP28"
+    ]
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "features.value_lock_in.detail",
+    "before": "双轨锁定+市场首创红利解锁：第6周年起可用「价值保障选项」转出至保障户口；第15周年起可用「红利锁定」10%–70%，且1年后支持10%–100%「红利解锁」重投分红（条款第7–10页）。",
+    "after": "第6周年起的价值保障转入不可逆。第15周年起两类红利现价等比例锁定10%–70%，锁定满一年后可解锁10%–100%转回非保证利益。锁定与解锁各按周年日起30日内、每年一次，比例可调。〔AB14 AP07 AP08 AP09 AP10〕"
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "features.value_lock_in.dividend_lock_start_year",
+    "before": null,
+    "after": 15
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "features.value_lock_in.evidence_ids",
+    "before": null,
+    "after": [
+      "AB14",
+      "AP07",
+      "AP08",
+      "AP09",
+      "AP10"
+    ]
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "features.value_lock_in.scope_note",
+    "before": null,
+    "after": "旧字段start_year指价值保障，解锁仅适用于红利锁定。"
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "features.value_lock_in.unlock_wait_years",
+    "before": null,
+    "after": 1
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "features.value_lock_in.value_protection_start_year",
+    "before": null,
+    "after": 6
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "key_risks_and_limits",
+    "before": [
+      "复归红利仅面值永久附加，其退保现金价值仍为非保证且由公司酌情厘定；小册子第38页明示可能触发「保单贷款超额风险（须1个月内偿还否则终止）」。",
+      "5年缴最低年缴门槛高达 100,000 美元（高于永明的 3,000 美元），定位偏高净值大单。",
+      "「未来心愿安排」「保单暂管人安排」属行政增值服务而非保单合同条款，公司保留随时取消或更改权利。",
+      "口径差异：条款（06012026 DCIT）第30页第五节规定贷款超额「即時終止」，全文「一個月」出现0次；「一個月內償還」仅见于产品小册子／资料概要的风险披露，两者不可混同或相互外推。"
+    ],
+    "after": [
+      "复归红利仅面值永久附加，其退保现金价值仍为非保证且由公司酌情厘定；小册子第38页明示可能触发「保单贷款超额风险（须1个月内偿还否则终止）」。",
+      "5年缴的最低年缴保费为100,000美元、750,000港元或750,000澳门币（仅澳门缮发）。核对缮发地与投保币种。",
+      "册子列未来心愿安排为有资格限制的增值服务。如已附生效 THNG，按批注及获批申请表处理冲突和指定。暂管安排另按服务规则。",
+      "贷款超额时基本保单第30–31页写即时终止，册子印刷38、42页另列一个月还款披露，个案须查适用文件。"
+    ]
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "narrative_scenarios.2.boundary",
+    "before": "A08 各限 1 次、百分比总和 100%；须持有人兼受保人；公司保留更改行政规则权",
+    "after": "基本条款分别指定付款人选与拥有权接收人，并用才须合计100%；转移有付清限制，适用批注时另查。"
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "narrative_scenarios.4.boundary",
+    "before": "25 岁前、终身 1 次；分拆保单不获发；已行使 A08 后不再提供",
+    "after": "第一周年起或换人后满一年，至25岁后紧接周年日前，180日内交证。HKDSE每合资格科280美元，其他档680或2,800美元。 分拆单无此奖，另核健康障碍给付后资格。"
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "narrative_scenarios.5.boundary",
+    "before": "仅首 12 个月；8 类不保事项；末期疾病有 90 日等候期与 85 岁终止",
+    "after": "意外身故查基本保单第11、37页及定义除外。末期疾病核双重证明、症状起点和85岁相关周年日。"
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "narrative_scenarios.6.boundary",
+    "before": "**转换成「最新计划」，产品特点可能显著差别，价值可增可减**；最坏情况选项或只能行使 1 次；MOP 只适用澳门缮发",
+    "after": "第2周年起周年日后30日内，每年限一次。香港列八币，澳门加澳门币，排除原币。适用BBCI另核亲递。"
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "narrative_scenarios.9.boundary",
+    "before": "**A01／A02／A03 属「增值服務，並非產品特點」，不在保单契约下提供，公司有绝对酌情权随时取消**；A10 余额 <50,000 USD 仅一笔过",
+    "after": "册子列未来心愿安排为有资格限制的增值服务。如已附生效 THNG，按批注及获批申请表处理冲突和指定。暂管安排另按服务规则。 受益人选择及首笔处理须分开核对，恰为50,000美元的选择档待核。"
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "product_attributes.L1_supplement.adaptation_note",
+    "before": "23 PDF 页／42 印刷页；21 页繁体自定义字体须版面内核；封面封底 2 页 needs_ocr",
+    "after": "封面由图像补录，封底为电子版入口。跨页图例与符号按版面核对。"
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "product_attributes.L1_supplement.page_map",
+    "before": "印刷页 = 2×PDF页−3 ～ 2×PDF页−2（1 PDF 页含 2 印刷页）",
+    "after": "仅PDF第2–22页适用双页公式，印刷页为2×PDF页−3至2×PDF页−2。第1、23页为封面和封底。"
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "product_attributes.attributes.0.admin_arrangement_note",
+    "before": "增值服务·非产品特点",
+    "after": "册子增值服务限符合条件的香港保单。核对THNG是否生效、获批申请表、事件和撤销条件。"
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "product_attributes.attributes.0.evidence_ids",
+    "before": null,
+    "after": [
+      "AB03",
+      "AB04",
+      "AF01",
+      "AF02",
+      "AF05"
+    ]
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "product_attributes.attributes.0.source",
+    "before": "p3–4",
+    "after": "AB03 AB04 AF01 AF02 AF05"
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "product_attributes.attributes.0.trigger_or_limit",
+    "before": "预先订立指示，关键人生时刻生效",
+    "after": "册子增值服务限符合条件的香港保单。核对THNG是否生效、获批申请表、事件和撤销条件。"
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "product_attributes.attributes.1.evidence_ids",
+    "before": null,
+    "after": [
+      "AB03",
+      "AB05"
+    ]
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "product_attributes.attributes.1.source",
+    "before": "p5",
+    "after": "AB03 AB05"
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "product_attributes.attributes.1.trigger_or_limit",
+    "before": "指定暂管人＋第二持有人代持至指定日期／年龄",
+    "after": "限合资格香港缮发保单，排除公司投保；与未来心愿安排的指定及行使有互斥限制。"
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "product_attributes.attributes.2.evidence_ids",
+    "before": null,
+    "after": [
+      "AB03",
+      "AB05"
+    ]
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "product_attributes.attributes.2.source",
+    "before": "p5",
+    "after": "AB03 AB05"
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "product_attributes.attributes.2.trigger_or_limit",
+    "before": "仅适用于保单暂管人安排；分拆＋指定新持有人",
+    "after": "仅在暂管服务下使用，涉及分拆及按指定条件接任，须核对服务条款。"
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "product_attributes.attributes.3.evidence_ids",
+    "before": null,
+    "after": [
+      "AB05",
+      "AP32",
+      "AP33",
+      "AF05",
+      "AF13"
+    ]
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "product_attributes.attributes.3.source",
+    "before": "p5/p15",
+    "after": "AB05 AP32 AP33 AF05 AF13"
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "product_attributes.attributes.3.trigger_or_limit",
+    "before": "≥18 岁，无限次指定／更改；身故后经批准备案接任",
+    "after": "第二持有人须按批准记录接任，适用THNG时另核触发事件及先后顺位。"
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "product_attributes.attributes.4.evidence_ids",
+    "before": null,
+    "after": [
+      "AB05",
+      "AP18"
+    ]
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "product_attributes.attributes.4.source",
+    "before": "p5/p15",
+    "after": "AB05 AP18"
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "product_attributes.attributes.4.trigger_or_limit",
+    "before": "第 1 周年后起无限次；新受保人 15 日–60 岁",
+    "after": "第1周年起，申请日15日至60岁；须在生、可保及核准，留意重新起算的期间。"
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "product_attributes.attributes.5.evidence_ids",
+    "before": null,
+    "after": [
+      "AB05",
+      "AP19",
+      "AP20",
+      "AF06",
+      "AF08"
+    ]
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "product_attributes.attributes.5.source",
+    "before": "p5/p15",
+    "after": "AB05 AP19 AP20 AF06 AF08"
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "product_attributes.attributes.5.trigger_or_limit",
+    "before": "无限次；身故后接任申请须 1 年内获批",
+    "after": "整付与5年缴年龄上限不同；原受保人身故后一年内须完成批准，另核有效批注。"
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "product_attributes.attributes.6.evidence_ids",
+    "before": null,
+    "after": [
+      "AB06",
+      "AB16",
+      "AP17"
+    ]
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "product_attributes.attributes.6.source",
+    "before": "p6/p16",
+    "after": "AB06 AB16 AP17"
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "product_attributes.attributes.6.trigger_or_limit",
+    "before": "第 1 周年／付清后起，每日 1 次；**分拆保单不设冷静期**",
+    "after": "付清与第1周年较后者之后，每日一次。分拆单无冷静期，附约及成绩奖不随转。"
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "product_attributes.attributes.7.evidence_ids",
+    "before": null,
+    "after": [
+      "AB06",
+      "AP21",
+      "AP22",
+      "AP23",
+      "AP24",
+      "AF15"
+    ]
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "product_attributes.attributes.7.source",
+    "before": "p6/p17/p18",
+    "after": "AB06 AP21 AP22 AP23 AP24 AF15"
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "product_attributes.attributes.7.trigger_or_limit",
+    "before": "第 3 周年起；最多 2 位接收人，百分比总和 100%，各限 1 次",
+    "after": "基本条款分别指定付款人选与拥有权接收人，并用才须合计100%；转移有付清限制，适用批注时另查。"
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "product_attributes.attributes.8.evidence_ids",
+    "before": null,
+    "after": [
+      "AB18",
+      "AP14",
+      "AP15"
+    ]
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "product_attributes.attributes.8.source",
+    "before": "p7/p18",
+    "after": "AB18 AP14 AP15"
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "product_attributes.attributes.8.trigger_or_limit",
+    "before": "月／季／半年／年分期；每年 ≥总额 2%；<50,000 USD 不适用",
+    "after": "分期每年合计至少2%，身故及意外身故赔偿合计少于50,000美元时该支付办法不适用。"
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "product_attributes.attributes.9.evidence_ids",
+    "before": null,
+    "after": [
+      "AB16",
+      "AB17",
+      "AP14",
+      "AP15"
+    ]
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "product_attributes.attributes.9.source",
+    "before": "p7/p16",
+    "after": "AB16 AB17 AP14 AP15"
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "product_attributes.attributes.9.trigger_or_limit",
+    "before": "达指定年龄或患 5 类指定疾病可改支付办法；>50,000 USD 才有 4 种",
+    "after": "申请年满18岁。区分选择时和首笔处理时，册子对选择时恰为50,000美元的分档待核。"
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "product_attributes.attributes.10.evidence_ids",
+    "before": null,
+    "after": [
+      "AB07",
+      "AP11",
+      "AP37"
+    ]
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "product_attributes.attributes.10.source",
+    "before": "p7/p18",
+    "after": "AB07 AP11 AP37"
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "product_attributes.attributes.10.trigger_or_limit",
+    "before": "首 12 个月；400,000 USD／3,000,000 HKD·MOP 上限",
+    "after": "缮发日及保单日期较后起一年内，须无第二受保人接任。同人同计划合计40万美元或相应币种限额，查除外。"
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "product_attributes.attributes.11.evidence_ids",
+    "before": null,
+    "after": [
+      "AB08",
+      "AB13",
+      "AP06"
+    ]
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "product_attributes.attributes.11.source",
+    "before": "p8/p13",
+    "after": "AB08 AB13 AP06"
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "product_attributes.attributes.11.trigger_or_limit",
+    "before": "第 5 周年／付清后起；收款对象与次数可不限次更改（须批准）",
+    "after": "第5周年与付清日较后者起，须无欠款，分拆等可撤销指示，公司投保受限。"
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "product_attributes.attributes.12.evidence_ids",
+    "before": null,
+    "after": [
+      "AB09",
+      "AB14",
+      "AP07",
+      "AP08"
+    ]
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "product_attributes.attributes.12.source",
+    "before": "p9/p14",
+    "after": "AB09 AB14 AP07 AP08"
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "product_attributes.attributes.12.trigger_or_limit",
+    "before": "第 6 周年起；转户口赚**非保证利息**；不可取消或逆转",
+    "after": "第6周年起转入不可逆，利息非保证。来源和提取方式影响基本金额。"
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "product_attributes.attributes.13.evidence_ids",
+    "before": null,
+    "after": [
+      "AB09",
+      "AB14",
+      "AP09"
+    ]
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "product_attributes.attributes.13.source",
+    "before": "p9/p14",
+    "after": "AB09 AB14 AP09"
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "product_attributes.attributes.13.trigger_or_limit",
+    "before": "第 15 周年起每年 1 次；**10%–70%**，两类红利须同百分比",
+    "after": "第15周年起周年日起30日内每年一次，等比例10%–70%，提交不可撤改，范围可调整。"
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "product_attributes.attributes.14.evidence_ids",
+    "before": null,
+    "after": [
+      "AB09",
+      "AB14",
+      "AP10"
+    ]
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "product_attributes.attributes.14.source",
+    "before": "p9/p14",
+    "after": "AB09 AB14 AP10"
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "product_attributes.attributes.14.trigger_or_limit",
+    "before": "锁定 1 年后起每年 1 次；**10%–100%** 转回**非保证**红利",
+    "after": "锁定一年后按周年日起30日内每年一次，10%–100%转回非保证利益，比例可调整。"
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "product_attributes.attributes.15.evidence_ids",
+    "before": null,
+    "after": [
+      "AB10",
+      "AB13",
+      "AP16",
+      "AR01"
+    ]
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "product_attributes.attributes.15.source",
+    "before": "p10/p13",
+    "after": "AB10 AB13 AP16 AR01"
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "product_attributes.attributes.15.trigger_or_limit",
+    "before": "第 2 周年起每年 1 次，9 种货币；转换成「最新计划」，价值可增可减",
+    "after": "第2周年起周年日后30日内，每年限一次。香港列八币，澳门加澳门币，排除原币。适用BBCI另核亲递。"
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "product_attributes.attributes.16.evidence_ids",
+    "before": null,
+    "after": [
+      "AB11",
+      "AB18",
+      "AP25"
+    ]
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "product_attributes.attributes.16.source",
+    "before": "p11/p18",
+    "after": "AB11 AB18 AP25"
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "product_attributes.attributes.16.trigger_or_limit",
+    "before": "生效满 1 年、25 岁前、终身 1 次；680／2,800 USD",
+    "after": "第一周年起或换人后满一年，至25岁后紧接周年日前，180日内交证。HKDSE每合资格科280美元，其他档680或2,800美元。"
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "product_attributes.attributes.17.evidence_ids",
+    "before": null,
+    "after": [
+      "AB11",
+      "AB18",
+      "AP12",
+      "AP13",
+      "AP28"
+    ]
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "product_attributes.attributes.17.source",
+    "before": "p11/p18",
+    "after": "AB11 AB18 AP12 AP13 AP28"
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "product_attributes.attributes.17.trigger_or_limit",
+    "before": "预计 12 个月内身故预支身故赔偿；**85 岁自动终止**",
+    "after": "核对双重证明、12个月预期、在生且确诊起六个月内索偿。85岁生日当日或紧接其后周年日等取最早终止。"
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "product_attributes.attributes.18.evidence_ids",
+    "before": null,
+    "after": [
+      "AB19",
+      "AP26",
+      "AP27",
+      "AF02"
+    ]
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "product_attributes.attributes.18.source",
+    "before": "p11/p19/p21",
+    "after": "AB19 AP26 AP27 AF02"
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "product_attributes.attributes.18.trigger_or_limit",
+    "before": "**仅 5 年缴**；9 类事件；31→最多 365 日；限 1 次",
+    "after": "5年缴九类事件，限一次，31日至最多365日，期满前清缴才免息。核对THNG自动撤销。"
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "product_attributes.attributes.19.evidence_ids",
+    "before": null,
+    "after": [
+      "AB11",
+      "AB13",
+      "AB03"
+    ]
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "product_attributes.attributes.19.source",
+    "before": "p11",
+    "after": "AB11 AB13 AB03"
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "product_attributes.attributes.19.trigger_or_limit",
+    "before": "公司作财务规划／雇员福利；雇员离职可换受保人",
+    "after": "公司投保场景须重查雇员离职换人条件，灵活提取、未来心愿和暂管另有限制。"
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "product_attributes.attributes.20.evidence_ids",
+    "before": null,
+    "after": [
+      "AB19",
+      "AB20",
+      "AB22",
+      "AP30",
+      "AP31"
+    ]
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "product_attributes.attributes.20.source",
+    "before": "p19",
+    "after": "AB19 AB20 AB22 AP30 AP31"
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "product_attributes.attributes.20.trigger_or_limit",
+    "before": "上限 90%；息率由公司全权决定",
+    "after": "贷款上限为保证现价加最新复归现价的90%。合同超额即时终止，册子另有一月还款披露。"
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "sources.brochure.pdf_pages",
+    "before": null,
+    "after": 23
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "sources.brochure.printed_pages",
+    "before": null,
+    "after": 42
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "sources.endorsements",
+    "before": null,
+    "after": [
+      {
+        "doc_id": "AF",
+        "document": "未来心愿安排批注",
+        "code": "06012026 THNG",
+        "source": "OB_产品PDF_外部存档/友邦/友邦_财富盈活_保单条款(批注-未来心愿安排)_20260528.pdf",
+        "sha256": "59a08faa10f5dc6b4b4936e34ccd5d0f5aa0100b7dff347dca9c2bdc08280a1c",
+        "pdf_pages": 19
+      },
+      {
+        "doc_id": "AC",
+        "document": "儿童赔偿批注",
+        "code": "06012021 BDCL",
+        "source": "OB_产品PDF_外部存档/友邦/友邦_财富盈活_保单条款(批注-儿童赔偿)_20260528.pdf",
+        "sha256": "ee3350882cca966e8cca92c02c8f4020c921bb938727fb87e29abef45e0f0bd3",
+        "pdf_pages": 1
+      },
+      {
+        "doc_id": "AR",
+        "document": "中华人民共和国批注",
+        "code": "10012023 BBCI",
+        "source": "OB_产品PDF_外部存档/友邦/友邦_财富盈活_保单条款(批注-中华人民共和国)_20250620.pdf",
+        "sha256": "d610dbf6728b0e370e4e90e500175592604fbe7e459a8ccb248f1f80fe2bfbe8",
+        "pdf_pages": 1
+      }
+    ]
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "special_claims.0.comparison_basis_note",
+    "before": "通用基准 2026-06-01；同时是增值服务·非产品特点",
+    "after": "增值服务的比较口径。具体保单另查生效THNG与获批表。"
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "special_claims.1.as_of_date",
+    "before": "2026-06-01",
+    "after": "2025-06-23"
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "special_claims.1.client_wording_boundary",
+    "before": "不得简化为「全港首創／唯一」；须带「与香港主要保险公司同类型服务／储蓄保险产品比较」＋截至 2026-06-01。",
+    "after": "按脚注所列具体特性、比较对象及首发计划引述。"
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "special_claims.1.comparison_basis",
+    "before": "截至2026年6月1日，與香港主要保險公司之同類型服務比較。",
+    "after": "香港主要保险公司之同类型服务"
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "special_claims.1.comparison_basis_note",
+    "before": "AIA 2025-06-23「財富源源」首創；同时是增值服务",
+    "after": "印刷4页按各脚注列首发来源，日期为首发日期。"
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "special_claims.1.source",
+    "before": "p3/p5",
+    "after": "产品册 PDF 3 印刷4页"
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "special_claims.2.as_of_date",
+    "before": "2026-06-01",
+    "after": "2025-06-23"
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "special_claims.2.client_wording_boundary",
+    "before": "不得简化为「全港首創／唯一」；须带「与香港主要保险公司同类型服务／储蓄保险产品比较」＋截至 2026-06-01。",
+    "after": "按脚注所列具体特性、比较对象及首发计划引述。"
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "special_claims.2.comparison_basis",
+    "before": "截至2026年6月1日，與香港主要保險公司之同類型服務比較。",
+    "after": "香港主要保险公司之储蓄保险产品"
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "special_claims.2.comparison_basis_note",
+    "before": "AIA 2025-06-23「財富源源」首創",
+    "after": "印刷4页按各脚注列首发来源，日期为首发日期。"
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "special_claims.2.source",
+    "before": "p3/p6/p17",
+    "after": "产品册 PDF 3 印刷4页"
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "special_claims.3.as_of_date",
+    "before": "2026-06-01",
+    "after": "2025-01-08"
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "special_claims.3.client_wording_boundary",
+    "before": "不得简化为「全港首創／唯一」；须带「与香港主要保险公司同类型服务／储蓄保险产品比较」＋截至 2026-06-01。",
+    "after": "按脚注所列具体特性、比较对象及首发计划引述。"
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "special_claims.3.comparison_basis",
+    "before": "截至2026年6月1日，與香港主要保險公司之同類型服務比較。",
+    "after": "香港主要保险公司之储蓄保险产品"
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "special_claims.3.comparison_basis_note",
+    "before": "AIA 2025-01-08「活享儲蓄計劃」首創",
+    "after": "印刷4页按各脚注列首发来源，日期为首发日期。"
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "special_claims.3.source",
+    "before": "p3/p7/p16",
+    "after": "产品册 PDF 3 印刷4页"
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "special_claims.4.as_of_date",
+    "before": "2026-06-01",
+    "after": "2021-06-01"
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "special_claims.4.client_wording_boundary",
+    "before": "不可对客引用：脚注定义未在解析稿定位，须回看原件。",
+    "after": "仅按原注说明首发计划与日期，避免把本计划称作首发。"
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "special_claims.4.comparison_basis",
+    "before": "未披露比较基准（待回看原件）",
+    "after": "册子印刷4页脚注仅列首发计划及日期，未列独立横向基准"
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "special_claims.4.comparison_basis_note",
+    "before": "⚠️ 脚注定义未在解析稿定位",
+    "after": "历史首发归属"
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "special_claims.4.first_introduced_by",
+    "before": "",
+    "after": "2021-06-01 盈御多元貨幣計劃"
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "special_claims.4.mechanism_one_liner",
+    "before": "第 2 周年起每年 1 次转换 9 种货币至最新计划",
+    "after": "第2周年起周年日后30日内，每年一次，转至最新计划。香港列八币，澳门另加澳门币，排除原币。"
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "special_claims.4.source",
+    "before": "p3/p10/p13",
+    "after": "产品册 PDF 3 印刷4页"
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "special_claims.5.as_of_date",
+    "before": "2026-06-01",
+    "after": "2022-10-05"
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "special_claims.5.client_wording_boundary",
+    "before": "不可对客引用：脚注定义未在解析稿定位，须回看原件。",
+    "after": "仅按原注说明首发计划与日期，避免把本计划称作首发。"
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "special_claims.5.comparison_basis",
+    "before": "未披露比较基准（待回看原件）",
+    "after": "册子印刷4页脚注仅列首发计划及日期，未列独立横向基准"
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "special_claims.5.comparison_basis_note",
+    "before": "⚠️ 脚注定义未在解析稿定位",
+    "after": "历史首发归属"
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "special_claims.5.first_introduced_by",
+    "before": "",
+    "after": "2022-10-05 盈御多元貨幣計劃2"
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "special_claims.5.source",
+    "before": "p3/p9",
+    "after": "产品册 PDF 3 印刷4页"
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "special_claims.6.client_wording_boundary",
+    "before": "不可对客引用：脚注定义未在解析稿定位，须回看原件。",
+    "after": "仅按原注附日期与范围引用市场罕有。"
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "special_claims.6.comparison_basis",
+    "before": "未披露比较基准（待回看原件）",
+    "after": "截至2026年6月1日，与香港主要保险公司的储蓄保险产品比较。"
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "special_claims.6.comparison_basis_note",
+    "before": "⚠️ 脚注定义未在解析稿定位",
+    "after": "印刷4页 ^ 脚注"
+  },
+  {
+    "product_id": "AIA_WF",
+    "path": "special_claims.6.source",
+    "before": "p3/p9/p14",
+    "after": "产品册 PDF 3 印刷4页及 PDF 14"
+  }
+]
